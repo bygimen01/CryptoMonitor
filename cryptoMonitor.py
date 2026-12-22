@@ -6,7 +6,21 @@ import time
 from decimal import Decimal
 from urllib.request import Request, urlopen
 
-apiUrl = 'https://api.crypt.bot/exchange/v1/getMarketData'
+apiUrls = ('https://api.cr.bot/exchange/v1/getMarketData', 'https://api.crypt.bot/exchange/v1/getMarketData', 'https://cr.bot/exchange/v1/getMarketData', 'https://app.cr.bot/exchange/v1/getMarketData')
+
+def fetchMarkets():
+    errors = []
+    for apiUrl in apiUrls:
+        try:
+            with urlopen(Request(apiUrl,headers={'Accept':'application/json','User-Agent':'CryptoMonitor/1.0'}),timeout=15) as response:
+                markets = parseMarkets(json.load(response))
+            if markets:
+                print(f'Working endpoint: {apiUrl}',flush=True)
+                return markets
+            raise ValueError('Empty market response')
+        except (OSError,ValueError,KeyError,ArithmeticError) as error:
+            errors.append(f'{apiUrl}: {error}')
+    raise ValueError('; '.join(errors))
 
 def parseMarkets(payload):
     if isinstance(payload, dict):
@@ -77,8 +91,7 @@ def main():
     try:
         while True:
             try:
-                with urlopen(Request(apiUrl,headers={'Accept':'application/json','User-Agent':'CryptoMonitor/1.0'}),timeout=20) as response:
-                    markets=parseMarkets(json.load(response))
+                markets=fetchMarkets()
                 if not markets:
                     raise ValueError('No markets returned')
                 with database:
