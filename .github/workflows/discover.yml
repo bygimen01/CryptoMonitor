@@ -26,7 +26,7 @@ jobs:
               page.goto('https://app.send.tg/exchange', wait_until='networkidle', timeout=60000)
               page.wait_for_timeout(3000)
               print('PAGE', page.url, page.title())
-              routes = set()
+              routes = {'/internal/v1/exchange/pair'}
               for scriptUrl in sorted(scripts):
                   try:
                       source = page.request.get(scriptUrl, timeout=10000).text()
