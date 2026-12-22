@@ -23,9 +23,12 @@ jobs:
                   if response.url.endswith('.js') and 'app.send.tg/' in response.url:
                       scripts.add(response.url)
               page.on('response', inspect)
-              page.goto('https://app.send.tg/exchange', wait_until='networkidle', timeout=60000)
+              page.on('request', lambda request: print('NETWORK', request.method, request.url.split('?')[0]) if request.resource_type in ('xhr','fetch','websocket') else None)
+              page.on('websocket', lambda socket: print('WEBSOCKET', socket.url.split('?')[0]))
+              page.goto('https://app.send.tg/trade', wait_until='networkidle', timeout=60000)
               page.wait_for_timeout(3000)
               print('PAGE', page.url, page.title())
+              print('VISIBLE', page.locator('body').inner_text()[:1000])
               routes = {'/internal/v1/exchange/pair'}
               for scriptUrl in sorted(scripts):
                   try:
