@@ -18,19 +18,30 @@ jobs:
           with sync_playwright() as playwright:
               browser = playwright.chromium.launch()
               page = browser.new_page()
-              page.on('request', lambda request: print(request.method, request.url))
-              for url in ('https://app.cr.bot/', 'https://app.cr.bot/exchange', 'https://cr.bot/'):
+              scripts = set()
+              def inspect(response):
+                  if response.url.endswith('.js') and 'app.send.tg/' in response.url:
+                      scripts.add(response.url)
+              page.on('response', inspect)
+              page.goto('https://app.send.tg/exchange', wait_until='networkidle', timeout=60000)
+              page.wait_for_timeout(3000)
+              print('PAGE', page.url, page.title())
+              routes = set()
+              for scriptUrl in sorted(scripts):
                   try:
-                      page.goto(url, wait_until='domcontentloaded', timeout=30000)
-                      page.wait_for_timeout(5000)
-                      print('PAGE', page.url, page.title())
-                      for scriptUrl in page.locator('script[src]').evaluate_all('(elements) => elements.map(element => element.src)'):
-                          response = page.request.get(scriptUrl, timeout=15000)
-                          if response.ok:
-                              source = response.text()
-                              for match in list(re.finditer(r'getMarketData|orderbook|orderBook|/exchange|https://[^"\s]+', source))[:100]:
-                                  print('MATCH', scriptUrl, source[max(0,match.start()-80):match.end()+100])
+                      source = page.request.get(scriptUrl, timeout=10000).text()
+                      for match in re.finditer(r'getMarketData|orderBook|orderbook|/internal/v1/[^"\s`]+|/exchange/[^"\s`]+|getTradingPairs|last_trade_at', source):
+                          snippet = source[max(0,match.start()-100):match.end()+100]
+                          if 'exchange' in snippet.lower() or 'market' in snippet.lower() or 'orderbook' in snippet.lower():
+                              print('MATCH', scriptUrl, snippet[:350])
+                          value = match.group()
+                          if value.startswith('/internal/v1/') and re.search(r'market|exchange|orderbook|pair',value,re.I) and re.fullmatch(r'/[a-zA-Z0-9/_-]+',value):
+                              routes.add(value)
                   except Exception as error:
-                      print('ERROR', error)
+                      print('ERROR',str(error))
+              for route in sorted(routes):
+                  if re.search(r'market|pair|orderbook',route,re.I):
+                      response = page.request.get('https://app.send.tg'+route,timeout=10000)
+                      print('PROBE',route,response.status,response.headers.get('content-type'),response.text()[:300])
               browser.close()
           PY
