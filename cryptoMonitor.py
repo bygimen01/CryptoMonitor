@@ -6,7 +6,7 @@ import time
 from decimal import Decimal
 from urllib.request import Request, urlopen
 
-apiUrls = ('https://api.cr.bot/exchange/v1/getMarketData', 'https://api.crypt.bot/exchange/v1/getMarketData', 'https://cr.bot/exchange/v1/getMarketData', 'https://app.cr.bot/exchange/v1/getMarketData')
+apiUrls = ('https://api.cr.bot/v1/getMarketData', 'https://api.cr.bot/v1/exchange/getMarketData', 'https://api.cr.bot/v1/exchange/getMarkets', 'https://api.cr.bot/exchange/getMarketData', 'https://app.cr.bot/api/exchange/v1/getMarketData', 'https://app.cr.bot/api/exchange/getMarketData', 'https://api.cr.bot/exchange/v1/getMarketData', 'https://api.crypt.bot/exchange/v1/getMarketData', 'https://cr.bot/exchange/v1/getMarketData', 'https://app.cr.bot/exchange/v1/getMarketData')
 
 def fetchMarkets():
     errors = []
