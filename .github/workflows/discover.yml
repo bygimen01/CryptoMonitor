@@ -1,0 +1,36 @@
+name: Discover exchange endpoint
+on:
+  push:
+    paths:
+      - '.github/workflows/discover.yml'
+  workflow_dispatch:
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - run: pip install playwright
+      - run: playwright install chromium
+      - run: |
+          python - <<'PY'
+          from playwright.sync_api import sync_playwright
+          import re
+          with sync_playwright() as playwright:
+              browser = playwright.chromium.launch()
+              page = browser.new_page()
+              page.on('request', lambda request: print(request.method, request.url))
+              for url in ('https://app.cr.bot/', 'https://app.cr.bot/exchange', 'https://cr.bot/'):
+                  try:
+                      page.goto(url, wait_until='domcontentloaded', timeout=30000)
+                      page.wait_for_timeout(5000)
+                      print('PAGE', page.url, page.title())
+                      for scriptUrl in page.locator('script[src]').evaluate_all('(elements) => elements.map(element => element.src)'):
+                          response = page.request.get(scriptUrl, timeout=15000)
+                          if response.ok:
+                              source = response.text()
+                              for match in list(re.finditer(r'getMarketData|orderbook|orderBook|/exchange|https://[^"\s]+', source))[:100]:
+                                  print('MATCH', scriptUrl, source[max(0,match.start()-80):match.end()+100])
+                  except Exception as error:
+                      print('ERROR', error)
+              browser.close()
+          PY
