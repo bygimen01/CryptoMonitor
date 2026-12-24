@@ -21,7 +21,7 @@ jobs:
       - run: pip install ccxt
       - run: python -m py_compile arbitrageMonitor.py
       - run: touch arbitrageEvents.jsonl marketQuotes.jsonl
-      - run: python arbitrageMonitor.py --minutes ${{ github.event_name == 'push' && '5' || '330' }}
+      - run: python arbitrageMonitor.py --minutes ${{ github.event_name != 'schedule' && '1' || '330' }}
       - uses: actions/upload-artifact@v4
         if: always()
         with:
