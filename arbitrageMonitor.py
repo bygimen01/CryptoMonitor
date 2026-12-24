@@ -1,12 +1,18 @@
 import asyncio
-import ccxt.async_support as ccxt
+import ccxt.pro as ccxt
+import sqlite3
 import time
 import json
 import argparse
 from collections import defaultdict
 
-exchangeNames = ['binance','bybit','okx','kraken','kucoin','gate','mexc','bitget','coinbase','htx']
-anchorAssets = {'USDT','USDC','USD','EUR'}
+exchangeNames = ['binance','bybit','okx','kraken','kucoin','gate','mexc','bitget','coinbase','htx','bitfinex','bitstamp','cryptocom','whitebit','bingx','coinex','bitmart','ascendex','poloniex','lbank','phemex','bitvavo','woo','gemini','upbit']
+anchorAssets = {'USDT'}
+capital = 1000.0
+activeSignals = {}
+summary = defaultdict(lambda: dict(observations=0,episodes=0,maxProfit=0.0,maxObservedSeconds=0.0))
+database = sqlite3.connect('arbitrageResearch.db')
+database.execute('CREATE TABLE IF NOT EXISTS events (time REAL, kind TEXT, exchange TEXT, payload TEXT)')
 latestQuotes = {}
 statistics = defaultdict(int)
 
@@ -18,14 +24,20 @@ def buildRoutes(markets):
             graph[base].append((quote,symbol,False))
             graph[quote].append((base,symbol,True))
     routes = []
+    def walk(anchor,current,path,visited):
+        for leg in graph[current]:
+            target = leg[0]
+            if target == anchor:
+                if 3 <= len(path)+1 <= 5:
+                    routes.append((anchor,tuple(path+[leg])))
+                continue
+            if len(path)>=4 or target in visited:
+                continue
+            if len(path)>=2 and target not in {'BTC','ETH','USDC','USDT','EUR','USD','SOL','BNB','BRL','FDUSD','USD1'}:
+                continue
+            walk(anchor,target,path+[leg],visited|{target})
     for anchor in anchorAssets:
-        for first in graph[anchor]:
-            for second in graph[first[0]]:
-                if second[0] in (anchor,first[0]):
-                    continue
-                for third in graph[second[0]]:
-                    if third[0] == anchor:
-                        routes.append((anchor,(first,second,third)))
+        walk(anchor,anchor,[],{anchor})
     return routes
 
 def estimate(route,tickers,markets):
@@ -36,14 +48,19 @@ def estimate(route,tickers,markets):
         if not price or price <= 0:
             return 0
         fee = markets[symbol].get('taker')
-        fee = max(0.0,float(fee)) if fee is not None else 0.002
+        if fee is None:
+            return 0
+        fee = max(0.0,float(fee))
         multiplier *= (1/price if buy else price)*(1-fee)
     return multiplier
 
 def record(row):
     with open('arbitrageEvents.jsonl','a',encoding='utf-8') as output:
         output.write(json.dumps(row)+'\n')
-    print(json.dumps(row),flush=True)
+    database.execute('INSERT INTO events VALUES (?,?,?,?)',(row.get('time',time.time()),row.get('kind'),row.get('exchange'),json.dumps(row)))
+    database.commit()
+    if row.get('kind') != 'crossUnverified':
+        print(json.dumps(row),flush=True)
 
 async def inspectDepth(exchange,anchor,route):
     books = await asyncio.gather(*(exchange.fetch_order_book(leg[1],20) for leg in route))
@@ -86,7 +103,7 @@ async def inspectDepth(exchange,anchor,route):
             amount = received*rounded/baseTotal*(1-fee)
         return amount
     firstSymbol,firstBuy,firstFee,firstEntries = levels[0]
-    upper = sum(price*quantity if firstBuy else quantity for price,quantity,*extra in firstEntries)
+    upper = min(capital,sum(price*quantity if firstBuy else quantity for price,quantity,*extra in firstEntries))
     if upper <= 0:
         return dict(status='emptyBook')
     amounts = sorted(set([upper*10**(-index/8) for index in range(81)]+[value for value in (1,10,50,100,500,1000,5000) if value<=upper]))
@@ -96,20 +113,39 @@ async def inspectDepth(exchange,anchor,route):
         if result is not None and result>amount:
             profitable.append((amount,result-amount))
     best = max(profitable,default=None)
-    return dict(status='positiveDepth' if best else 'noPositiveDepth',maxCheckedProfitableCapital=best[0] if best else None,profitAtThatCapital=best[1] if best else None,anchor=anchor,bookTimestamps=[book.get('timestamp') for book in books],books=[dict(symbol=leg[1],side='buy' if leg[2] else 'sell',levels=book['asks' if leg[2] else 'bids']) for leg,book in zip(route,books)])
+    fullResult = convert(capital)
+    bestProfit = max(profitable,key=lambda item:item[1],default=None)
+    return dict(status='positiveDepth' if best else 'noPositiveDepth',maxCheckedProfitableCapital=best[0] if best else None,profitAtThatCapital=best[1] if best else None,anchor=anchor,capital=capital,profitAt1000=fullResult-capital if fullResult is not None else None,bestProfit=bestProfit[1] if bestProfit else None,bestProfitCapital=bestProfit[0] if bestProfit else None,bookTimestamps=[book.get('timestamp') for book in books],books=[dict(symbol=leg[1],side='buy' if leg[2] else 'sell',levels=book['asks' if leg[2] else 'bids']) for leg,book in zip(route,books)])
 
 async def monitor(name,deadline):
+    if not hasattr(ccxt,name):
+        return
     exchange = getattr(ccxt,name)({'enableRateLimit':True,'timeout':15000,'options':{'defaultType':'spot'}})
     try:
         await exchange.load_markets()
         routes = buildRoutes(exchange.markets)
         print(name,'markets',len(exchange.markets),'routes',len(routes),flush=True)
-        if not exchange.has.get('fetchTickers'):
+        useStream = bool(exchange.has.get('watchTickers'))
+        if not useStream and not exchange.has.get('fetchTickers'):
             record(dict(kind='unsupported',exchange=name))
             return
+        cachedTickers = {}
+        receivedTimes = {}
         while time.monotonic()<deadline:
             try:
-                tickers = await exchange.fetch_tickers()
+                if useStream:
+                    try:
+                        updates = await asyncio.wait_for(exchange.watch_tickers(),timeout=8)
+                    except Exception as error:
+                        record(dict(kind='streamFallback',exchange=name,error=str(error)[:200]))
+                        useStream = False
+                        continue
+                else:
+                    updates = await exchange.fetch_tickers()
+                now = time.time()
+                cachedTickers.update(updates)
+                receivedTimes.update({symbol:now for symbol in updates})
+                tickers = {symbol:ticker for symbol,ticker in cachedTickers.items() if now-receivedTimes[symbol]<=3}
                 timestamp = time.time()
                 latestQuotes[name] = (timestamp,{symbol:(ticker.get('bid'),ticker.get('ask')) for symbol,ticker in tickers.items() if symbol in exchange.markets and exchange.markets[symbol].get('spot')})
                 candidates = []
@@ -120,8 +156,22 @@ async def monitor(name,deadline):
                 statistics[name]+=1
                 print(name,'tickers',len(tickers),'positive',len(candidates),flush=True)
                 record(dict(kind='scan',exchange=name,time=timestamp,tickers=len(tickers),routes=len(routes),positive=len(candidates)))
+                current = set()
                 for multiplier,anchor,route in sorted(candidates,reverse=True):
+                    key = (name,tuple(route))
+                    current.add(key)
+                    previous = activeSignals.get(key)
+                    if previous is None:
+                        activeSignals[key] = (timestamp,timestamp)
+                        summary[name]['episodes'] += 1
+                    else:
+                        activeSignals[key] = (previous[0],timestamp)
+                    summary[name]['observations'] += 1
+                    summary[name]['maxObservedSeconds'] = max(summary[name]['maxObservedSeconds'],timestamp-activeSignals[key][0])
                     record(dict(kind='triangleQuote',exchange=name,time=timestamp,anchor=anchor,route=route,netQuotedReturn=multiplier-1,legs=[dict(symbol=symbol,side='buy' if buy else 'sell',bid=tickers[symbol].get('bid'),ask=tickers[symbol].get('ask'),bidVolume=tickers[symbol].get('bidVolume'),askVolume=tickers[symbol].get('askVolume'),takerFee=exchange.markets[symbol].get('taker'),quoteTimestamp=tickers[symbol].get('timestamp')) for target,symbol,buy in route]))
+                for key in list(activeSignals):
+                    if key[0]==name and key not in current:
+                        activeSignals.pop(key)
                 checked = set()
                 for multiplier,anchor,route in sorted(candidates,reverse=True):
                     identity = tuple(sorted((leg[1],leg[2]) for leg in route))
@@ -130,12 +180,13 @@ async def monitor(name,deadline):
                     checked.add(identity)
                     try:
                         depth = await inspectDepth(exchange,anchor,route)
+                        summary[name]['maxProfit'] = max(summary[name]['maxProfit'],depth.get('bestProfit') or 0)
                         record(dict(kind='depthCheck',exchange=name,time=time.time(),route=route,**depth))
                     except Exception as error:
                         record(dict(kind='depthError',exchange=name,route=route,error=str(error)[:250]))
                 with open('marketQuotes.jsonl','a',encoding='utf-8') as output:
                     output.write(json.dumps(dict(exchange=name,time=timestamp,quotes=latestQuotes[name][1]))+'\n')
-                await asyncio.sleep(10)
+                await asyncio.sleep(0.2 if useStream else 3)
             except Exception as error:
                 record(dict(kind='exchangeError',exchange=name,error=str(error)[:250]))
                 await asyncio.sleep(20)
@@ -166,7 +217,11 @@ async def compare(deadline):
 async def main(minutes):
     deadline=time.monotonic()+minutes*60
     await asyncio.gather(*(monitor(name,deadline) for name in exchangeNames),compare(deadline))
-    print('Completed scans',dict(statistics),flush=True)
+    report = dict(capitalUSDT=capital,scans=dict(statistics),exchanges=dict(summary))
+    with open('arbitrageSummary.json','w',encoding='utf-8') as output:
+        json.dump(report,output,indent=2)
+    print('Completed scans',json.dumps(report),flush=True)
+    database.close()
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
