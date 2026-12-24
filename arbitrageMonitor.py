@@ -2,13 +2,10 @@ import asyncio
 import ccxt.async_support as ccxt
 import time
 import json
-import csv
 import argparse
 from collections import defaultdict
 
 exchangeNames = ['binance','bybit','okx','kraken','kucoin','gate','mexc','bitget','coinbase','htx']
-capitalValues = [100,500,1000,5000]
-delayValues = [0.1,0.25,0.5,1.0]
 anchorAssets = {'USDT','USDC','USD','EUR'}
 latestQuotes = {}
 statistics = defaultdict(int)
@@ -43,52 +40,10 @@ def estimate(route,tickers,markets):
         multiplier *= (1/price if buy else price)*(1-fee)
     return multiplier
 
-async def executeLeg(exchange,leg,amount,delay):
-    target,symbol,buy = leg
-    await asyncio.sleep(delay)
-    book = await exchange.fetch_order_book(symbol,20)
-    market = exchange.markets[symbol]
-    fee = market.get('taker')
-    fee = max(0.0,float(fee)) if fee is not None else 0.002
-    remaining = amount
-    received = 0.0
-    tradedBase = 0.0
-    tradedQuote = 0.0
-    for price,quantity,*extra in book['asks' if buy else 'bids']:
-        baseAmount = min(quantity,remaining/price if buy else remaining)
-        tradedBase += baseAmount
-        tradedQuote += baseAmount*price
-        remaining -= baseAmount*price if buy else baseAmount
-        received += baseAmount if buy else baseAmount*price
-        if remaining <= amount*1e-8:
-            break
-    if remaining > amount*1e-8:
-        return None
-    limits = market.get('limits') or {}
-    for key,value in [('amount',tradedBase),('cost',tradedQuote)]:
-        minimum = (limits.get(key) or {}).get('min')
-        if minimum is not None and value < minimum:
-            return None
-    roundedBase = float(exchange.amount_to_precision(symbol,tradedBase))
-    if roundedBase <= 0:
-        return None
-    return received*min(1,roundedBase/tradedBase)*(1-fee)
-
 def record(row):
     with open('arbitrageEvents.jsonl','a',encoding='utf-8') as output:
         output.write(json.dumps(row)+'\n')
     print(json.dumps(row),flush=True)
-
-async def simulate(exchange,anchor,route,capital,delay,estimated):
-    amount = capital
-    try:
-        for leg in route:
-            amount = await executeLeg(exchange,leg,amount,delay)
-            if amount is None:
-                break
-        record(dict(kind='triangle',time=time.time(),exchange=exchange.id,anchor=anchor,route=route,capital=capital,delay=delay,estimated=estimated,profit=None if amount is None else amount-capital,status='insufficientDepth' if amount is None else 'simulated'))
-    except Exception as error:
-        record(dict(kind='simulationError',exchange=exchange.id,error=str(error)[:250]))
 
 async def monitor(name,deadline):
     exchange = getattr(ccxt,name)({'enableRateLimit':True,'timeout':15000,'options':{'defaultType':'spot'}})
@@ -111,15 +66,10 @@ async def monitor(name,deadline):
                         candidates.append((multiplier,anchor,route))
                 statistics[name]+=1
                 print(name,'tickers',len(tickers),'positive',len(candidates),flush=True)
-                for multiplier,anchor,route in sorted(candidates,reverse=True)[:2]:
-                    record(dict(kind='signal',exchange=name,time=timestamp,anchor=anchor,route=route,estimated=multiplier-1))
-                    for capital in capitalValues:
-                        for delay in delayValues:
-                            if time.monotonic() >= deadline:
-                                break
-                            await simulate(exchange,anchor,route,capital,delay,multiplier-1)
-                    if time.monotonic()>=deadline:
-                        break
+                for multiplier,anchor,route in sorted(candidates,reverse=True):
+                    record(dict(kind='triangleQuote',exchange=name,time=timestamp,anchor=anchor,route=route,netQuotedReturn=multiplier-1,legs=[dict(symbol=symbol,side='buy' if buy else 'sell',bid=tickers[symbol].get('bid'),ask=tickers[symbol].get('ask'),bidVolume=tickers[symbol].get('bidVolume'),askVolume=tickers[symbol].get('askVolume'),takerFee=exchange.markets[symbol].get('taker'),quoteTimestamp=tickers[symbol].get('timestamp')) for target,symbol,buy in route]))
+                with open('marketQuotes.jsonl','a',encoding='utf-8') as output:
+                    output.write(json.dumps(dict(exchange=name,time=timestamp,quotes=latestQuotes[name][1]))+'\n')
                 await asyncio.sleep(10)
             except Exception as error:
                 record(dict(kind='exchangeError',exchange=name,error=str(error)[:250]))
