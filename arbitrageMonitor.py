@@ -66,6 +66,7 @@ async def monitor(name,deadline):
                         candidates.append((multiplier,anchor,route))
                 statistics[name]+=1
                 print(name,'tickers',len(tickers),'positive',len(candidates),flush=True)
+                record(dict(kind='scan',exchange=name,time=timestamp,tickers=len(tickers),routes=len(routes),positive=len(candidates)))
                 for multiplier,anchor,route in sorted(candidates,reverse=True):
                     record(dict(kind='triangleQuote',exchange=name,time=timestamp,anchor=anchor,route=route,netQuotedReturn=multiplier-1,legs=[dict(symbol=symbol,side='buy' if buy else 'sell',bid=tickers[symbol].get('bid'),ask=tickers[symbol].get('ask'),bidVolume=tickers[symbol].get('bidVolume'),askVolume=tickers[symbol].get('askVolume'),takerFee=exchange.markets[symbol].get('taker'),quoteTimestamp=tickers[symbol].get('timestamp')) for target,symbol,buy in route]))
                 with open('marketQuotes.jsonl','a',encoding='utf-8') as output:
@@ -93,9 +94,9 @@ async def compare(deadline):
                 continue
             buyer=min(quotes,key=lambda quote:quote[2])
             seller=max(quotes,key=lambda quote:quote[1])
-            spread=seller[1]/buyer[2]*0.998**2-1
+            spread=seller[1]/buyer[2]-1
             if buyer[0]!=seller[0] and spread>0.003:
-                record(dict(kind='crossUnverified',time=time.time(),symbol=symbol,buy=buyer[0],sell=seller[0],spread=spread))
+                record(dict(kind='crossUnverified',time=time.time(),symbol=symbol,buy=buyer[0],sell=seller[0],buyAsk=buyer[2],sellBid=seller[1],grossSpread=spread))
         await asyncio.sleep(15)
 
 async def main(minutes):
