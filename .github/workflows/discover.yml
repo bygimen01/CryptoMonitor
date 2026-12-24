@@ -9,6 +9,20 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - run: |
+          python - <<'PY'
+          import urllib.request
+          from concurrent.futures import ThreadPoolExecutor
+          def probe(host):
+              url = 'https://' + host + '/exchange/v1/getMarketData'
+              try:
+                  with urllib.request.urlopen(url, timeout=15) as response:
+                      print('PUBLIC', url, response.status, response.read(1500).decode())
+              except Exception as error:
+                  print('PUBLIC', url, str(error))
+          with ThreadPoolExecutor(max_workers=6) as executor:
+              list(executor.map(probe, ['api.crypt.bot','api.send.tg','send.tg','app.send.tg','api.cr.bot','testnet-api.crypt.bot']))
+          PY
       - run: pip install playwright
       - run: playwright install chromium
       - run: |
