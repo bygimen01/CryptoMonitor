@@ -113,7 +113,11 @@ async def monitor(name,deadline):
                 print(name,'tickers',len(tickers),'positive',len(candidates),flush=True)
                 for multiplier,anchor,route in sorted(candidates,reverse=True)[:2]:
                     record(dict(kind='signal',exchange=name,time=timestamp,anchor=anchor,route=route,estimated=multiplier-1))
-                    await simulate(exchange,anchor,route,1000,0.25,multiplier-1)
+                    for capital in capitalValues:
+                        for delay in delayValues:
+                            if time.monotonic() >= deadline:
+                                break
+                            await simulate(exchange,anchor,route,capital,delay,multiplier-1)
                     if time.monotonic()>=deadline:
                         break
                 await asyncio.sleep(10)
