@@ -1,0 +1,30 @@
+name: Arbitrage research
+on:
+  push:
+    paths:
+      - arbitrageMonitor.py
+      - .github/workflows/arbitrage.yml
+  schedule:
+    - cron: '15 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ccxt
+      - run: python -m py_compile arbitrageMonitor.py
+      - run: touch arbitrageEvents.jsonl
+      - run: python arbitrageMonitor.py --minutes ${{ github.event_name == 'push' && '5' || '330' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: arbitrage-events
+          path: arbitrageEvents.jsonl
+          retention-days: 30
