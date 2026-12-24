@@ -7,6 +7,11 @@ from concurrent.futures import ThreadPoolExecutor
 
 capital = 1000
 
+def jsonValue(value):
+    if isinstance(value,np.generic):
+        return value.item()
+    raise TypeError(type(value).__name__)
+
 def retry(operation,*args,**kwargs):
     for attempt in range(7):
         try:
@@ -169,11 +174,11 @@ def run(task):
             selected=max(eligible,key=lambda name:training[name]['sharpe']) if eligible else None
             test=evaluate(data,options[selected],split,end,cost,step) if selected else dict(profit=0,drawdown=0,trades=0,sharpe=0)
             stress=evaluate(data,options[selected],split,end,cost*2,step) if selected else test
-            folds.append(dict(selected=selected,training=training.get(selected),test=test,stress=stress,start=int(frame.time.iloc[split]),end=int(frame.time.iloc[end-1])))
+            folds.append(dict(selected=selected,training=training.get(selected),bestRejected=max(training.items(),key=lambda item:item[1]['sharpe']) if not selected else None,test=test,stress=stress,start=int(frame.time.iloc[split]),end=int(frame.time.iloc[end-1])))
         row=dict(symbol=symbol,timeframe=timeframe,market=market,candles=len(frame),fundingEvents=int(np.count_nonzero(rates)),folds=folds,profit=round(capital*(np.prod([1+fold['test']['profit']/capital for fold in folds])-1),2),stressProfit=round(capital*(np.prod([1+fold['stress']['profit']/capital for fold in folds])-1),2),positiveFolds=sum(fold['test']['profit']>0 for fold in folds))
     except Exception as error:
         row=dict(symbol=symbol,timeframe=timeframe,market=market,error=str(error))
-    print(json.dumps(row),flush=True)
+    print(json.dumps(row,default=jsonValue),flush=True)
     return row
 
 if __name__=='__main__':
@@ -181,5 +186,5 @@ if __name__=='__main__':
     with ThreadPoolExecutor(max_workers=1) as executor:
         with open('walkForwardResearch.jsonl','w') as output:
             for row in executor.map(run,tasks):
-                output.write(json.dumps(row)+'\n')
+                output.write(json.dumps(row,default=jsonValue)+'\n')
                 output.flush()
