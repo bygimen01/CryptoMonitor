@@ -6,13 +6,23 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 
 capital = 1000
+
+def retry(operation,*args,**kwargs):
+    for attempt in range(7):
+        try:
+            time.sleep(.45)
+            return operation(*args,**kwargs)
+        except (ccxt.RateLimitExceeded,ccxt.DDoSProtection,ccxt.NetworkError) as error:
+            if attempt==6:
+                raise
+            time.sleep(min(60,2**(attempt+1)))
 def load(exchange,symbol,timeframe,days):
     step = exchange.parse_timeframe(timeframe)*1000
     end = int(time.time()*1000)//step*step
     since = end-days*86400000
     rows = []
     while since<end:
-        batch = exchange.fetch_ohlcv(symbol,timeframe,since,limit=300)
+        batch = retry(exchange.fetch_ohlcv,symbol,timeframe,since,limit=300)
         if not batch:
             break
         rows.extend(batch)
@@ -31,7 +41,7 @@ def funding(exchange,symbol,frame,step):
     end = int(frame.time.iloc[-1])+step
     rows = []
     while since<end:
-        batch = exchange.fetch_funding_rate_history(symbol,since=since,limit=100)
+        batch = retry(exchange.fetch_funding_rate_history,symbol,since=since,limit=100)
         if not batch:
             break
         rows.extend(batch)
@@ -115,6 +125,8 @@ def evaluate(data,configuration,start,end,cost,step):
             elif targetMultiple and ((direction>0 and highs[index]>=target) or (direction<0 and lows[index]<=target)):
                 exitPrice=target
             adverse=lows[index] if direction>0 else highs[index]
+            if exitPrice is not None and stopMultiple and ((direction>0 and lows[index]<=stop) or (direction<0 and highs[index]>=stop)):
+                adverse=exitPrice
             drawdown=max(drawdown,1-(cash+quantity*(adverse-entry))/peak)
             if exitPrice is not None:
                 cash+=quantity*(exitPrice-entry)-abs(quantity)*exitPrice*cost
@@ -139,7 +151,7 @@ def run(task):
     exchange=ccxt.okx({'enableRateLimit':True,'timeout':20000})
     symbol=asset+'/USDT'+(':USDT' if market=='swap' else '')
     try:
-        days=180 if timeframe=='5m' else 365
+        days=60 if market=='swap' else (180 if timeframe=='5m' else 365)
         frame,step=load(exchange,symbol,timeframe,days)
         rates=funding(exchange,symbol,frame,step) if market=='swap' else np.zeros(len(frame))
         data=(*[frame[key].to_numpy() for key in ('open','high','low','close')],rates)
@@ -166,7 +178,7 @@ def run(task):
 
 if __name__=='__main__':
     tasks=[(asset,timeframe,market) for asset in ('BTC','SOL') for timeframe in ('5m','15m','30m','1h','4h') for market in ('spot','swap')]
-    with ThreadPoolExecutor(max_workers=4) as executor:
+    with ThreadPoolExecutor(max_workers=1) as executor:
         with open('walkForwardResearch.jsonl','w') as output:
             for row in executor.map(run,tasks):
                 output.write(json.dumps(row)+'\n')
