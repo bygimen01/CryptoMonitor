@@ -1,0 +1,27 @@
+name: Crypto strategy research
+on:
+  push:
+    paths:
+      - strategyMonitor.py
+      - .github/workflows/strategies.yml
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ccxt aiohttp
+      - run: python -m py_compile strategyMonitor.py
+      - run: touch strategyEvents.jsonl
+      - run: python strategyMonitor.py --minutes 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: strategy-events
+          path: strategyEvents.jsonl
