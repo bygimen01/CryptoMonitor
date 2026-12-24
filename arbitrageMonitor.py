@@ -16,7 +16,11 @@ database.execute('CREATE TABLE IF NOT EXISTS events (time REAL, kind TEXT, excha
 latestQuotes = {}
 currencyData = {}
 def networkIdentity(network):
+    if not isinstance(network,dict):
+        return '',None
     info = network.get('info') or {}
+    if not isinstance(info,dict):
+        info = {}
     address = network.get('contract') or network.get('contractAddress') or info.get('contractAddress') or info.get('contract_address') or info.get('contract')
     chain = str(network.get('network') or network.get('id') or '').upper()
     aliases = {'ERC20':'ETH','ETHEREUM':'ETH','TRC20':'TRX','TRON':'TRX','BEP20':'BSC','SOLANA':'SOL','ARBITRUM ONE':'ARBITRUM'}
@@ -98,7 +102,7 @@ def record(row):
         print(json.dumps(row),flush=True)
 
 async def inspectDepth(exchange,anchor,route):
-    books = await asyncio.gather(*(exchange.fetch_order_book(leg[1],20) for leg in route))
+    books = await asyncio.gather(*(exchange.fetch_order_book(leg[1]) for leg in route))
     levels = []
     for leg,book in zip(route,books):
         target,symbol,buy = leg
@@ -127,7 +131,10 @@ async def inspectDepth(exchange,anchor,route):
             if remaining > amount*1e-9 or baseTotal <= 0:
                 return None
             market = exchange.markets[symbol]
-            rounded = float(exchange.amount_to_precision(symbol,baseTotal))
+            try:
+                rounded = float(exchange.amount_to_precision(symbol,baseTotal))
+            except (ccxt.BaseError,ValueError):
+                return None
             if rounded <= 0:
                 return None
             limits = market.get('limits') or {}
@@ -253,7 +260,10 @@ async def compare(deadline):
 
 async def main(minutes):
     deadline=time.monotonic()+minutes*60
-    await asyncio.gather(*(monitor(name,deadline) for name in exchangeNames),compare(deadline))
+    results = await asyncio.gather(*(monitor(name,deadline) for name in exchangeNames),compare(deadline),return_exceptions=True)
+    for result in results:
+        if isinstance(result,Exception):
+            record(dict(kind='taskError',error=str(result)))
     report = dict(capitalUSDT=capital,scans=dict(statistics),exchanges=dict(summary))
     with open('arbitrageSummary.json','w',encoding='utf-8') as output:
         json.dump(report,output,indent=2)
