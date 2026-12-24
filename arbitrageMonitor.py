@@ -14,6 +14,41 @@ summary = defaultdict(lambda: dict(observations=0,episodes=0,maxProfit=0.0,maxOb
 database = sqlite3.connect('arbitrageResearch.db')
 database.execute('CREATE TABLE IF NOT EXISTS events (time REAL, kind TEXT, exchange TEXT, payload TEXT)')
 latestQuotes = {}
+currencyData = {}
+def networkIdentity(network):
+    info = network.get('info') or {}
+    address = network.get('contract') or network.get('contractAddress') or info.get('contractAddress') or info.get('contract_address') or info.get('contract')
+    chain = str(network.get('network') or network.get('id') or '').upper()
+    aliases = {'ERC20':'ETH','ETHEREUM':'ETH','TRC20':'TRX','TRON':'TRX','BEP20':'BSC','SOLANA':'SOL','ARBITRUM ONE':'ARBITRUM'}
+    return aliases.get(chain,chain),str(address).strip().lower() if address else None
+
+def transferDetails(buyer,seller,asset,ask,bid,buyFee,sellFee):
+    source = currencyData.get(buyer,{}).get(asset,{})
+    destination = currencyData.get(seller,{}).get(asset,{})
+    if source.get('withdraw') is False or destination.get('deposit') is False:
+        return dict(status='transferDisabled')
+    matches = []
+    for sourceNetwork in (source.get('networks') or {}).values():
+        chain,address = networkIdentity(sourceNetwork)
+        for destinationNetwork in (destination.get('networks') or {}).values():
+            otherChain,otherAddress = networkIdentity(destinationNetwork)
+            if not chain or chain != otherChain or not address or address != otherAddress:
+                continue
+            if sourceNetwork.get('withdraw') is not True or destinationNetwork.get('deposit') is not True:
+                continue
+            fee = sourceNetwork.get('fee')
+            if fee is None or sourceNetwork.get('percentage') is True or buyFee is None or sellFee is None:
+                continue
+            amount = capital/ask*(1-buyFee)
+            minimum = ((sourceNetwork.get('limits') or {}).get('withdraw') or {}).get('min')
+            if amount <= float(fee) or (minimum is not None and amount < minimum):
+                continue
+            received = (amount-float(fee))*bid*(1-sellFee)
+            matches.append(dict(network=chain,contract=address,withdrawalFee=float(fee),quotedProfitUSDT=received-capital))
+    return dict(status='networkMatched',networks=matches) if matches else dict(status='networkOrContractUnverified')
+
+marketFees = {}
+
 statistics = defaultdict(int)
 
 def buildRoutes(markets):
@@ -123,6 +158,8 @@ async def monitor(name,deadline):
     exchange = getattr(ccxt,name)({'enableRateLimit':True,'timeout':15000,'options':{'defaultType':'spot'}})
     try:
         await exchange.load_markets()
+        currencyData[name] = exchange.currencies or {}
+        marketFees[name] = {symbol:market.get('taker') for symbol,market in exchange.markets.items()}
         routes = buildRoutes(exchange.markets)
         print(name,'markets',len(exchange.markets),'routes',len(routes),flush=True)
         useStream = bool(exchange.has.get('watchTickers'))
@@ -211,7 +248,7 @@ async def compare(deadline):
             seller=max(quotes,key=lambda quote:quote[1])
             spread=seller[1]/buyer[2]-1
             if buyer[0]!=seller[0] and 0.003<spread<=0.2:
-                record(dict(kind='crossUnverified',time=time.time(),symbol=symbol,buy=buyer[0],sell=seller[0],buyAsk=buyer[2],sellBid=seller[1],grossSpread=spread))
+                record(dict(kind='crossUnverified',time=time.time(),symbol=symbol,buy=buyer[0],sell=seller[0],buyAsk=buyer[2],sellBid=seller[1],grossSpread=spread,transfer=transferDetails(buyer[0],seller[0],symbol.split('/')[0],buyer[2],seller[1],marketFees.get(buyer[0],{}).get(symbol),marketFees.get(seller[0],{}).get(symbol)) if symbol.endswith('/USDT') else dict(status='outsideUSDTBudget')))
         await asyncio.sleep(15)
 
 async def main(minutes):
