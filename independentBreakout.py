@@ -74,6 +74,7 @@ def loadHistory(asset):
     rates = np.zeros(len(frame))
     previous = None
     previousInterval = None
+    markProxyEvents = 0
     for eventTime,interval,rate in fundingRows:
         boundary = round(eventTime/step)*step
         if abs(eventTime-boundary)>60000 or not math.isfinite(rate) or not 0<interval<=24:
@@ -84,15 +85,19 @@ def loadHistory(asset):
         previousInterval = interval
         if expected[0]<=boundary<timestamp(end):
             index = (boundary-expected[0])//step
-            if boundary not in markIndex.index or not math.isfinite(markIndex.loc[boundary]) or markIndex.loc[boundary]<=0:
-                raise ValueError(f'Missing mark price at funding {boundary}; mark range {marks.time.min()} to {marks.time.max()}, rows {len(marks)}')
             rates[index] = rate
-            markValues[index] = markIndex.loc[boundary]
+            if boundary not in markIndex.index or not math.isfinite(markIndex.loc[boundary]) or markIndex.loc[boundary]<=0:
+                markProxyEvents += 1
+                markValues[index] = frame.open.iloc[index]
+            else:
+                markValues[index] = markIndex.loc[boundary]
     if not fundingRows or fundingRows[0][0]-expected[0]>24*3600000 or timestamp(end)-fundingRows[-1][0]>24*3600000+60000:
         raise ValueError('Incomplete funding endpoints')
+    if markProxyEvents>len(fundingRows)*.01:
+        raise ValueError(f'Too many missing settlement mark prices: {markProxyEvents}')
     frame['mark'] = markValues
     frame['funding'] = rates
-    return frame,len(fundingRows)
+    return frame,len(fundingRows),markProxyEvents
 
 def signals(frame,window):
     close = frame.close
@@ -183,14 +188,14 @@ def evaluate(frame,window,stopMultiple,targetMultiple,cost):
 
 def run(asset):
     try:
-        frame,events = loadHistory(asset)
+        frame,events,markProxyEvents = loadHistory(asset)
         configurations = [(96,3,6)]
         if asset=='SOL':
             configurations.append((96,0,0))
         results = []
         for window,stop,target in configurations:
             results.append(dict(window=window,stop=stop,target=target,normal=evaluate(frame,window,stop,target,.001),stress=evaluate(frame,window,stop,target,.002)))
-        return dict(asset=asset,venue='Binance USD-M archive',start=int(frame.time.iloc[0]),end=int(frame.time.iloc[-1]),candles=len(frame),fundingEvents=events,results=results)
+        return dict(asset=asset,venue='Binance USD-M archive',start=int(frame.time.iloc[0]),end=int(frame.time.iloc[-1]),candles=len(frame),fundingEvents=events,markProxyEvents=markProxyEvents,results=results)
     except Exception as error:
         return dict(asset=asset,error=str(error))
 
