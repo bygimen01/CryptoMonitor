@@ -1,0 +1,25 @@
+name: Fast Volatility Worker Research
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - fastWorkerResearch.py
+      - .github/workflows/fastWorkerResearch.yml
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy pandas
+      - run: python -u fastWorkerResearch.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: fast-worker-research
+          path: fastWorkerResearch.jsonl
