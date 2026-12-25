@@ -206,7 +206,7 @@ if __name__=='__main__':
         for future in as_completed(futures):
             row = future.result()
             successful += 'error' not in row
-            line = json.dumps(row,allow_nan=False)
+            line = json.dumps(row,allow_nan=False,default=lambda value:value.item())
             output.write(line+'\n')
             output.flush()
             print(line,flush=True)
