@@ -1,6 +1,10 @@
 name: Pullback Live Forward Monitor
 on:
   workflow_dispatch:
+    inputs:
+      cycles:
+        type: number
+        default: 22
   workflow_call:
     inputs:
       cycles:
@@ -34,7 +38,7 @@ jobs:
         run: |
           git -C liveData config user.name "github-actions[bot]"
           git -C liveData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          cycles=${{ inputs.cycles || 1 }}
+          cycles=${{ inputs.cycles || (github.event_name == 'push' && 22) || 1 }}
           successful=0
           for ((iteration=1; iteration<=cycles; iteration++)); do
             if python -u pullbackLiveMonitor.py liveData; then
