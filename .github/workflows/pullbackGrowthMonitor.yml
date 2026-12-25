@@ -1,0 +1,59 @@
+name: Pullback Growth Forward Monitor
+on:
+  workflow_dispatch:
+    inputs:
+      cycles:
+        type: number
+        default: 22
+  workflow_call:
+    inputs:
+      cycles:
+        type: number
+        required: false
+        default: 1
+  push:
+    paths:
+      - pullbackGrowthMonitor.py
+      - .github/workflows/pullbackGrowthMonitor.yml
+permissions:
+  contents: write
+concurrency:
+  group: pullback-growth-state
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-pullback-growth-data
+          path: growthData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ccxt numpy pandas
+      - name: Observe and persist
+        run: |
+          git -C growthData config user.name "github-actions[bot]"
+          git -C growthData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cycles=${{ inputs.cycles || (github.event_name == 'push' && 22) || 1 }}
+          successful=0
+          for ((iteration=1; iteration<=cycles; iteration++)); do
+            if python -u pullbackGrowthMonitor.py growthData; then
+              git -C growthData add pullbackGrowthState.json pullbackGrowthJournal.jsonl
+              git -C growthData diff --cached --quiet || git -C growthData commit -m "Record growth worker public market observation"
+              git -C growthData push origin HEAD:live-pullback-growth-data
+              successful=$((successful+1))
+            else
+              echo "::warning::Observation failed; previous state retained"
+            fi
+            if [ "$iteration" -lt "$cycles" ]; then sleep 900; fi
+          done
+          test "$successful" -gt 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pullback-growth-observation
+          path: growthData/pullbackGrowthState.json
+          retention-days: 7
