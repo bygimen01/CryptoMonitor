@@ -41,3 +41,8 @@ jobs:
           path: |
             cryptoMarkets.db
             cryptoReport.csv
+
+  pullback:
+    uses: ./.github/workflows/pullbackLiveMonitor.yml
+    with:
+      cycles: ${{ github.event_name == 'schedule' && 22 || 1 }}
