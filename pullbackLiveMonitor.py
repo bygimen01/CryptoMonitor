@@ -21,6 +21,7 @@ stateVersion = 1
 def signal(exchange,symbol):
     boundary = exchange.milliseconds()//step*step
     rows = exchange.fetch_ohlcv(symbol,'4h',since=boundary-600*step,limit=600)
+    fundingReference = {int(row[0]):float(row[1]) for row in rows if row[1]>0}
     frame = pd.DataFrame(rows,columns=['time','open','high','low','close','volume']).drop_duplicates('time').sort_values('time')
     frame = frame[frame.time<boundary].reset_index(drop=True)
     if len(frame)<500 or int(frame.time.iloc[-1])!=boundary-step or not (frame.time.diff().dropna()==step).all():
@@ -33,7 +34,7 @@ def signal(exchange,symbol):
     direction = pd.Series(np.where((distance<-2)&(close>trend),1,np.where((distance>2)&(close<trend),-1,np.where((distance.abs()<.3)|crossed,0,np.nan)))).ffill().fillna(0)
     if not math.isfinite(distance.iloc[-1]):
         raise ValueError('Invalid signal')
-    return dict(candle=int(frame.time.iloc[-1]),desired=int(direction.iloc[-1]),previous=int(direction.iloc[-2]),close=float(close.iloc[-1]),zscore=float(distance.iloc[-1]),ema200=float(trend.iloc[-1]))
+    return dict(candle=int(frame.time.iloc[-1]),desired=int(direction.iloc[-1]),previous=int(direction.iloc[-2]),close=float(close.iloc[-1]),zscore=float(distance.iloc[-1]),ema200=float(trend.iloc[-1]),fundingReference=fundingReference)
 
 def snapshot(exchange,asset):
     symbol = asset+'/USDT:USDT'
@@ -118,21 +119,33 @@ def settleFunding(exchange,state,asset,snapshot,events):
         eventTime = int(item['timestamp'])
         if eventTime<=position['fundingCursor']:
             continue
-        boundary = eventTime//60000*60000
-        priceSource = 'mark'
-        rows = []
-        if exchange.has.get('fetchMarkOHLCV'):
-            try:
-                rows = exchange.fetch_mark_ohlcv(snapshot['symbol'],'1m',since=boundary,limit=1)
-            except (ccxt.BaseError,NotImplementedError):
-                rows = []
-        if not rows or rows[0][0]!=boundary:
-            priceSource = 'tradedOpenProxy'
-            rows = exchange.fetch_ohlcv(snapshot['symbol'],'1m',since=boundary,limit=1)
-        if not rows or rows[0][0]!=boundary or rows[0][1]<=0:
+        price = None
+        priceSource = None
+        for timeframe,interval in (('1m',60000),('15m',900000),('4h',14400000)):
+            boundary = eventTime//interval*interval
+            if abs(boundary-eventTime)>1000:
+                continue
+            for mark in (True,False):
+                try:
+                    if mark and not exchange.has.get('fetchMarkOHLCV'):
+                        continue
+                    operation = exchange.fetch_mark_ohlcv if mark else exchange.fetch_ohlcv
+                    rows = operation(snapshot['symbol'],timeframe,since=boundary-2*interval,limit=8)
+                    match = next((row for row in rows if row[0]==boundary and row[1]>0),None)
+                    if match:
+                        price = float(match[1])
+                        priceSource = ('mark' if mark else 'tradedOpenProxy')+'-'+timeframe
+                        break
+                except (ccxt.BaseError,NotImplementedError):
+                    continue
+            if price is not None:
+                break
+        if price is None and eventTime in snapshot['fundingReference']:
+            price = snapshot['fundingReference'][eventTime]
+            priceSource = 'tradedOpenProxy-4h'
+        if price is None:
             raise RuntimeError(f'Missing funding reference price: {asset} {eventTime}')
         rate = float(item['fundingRate'])
-        price = float(rows[0][1])
         payment = -position['side']*position['contracts']*snapshot['contractSize']*price*rate
         state['cash'] += payment
         state['funding'] += payment
@@ -184,6 +197,11 @@ def run(directory):
     for asset in rankedAssets:
         snapshots[asset] = snapshot(exchange,asset)
     events = []
+    if state['lastObservation']:
+        elapsed = (datetime.now(timezone.utc)-datetime.fromisoformat(state['lastObservation'])).total_seconds()
+        if elapsed>1800:
+            state['observationGaps'] = state.get('observationGaps',0)+1
+            events.append(dict(type='observationGap',seconds=round(elapsed),previous=state['lastObservation'],missedSignalsNotReconstructed=True))
     for asset in list(state['positions']):
         settleFunding(exchange,state,asset,snapshots[asset],events)
     for asset in list(state['positions']):
