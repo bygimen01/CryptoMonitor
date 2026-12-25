@@ -46,3 +46,9 @@ jobs:
     uses: ./.github/workflows/pullbackLiveMonitor.yml
     with:
       cycles: ${{ github.event_name == 'schedule' && 22 || 1 }}
+
+  pullbackGrowth:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    uses: ./.github/workflows/pullbackGrowthMonitor.yml
+    with:
+      cycles: ${{ github.event_name == 'schedule' && 22 || 1 }}
