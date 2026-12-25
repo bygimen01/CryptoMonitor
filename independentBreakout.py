@@ -65,8 +65,11 @@ def loadHistory(asset):
     if ((frame.high<frame[['open','close','low']].max(axis=1))|(frame.low>frame[['open','close','high']].min(axis=1))).any():
         raise ValueError('Invalid candle bounds')
     marks = pd.DataFrame(markRows,columns=['time','mark']).sort_values('time')
-    if not np.array_equal(marks.time.to_numpy(),expected) or not np.isfinite(marks.mark).all() or (marks.mark<=0).any():
-        raise ValueError('Incomplete mark price history')
+    marks = marks.drop_duplicates()
+    if marks.time.duplicated().any():
+        raise ValueError('Conflicting mark prices at matching timestamp')
+    markIndex = marks.set_index('time').mark
+    markValues = np.zeros(len(frame))
     fundingRows.sort()
     rates = np.zeros(len(frame))
     previous = None
@@ -80,10 +83,14 @@ def loadHistory(asset):
         previous = boundary
         previousInterval = interval
         if expected[0]<=boundary<timestamp(end):
-            rates[(boundary-expected[0])//step] = rate
+            index = (boundary-expected[0])//step
+            if boundary not in markIndex.index or not math.isfinite(markIndex.loc[boundary]) or markIndex.loc[boundary]<=0:
+                raise ValueError(f'Missing mark price at funding {boundary}; mark range {marks.time.min()} to {marks.time.max()}, rows {len(marks)}')
+            rates[index] = rate
+            markValues[index] = markIndex.loc[boundary]
     if not fundingRows or fundingRows[0][0]-expected[0]>24*3600000 or timestamp(end)-fundingRows[-1][0]>24*3600000+60000:
         raise ValueError('Incomplete funding endpoints')
-    frame['mark'] = marks.mark.to_numpy()
+    frame['mark'] = markValues
     frame['funding'] = rates
     return frame,len(fundingRows)
 
