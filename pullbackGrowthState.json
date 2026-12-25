@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "strategy": "fixed-pullback-4h-growth-45",
+  "venue": "gate",
+  "initialCapital": 1000.0,
+  "cash": 999.555529,
+  "positions": {
+    "LINK": {
+      "side": -1,
+      "contracts": 56.0,
+      "contractSize": 1.0,
+      "entryPrice": 7.940196428571428,
+      "entryFee": 0.2223255,
+      "openedAt": 1798236773060,
+      "fundingCursor": 1798236773060,
+      "nextFunding": 1798243200000,
+      "funding": 0.0
+    },
+    "AVAX": {
+      "side": -1,
+      "contracts": 75.0,
+      "contractSize": 1.0,
+      "entryPrice": 5.92388,
+      "entryFee": 0.2221455,
+      "openedAt": 1798236773407,
+      "fundingCursor": 1798236773407,
+      "nextFunding": 1798243200000,
+      "funding": 0.0
+    }
+  },
+  "fees": 0.444471,
+  "funding": 0.0,
+  "realizedPnl": 0.0,
+  "closedTrades": 0,
+  "wins": 0,
+  "peakEquity": 1000.0,
+  "maxDrawdown": 0.0012601275000000411,
+  "blocked": {},
+  "lastObservation": "2026-12-25T22:12:55.146411+00:00",
+  "equity": 998.7398724999999,
+  "grossExposure": 889.3129999999999,
+  "grossExposureRatio": 0.8904350617082226,
+  "maxGrossExposureRatio": 0.8904350617082226
+}
