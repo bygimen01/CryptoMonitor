@@ -1,0 +1,42 @@
+name: Pullback Live Forward Monitor
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  push:
+    paths:
+      - pullbackLiveMonitor.py
+      - .github/workflows/pullbackLiveMonitor.yml
+permissions:
+  contents: write
+concurrency:
+  group: pullback-live-state
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-pullback-data
+          path: liveData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ccxt numpy pandas
+      - run: python -u pullbackLiveMonitor.py liveData
+      - name: Persist observation
+        working-directory: liveData
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pullbackState.json pullbackJournal.jsonl
+          git diff --cached --quiet || git commit -m "Record live public market observation"
+          git push origin HEAD:live-pullback-data
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pullback-live-observation
+          path: liveData/pullbackState.json
+          retention-days: 7
