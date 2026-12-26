@@ -1,0 +1,57 @@
+name: Pullback Extreme Leverage Forward Monitor
+on:
+  workflow_dispatch:
+    inputs:
+      cycles:
+        type: number
+        default: 22
+  schedule:
+    - cron: '19 */6 * * *'
+  push:
+    paths:
+      - pullbackExtremeLeverageMonitor.py
+      - .github/workflows/pullbackExtremeLeverageMonitor.yml
+permissions:
+  contents: write
+concurrency:
+  group: pullback-extreme-leverage-state
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-pullback-extreme-leverage-data
+          path: extremeData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ccxt==4.5.99 numpy pandas
+      - run: python pullbackExtremeLeverageMonitor.py --selfTest
+      - name: Observe and persist
+        run: |
+          git -C extremeData config user.name "github-actions[bot]"
+          git -C extremeData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cycles=${{ inputs.cycles || 22 }}
+          successful=0
+          for ((iteration=1; iteration<=cycles; iteration++)); do
+            if python -u pullbackExtremeLeverageMonitor.py extremeData; then
+              git -C extremeData add pullbackLeverageState.json pullbackLeverageJournal.jsonl
+              git -C extremeData diff --cached --quiet || git -C extremeData commit -m "Record extreme leverage worker public market observation"
+              git -C extremeData push origin HEAD:live-pullback-extreme-leverage-data
+              successful=$((successful+1))
+            else
+              echo "::warning::Observation failed; previous state retained"
+              if [ "${{ github.event_name }}" = "push" ] && [ "$iteration" -eq 1 ]; then exit 1; fi
+            fi
+            if [ "$iteration" -lt "$cycles" ]; then sleep 900; fi
+          done
+          test "$successful" -gt 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pullback-extreme-leverage-observation
+          path: extremeData/pullbackLeverageState.json
+          retention-days: 7
