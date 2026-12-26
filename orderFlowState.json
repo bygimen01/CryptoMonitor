@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-26T15:56:30.054217+00:00",
+  "lastObservation": "2026-12-26T16:00:31.141112+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 33981,
+      "validFrames": 34809,
       "rawSignals": 0,
       "flowConfirmed": 0,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 33457,
+      "validFrames": 34302,
       "rawSignals": 0,
       "flowConfirmed": 0,
       "costEligible": 0,
@@ -279,26 +279,26 @@
     }
   },
   "runs": 1,
-  "runSeconds": 9210.3,
+  "runSeconds": 9451.4,
   "currentRunFeedMessages": {
-    "BTCStaleGateDepth": 275,
-    "ETHStaleGateDepth": 277,
-    "binanceBook": 174001,
-    "bybitBook": 312257,
-    "binanceTrades": 162917,
-    "gateBbo": 391272,
-    "gateDepth": 183206,
-    "gateTrades": 93615,
-    "gateMarks": 14539,
-    "BTCSynchronizedDepth": 35180,
-    "bybitTrades": 216782,
-    "ETHSynchronizedDepth": 34634,
-    "ETHGateBboMismatch": 1770,
-    "BTCGateBboMismatch": 1226
+    "BTCStaleGateDepth": 314,
+    "ETHStaleGateDepth": 291,
+    "binanceBook": 178427,
+    "bybitBook": 319062,
+    "binanceTrades": 165645,
+    "gateBbo": 398298,
+    "gateDepth": 187989,
+    "gateTrades": 95166,
+    "gateMarks": 14861,
+    "BTCSynchronizedDepth": 36080,
+    "bybitTrades": 220221,
+    "ETHSynchronizedDepth": 35555,
+    "ETHGateBboMismatch": 1795,
+    "BTCGateBboMismatch": 1247
   },
   "currentRunValidFrames": {
-    "BTC": 33981,
-    "ETH": 33457
+    "BTC": 34809,
+    "ETH": 34302
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {},
@@ -307,13 +307,13 @@
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798300800
+      "fundingNext": 1798329600
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798300800
+      "fundingNext": 1798329600
     }
   }
 }
