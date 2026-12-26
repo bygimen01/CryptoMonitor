@@ -3,7 +3,6 @@ on:
   push:
     paths:
       - '.github/workflows/monitor.yml'
-      - 'cryptoMonitor.py'
   workflow_dispatch:
   schedule:
     - cron: '7 */6 * * *'
@@ -13,35 +12,6 @@ concurrency:
   group: crypto-monitor
   cancel-in-progress: false
 jobs:
-  monitor:
-    runs-on: ubuntu-latest
-    timeout-minutes: 355
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-      - run: python cryptoMonitor.py --selfTest
-      - run: python cryptoMonitor.py --once
-      - run: python cryptoMonitor.py --minutes 340
-      - name: Save accumulated data
-        if: always()
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          if [ -f cryptoMarkets.db ]; then
-            git add cryptoMarkets.db cryptoReport.csv
-            git diff --cached --quiet || git commit -m "Update market observations"
-            git push
-          fi
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: crypto-report
-          path: |
-            cryptoMarkets.db
-            cryptoReport.csv
-
   pullback:
     uses: ./.github/workflows/pullbackLiveMonitor.yml
     with:
