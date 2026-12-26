@@ -1,0 +1,318 @@
+{
+  "version": 1,
+  "mode": "publicQuotesPaperOnly",
+  "initialCapital": 1000.0,
+  "marginFraction": 0.05,
+  "delayMs": 250,
+  "extraSlippageBps": 1.0,
+  "lastObservation": "2026-12-26T13:23:20.661983+00:00",
+  "portfolios": {
+    "10": {
+      "leverage": 10,
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "position": null,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "uncertainClosures": 0,
+      "fees": 0.0,
+      "realizedPnl": 0.0,
+      "maxDrawdown": 0.0,
+      "peakEquity": 1000.0,
+      "entrySignals": 0,
+      "skippedEntries": 0
+    },
+    "50": {
+      "leverage": 50,
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "position": null,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "uncertainClosures": 0,
+      "fees": 0.0,
+      "realizedPnl": 0.0,
+      "maxDrawdown": 0.0,
+      "peakEquity": 1000.0,
+      "entrySignals": 0,
+      "skippedEntries": 0
+    },
+    "75": {
+      "leverage": 75,
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "position": null,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "uncertainClosures": 0,
+      "fees": 0.0,
+      "realizedPnl": 0.0,
+      "maxDrawdown": 0.0,
+      "peakEquity": 1000.0,
+      "entrySignals": 0,
+      "skippedEntries": 0
+    },
+    "100": {
+      "leverage": 100,
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "position": null,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "uncertainClosures": 0,
+      "fees": 0.0,
+      "realizedPnl": 0.0,
+      "maxDrawdown": 0.0,
+      "peakEquity": 1000.0,
+      "entrySignals": 0,
+      "skippedEntries": 0
+    },
+    "150": {
+      "leverage": 150,
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "position": null,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "uncertainClosures": 0,
+      "fees": 0.0,
+      "realizedPnl": 0.0,
+      "maxDrawdown": 0.0,
+      "peakEquity": 1000.0,
+      "entrySignals": 0,
+      "skippedEntries": 0
+    },
+    "200": {
+      "leverage": 200,
+      "cash": 1000.0,
+      "equity": 1000.0,
+      "position": null,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "uncertainClosures": 0,
+      "fees": 0.0,
+      "realizedPnl": 0.0,
+      "maxDrawdown": 0.0,
+      "peakEquity": 1000.0,
+      "entrySignals": 0,
+      "skippedEntries": 0
+    }
+  },
+  "diagnostics": {
+    "BTC": {
+      "validFrames": 33,
+      "rawSignals": 0,
+      "flowConfirmed": 0,
+      "costEligible": 0,
+      "maxLeadGapBps": 0.4657433856896306,
+      "maxCostEligibleGapBps": 0.0,
+      "markouts": {
+        "1": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "3": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "10": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "30": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        }
+      },
+      "confirmedMarkouts": {
+        "1": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "3": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "10": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "30": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        }
+      },
+      "eligibleMarkouts": {
+        "1": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "3": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "10": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "30": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        }
+      }
+    },
+    "ETH": {
+      "validFrames": 29,
+      "rawSignals": 0,
+      "flowConfirmed": 0,
+      "costEligible": 0,
+      "maxLeadGapBps": 0.12675514997288737,
+      "maxCostEligibleGapBps": 0.0,
+      "markouts": {
+        "1": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "3": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "10": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "30": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        }
+      },
+      "confirmedMarkouts": {
+        "1": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "3": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "10": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "30": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        }
+      },
+      "eligibleMarkouts": {
+        "1": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "3": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "10": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        },
+        "30": {
+          "count": 0,
+          "positive": 0,
+          "sumNetBps": 0.0,
+          "missing": 0
+        }
+      }
+    }
+  },
+  "runs": 1,
+  "runSeconds": 20.9,
+  "currentRunFeedMessages": {
+    "BTCStaleGateDepth": 4,
+    "ETHStaleGateDepth": 5,
+    "binanceBook": 380,
+    "bybitBook": 838,
+    "binanceTrades": 339,
+    "gateBbo": 896,
+    "gateDepth": 391,
+    "gateTrades": 157,
+    "gateMarks": 35,
+    "BTCSynchronizedDepth": 77,
+    "bybitTrades": 531,
+    "ETHSynchronizedDepth": 72,
+    "ETHGateBboMismatch": 4
+  },
+  "currentRunValidFrames": {
+    "BTC": 33,
+    "ETH": 29
+  },
+  "lastValidAgeSeconds": 0.0,
+  "currentRunErrors": {},
+  "contractMetadata": {
+    "BTC": {
+      "takerFee": 0.00075,
+      "contractSize": 0.0001,
+      "maximumLeverage": 200.0,
+      "fundingNext": 1798300800
+    },
+    "ETH": {
+      "takerFee": 0.00075,
+      "contractSize": 0.01,
+      "maximumLeverage": 200.0,
+      "fundingNext": 1798300800
+    }
+  }
+}
