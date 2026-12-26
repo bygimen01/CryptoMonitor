@@ -1,0 +1,57 @@
+name: Pullback Leveraged Futures Forward Monitor
+on:
+  workflow_dispatch:
+    inputs:
+      cycles:
+        type: number
+        default: 22
+  schedule:
+    - cron: '13 */6 * * *'
+  push:
+    paths:
+      - pullbackLeverageMonitor.py
+      - .github/workflows/pullbackLeverageMonitor.yml
+permissions:
+  contents: write
+concurrency:
+  group: pullback-leverage-state
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-pullback-leverage-data
+          path: leverageData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install ccxt==4.5.99 numpy pandas
+      - run: python pullbackLeverageMonitor.py --selfTest
+      - name: Observe and persist
+        run: |
+          git -C leverageData config user.name "github-actions[bot]"
+          git -C leverageData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cycles=${{ inputs.cycles || 22 }}
+          successful=0
+          for ((iteration=1; iteration<=cycles; iteration++)); do
+            if python -u pullbackLeverageMonitor.py leverageData; then
+              git -C leverageData add pullbackLeverageState.json pullbackLeverageJournal.jsonl
+              git -C leverageData diff --cached --quiet || git -C leverageData commit -m "Record leveraged worker public market observation"
+              git -C leverageData push origin HEAD:live-pullback-leverage-data
+              successful=$((successful+1))
+            else
+              echo "::warning::Observation failed; previous state retained"
+              if [ "${{ github.event_name }}" = "push" ] && [ "$iteration" -eq 1 ]; then exit 1; fi
+            fi
+            if [ "$iteration" -lt "$cycles" ]; then sleep 900; fi
+          done
+          test "$successful" -gt 0
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pullback-leverage-observation
+          path: leverageData/pullbackLeverageState.json
+          retention-days: 7
