@@ -1,0 +1,73 @@
+name: Order Flow Lead Lag Forward Research
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        type: number
+        default: 330
+  schedule:
+    - cron: '31 */6 * * *'
+  push:
+    paths:
+      - orderFlowLeadLagMonitor.py
+      - .github/workflows/orderFlowLeadLagMonitor.yml
+permissions:
+  contents: write
+concurrency:
+  group: order-flow-lead-lag-state
+  cancel-in-progress: false
+jobs:
+  observe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-order-flow-data
+          path: flowData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install websockets==16.0
+      - run: python orderFlowLeadLagMonitor.py --selfTest
+      - name: Observe live order flow and persist
+        run: |
+          git -C flowData config user.name "github-actions[bot]"
+          git -C flowData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          persist() {
+            if [ -f flowData/orderFlowState.json ]; then
+              git -C flowData add orderFlowState.json orderFlowTrades.jsonl
+              git -C flowData diff --cached --quiet || git -C flowData commit -m "Record public order flow research"
+              git -C flowData push origin HEAD:live-order-flow-data
+            fi
+          }
+          minutes=${{ inputs.minutes || 330 }}
+          python -u orderFlowLeadLagMonitor.py --minutes "$minutes" --directory flowData &
+          workerPid=$!
+          sleep 35
+          persist
+          if kill -0 "$workerPid" 2>/dev/null; then
+            sleep 35
+            persist
+          fi
+          while kill -0 "$workerPid" 2>/dev/null; do
+            for ((iteration=0; iteration<8; iteration++)); do
+              if ! kill -0 "$workerPid" 2>/dev/null; then break; fi
+              sleep 30
+            done
+            persist
+          done
+          status=0
+          wait "$workerPid" || status=$?
+          persist
+          exit "$status"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: order-flow-public-samples
+          path: |
+            flowData/orderFlowState.json
+            flowData/orderFlowTrades.jsonl
+            flowData/orderFlowSamples.jsonl.gz
+          retention-days: 7
