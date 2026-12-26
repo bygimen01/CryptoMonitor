@@ -3,19 +3,8 @@
   "strategy": "fixed-pullback-4h-growth-45",
   "venue": "gate",
   "initialCapital": 1000.0,
-  "cash": 1000.1233341034,
+  "cash": 1013.090393950408,
   "positions": {
-    "AVAX": {
-      "side": -1,
-      "contracts": 75.0,
-      "contractSize": 1.0,
-      "entryPrice": 5.92388,
-      "entryFee": 0.2221455,
-      "openedAt": 1798236773407,
-      "fundingCursor": 1798243200000,
-      "nextFunding": 1798272000000,
-      "funding": 0.0041389650000000005
-    },
     "ETH": {
       "side": -1,
       "contracts": 28.4,
@@ -23,22 +12,22 @@
       "entryPrice": 1581.78,
       "entryFee": 0.22461276,
       "openedAt": 1798244082033,
-      "fundingCursor": 1798244082033,
-      "nextFunding": 1798272000000,
-      "funding": 0.0
+      "fundingCursor": 1798272000000,
+      "nextFunding": 1798300800000,
+      "funding": -0.027496762992
     }
   },
-  "fees": 0.8908862599999999,
-  "funding": -0.0317796366,
-  "realizedPnl": 0.5659533983999566,
-  "closedTrades": 1,
-  "wins": 1,
+  "fees": 1.10641276,
+  "funding": -0.087193289592,
+  "realizedPnl": 13.342503473399953,
+  "closedTrades": 2,
+  "wins": 2,
   "peakEquity": 1020.3265756833998,
   "maxDrawdown": 0.006699490411616327,
   "blocked": {},
-  "lastObservation": "2026-12-26T07:53:19.682586+00:00",
-  "equity": 1015.5188130033999,
-  "grossExposure": 877.6822,
-  "grossExposureRatio": 0.8642697592221381,
+  "lastObservation": "2026-12-26T08:08:38.244778+00:00",
+  "equity": 1016.917646110408,
+  "grossExposure": 445.17568,
+  "grossExposureRatio": 0.437769648016971,
   "maxGrossExposureRatio": 0.9009913414523436
 }
