@@ -1,0 +1,249 @@
+{
+  "version": 1,
+  "mode": "paperIsolatedMargin",
+  "initialCapital": 1000.0,
+  "lastObservation": "2026-12-26T12:41:00.281290+00:00",
+  "observationGaps": 0,
+  "portfolios": {
+    "50": {
+      "leverage": 50,
+      "cash": 995.00035868,
+      "equity": 989.9370655500015,
+      "positions": {
+        "ETH": {
+          "side": -1,
+          "contracts": 636.2,
+          "contractSize": 0.01,
+          "entryPrice": 1571.72,
+          "entryFee": 4.999641320000001,
+          "margin": 199.98565280000003,
+          "openedAt": 1798288858058,
+          "markCursor": 1798288800000,
+          "fundingCursor": 1798288858058,
+          "nextFunding": 1798300800000,
+          "funding": 0.0
+        }
+      },
+      "blocked": {},
+      "fees": 4.999641320000001,
+      "funding": 0.0,
+      "realizedPnl": 0.0,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "peakEquity": 1000.0,
+      "maxDrawdown": 0.010062934449998506,
+      "grossExposure": 9999.34626,
+      "lockedMargin": 199.98565280000003,
+      "signalRiskLimits": {
+        "ETH": {
+          "maxLeverage": 200.0,
+          "requestedLeverage": 50,
+          "maxNotionalAtRequestedLeverage": 15000000.0,
+          "eligible": true
+        }
+      },
+      "positionValuation": {
+        "ETH": {
+          "exitQuote": 1571.7299999999998,
+          "estimatedExitFee": 4.999673130000001,
+          "unrealizedPnl": -0.0636199999984956,
+          "notional": 9999.34626,
+          "isolatedCollateral": 199.98565280000003
+        }
+      }
+    },
+    "75": {
+      "leverage": 75,
+      "cash": 992.50053802,
+      "equity": 984.905598324998,
+      "positions": {
+        "ETH": {
+          "side": -1,
+          "contracts": 954.3,
+          "contractSize": 0.01,
+          "entryPrice": 1571.72,
+          "entryFee": 7.49946198,
+          "margin": 199.9856528,
+          "openedAt": 1798288858058,
+          "markCursor": 1798288800000,
+          "fundingCursor": 1798288858058,
+          "nextFunding": 1798300800000,
+          "funding": 0.0
+        }
+      },
+      "blocked": {},
+      "fees": 7.49946198,
+      "funding": 0.0,
+      "realizedPnl": 0.0,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "peakEquity": 1000.0,
+      "maxDrawdown": 0.015094401675001978,
+      "grossExposure": 14999.019390000001,
+      "lockedMargin": 199.9856528,
+      "signalRiskLimits": {
+        "ETH": {
+          "maxLeverage": 200.0,
+          "requestedLeverage": 75,
+          "maxNotionalAtRequestedLeverage": 5000000.0,
+          "eligible": true
+        }
+      },
+      "positionValuation": {
+        "ETH": {
+          "exitQuote": 1571.7300000000002,
+          "estimatedExitFee": 7.499509695,
+          "unrealizedPnl": -0.09543000000208303,
+          "notional": 14999.019390000001,
+          "isolatedCollateral": 199.9856528
+        }
+      }
+    },
+    "100": {
+      "leverage": 100,
+      "cash": 990.00071736,
+      "equity": 979.874131100003,
+      "positions": {
+        "ETH": {
+          "side": -1,
+          "contracts": 1272.4,
+          "contractSize": 0.01,
+          "entryPrice": 1571.72,
+          "entryFee": 9.999282640000002,
+          "margin": 199.98565280000003,
+          "openedAt": 1798288858058,
+          "markCursor": 1798288800000,
+          "fundingCursor": 1798288858058,
+          "nextFunding": 1798300800000,
+          "funding": 0.0
+        }
+      },
+      "blocked": {},
+      "fees": 9.999282640000002,
+      "funding": 0.0,
+      "realizedPnl": 0.0,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "peakEquity": 1000.0,
+      "maxDrawdown": 0.020125868899997013,
+      "grossExposure": 19998.69252,
+      "lockedMargin": 199.98565280000003,
+      "signalRiskLimits": {
+        "ETH": {
+          "maxLeverage": 200.0,
+          "requestedLeverage": 100,
+          "maxNotionalAtRequestedLeverage": 3000000.0,
+          "eligible": true
+        }
+      },
+      "positionValuation": {
+        "ETH": {
+          "exitQuote": 1571.7299999999998,
+          "estimatedExitFee": 9.999346260000001,
+          "unrealizedPnl": -0.1272399999969912,
+          "notional": 19998.69252,
+          "isolatedCollateral": 199.98565280000003
+        }
+      }
+    },
+    "150": {
+      "leverage": 150,
+      "cash": 985.00029018,
+      "equity": 969.8096149250044,
+      "positions": {
+        "ETH": {
+          "side": -1,
+          "contracts": 1908.7,
+          "contractSize": 0.01,
+          "entryPrice": 1571.7200000000003,
+          "entryFee": 14.999709820000001,
+          "margin": 199.99613093333335,
+          "openedAt": 1798288858058,
+          "markCursor": 1798288800000,
+          "fundingCursor": 1798288858058,
+          "nextFunding": 1798300800000,
+          "funding": 0.0
+        }
+      },
+      "blocked": {},
+      "fees": 14.999709820000001,
+      "funding": 0.0,
+      "realizedPnl": 0.0,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "peakEquity": 1000.0,
+      "maxDrawdown": 0.030190385074995607,
+      "grossExposure": 29999.61051,
+      "lockedMargin": 199.99613093333335,
+      "signalRiskLimits": {
+        "ETH": {
+          "maxLeverage": 200.0,
+          "requestedLeverage": 150,
+          "maxNotionalAtRequestedLeverage": 1500000.0,
+          "eligible": true
+        }
+      },
+      "positionValuation": {
+        "ETH": {
+          "exitQuote": 1571.73,
+          "estimatedExitFee": 14.999805255,
+          "unrealizedPnl": -0.1908699999954865,
+          "notional": 29999.61051,
+          "isolatedCollateral": 199.99613093333335
+        }
+      }
+    },
+    "200": {
+      "leverage": 200,
+      "cash": 980.00005362,
+      "equity": 959.3640493700007,
+      "positions": {
+        "ETH": {
+          "side": -1,
+          "contracts": 2545.0,
+          "contractSize": 0.01,
+          "entryPrice": 1571.7050200392928,
+          "entryFee": 19.99994638,
+          "margin": 199.9994638,
+          "openedAt": 1798288858058,
+          "markCursor": 1798288800000,
+          "fundingCursor": 1798288858058,
+          "nextFunding": 1798300800000,
+          "funding": 0.0
+        }
+      },
+      "blocked": {},
+      "fees": 19.99994638,
+      "funding": 0.0,
+      "realizedPnl": 0.0,
+      "closedTrades": 0,
+      "wins": 0,
+      "liquidations": 0,
+      "peakEquity": 1000.0,
+      "maxDrawdown": 0.04063595062999936,
+      "grossExposure": 40000.5285,
+      "lockedMargin": 199.9994638,
+      "signalRiskLimits": {
+        "ETH": {
+          "maxLeverage": 200.0,
+          "requestedLeverage": 200,
+          "maxNotionalAtRequestedLeverage": 1000000.0,
+          "eligible": true
+        }
+      },
+      "positionValuation": {
+        "ETH": {
+          "exitQuote": 1571.73,
+          "estimatedExitFee": 20.00026425,
+          "unrealizedPnl": -0.6357399999993049,
+          "notional": 40000.5285,
+          "isolatedCollateral": 199.9994638
+        }
+      }
+    }
+  }
+}
