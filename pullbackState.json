@@ -2,19 +2,8 @@
   "version": 1,
   "venue": "gate",
   "initialCapital": 1000.0,
-  "cash": 999.619197078,
+  "cash": 1003.3265724007999,
   "positions": {
-    "LINK": {
-      "side": -1,
-      "contracts": 49.0,
-      "contractSize": 1.0,
-      "entryPrice": 8.022408163265306,
-      "entryFee": 0.19654899999999997,
-      "openedAt": 1798202060941,
-      "fundingCursor": 1798214400000,
-      "nextFunding": 1798243200000,
-      "funding": -0.014413349999999998
-    },
     "AVAX": {
       "side": -1,
       "contracts": 66.0,
@@ -22,21 +11,32 @@
       "entryPrice": 6.019,
       "entryFee": 0.19862700000000003,
       "openedAt": 1798202061363,
-      "fundingCursor": 1798214400000,
-      "nextFunding": 1798243200000,
-      "funding": 0.028786428000000003
+      "fundingCursor": 1798243200000,
+      "nextFunding": 1798272000000,
+      "funding": 0.032428717200000005
+    },
+    "ETH": {
+      "side": -1,
+      "contracts": 25.4,
+      "contractSize": 0.01,
+      "entryPrice": 1585.47,
+      "entryFee": 0.20135469,
+      "openedAt": 1798243736346,
+      "fundingCursor": 1798243736346,
+      "nextFunding": 1798272000000,
+      "funding": 0.0
     }
   },
-  "fees": 0.39517599999999997,
-  "funding": 0.014373078000000004,
-  "realizedPnl": 0.0,
-  "closedTrades": 0,
-  "wins": 0,
+  "fees": 0.7910141900000001,
+  "funding": -0.013413409199999992,
+  "realizedPnl": 3.694125373600001,
+  "closedTrades": 1,
+  "wins": 1,
   "peakEquity": 1018.055432078,
   "maxDrawdown": 0.010495833196616622,
   "blocked": {},
-  "lastObservation": "2026-12-25T23:53:40.628905+00:00",
-  "equity": 1007.947380578,
-  "grossExposure": 781.633,
+  "lastObservation": "2026-12-26T00:08:58.964503+00:00",
+  "equity": 1009.3292504408,
+  "grossExposure": 793.5639199999999,
   "observationGaps": 1
 }
