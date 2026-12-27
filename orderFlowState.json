@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-27T07:58:49.846169+00:00",
+  "lastObservation": "2026-12-27T08:02:50.877542+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 165100,
+      "validFrames": 166021,
       "rawSignals": 0,
       "flowConfirmed": 0,
       "costEligible": 0,
@@ -192,11 +192,11 @@
       }
     },
     "ETH": {
-      "validFrames": 162517,
+      "validFrames": 163398,
       "rawSignals": 0,
       "flowConfirmed": 0,
       "costEligible": 0,
-      "maxLeadGapBps": 1.9169374763704325,
+      "maxLeadGapBps": 2.1063238965110456,
       "maxCostEligibleGapBps": 0.0,
       "markouts": {
         "1": {
@@ -279,27 +279,27 @@
     }
   },
   "runs": 3,
-  "runSeconds": 5836.0,
+  "runSeconds": 6077.1,
   "currentRunFeedMessages": {
-    "BTCStaleGateDepth": 256,
-    "ETHStaleGateDepth": 146,
-    "binanceBook": 108642,
-    "bybitBook": 261549,
-    "binanceTrades": 141709,
-    "gateDepth": 116319,
-    "gateBbo": 289035,
-    "BTCSynchronizedDepth": 22213,
-    "gateTrades": 82473,
-    "bybitTrades": 181186,
-    "gateMarks": 9317,
-    "ETHSynchronizedDepth": 21841,
-    "ETHGateBboMismatch": 1254,
-    "BTCGateBboMismatch": 772,
+    "BTCStaleGateDepth": 258,
+    "ETHStaleGateDepth": 150,
+    "binanceBook": 113252,
+    "bybitBook": 271891,
+    "binanceTrades": 147124,
+    "gateDepth": 121132,
+    "gateBbo": 300354,
+    "BTCSynchronizedDepth": 23142,
+    "gateTrades": 85124,
+    "bybitTrades": 189418,
+    "gateMarks": 9749,
+    "ETHSynchronizedDepth": 22737,
+    "ETHGateBboMismatch": 1314,
+    "BTCGateBboMismatch": 801,
     "bybitReconnect": 1
   },
   "currentRunValidFrames": {
-    "BTC": 21021,
-    "ETH": 20975
+    "BTC": 21942,
+    "ETH": 21856
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {
@@ -310,13 +310,13 @@
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798358400
+      "fundingNext": 1798387200
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798358400
+      "fundingNext": 1798387200
     }
   }
 }
