@@ -25,12 +25,12 @@ def writeJson(path,value):
     temporary.replace(path)
 
 def fetch(directory,market,asset,period,date,missing):
-    symbol=asset+'USDT'
+    symbol='1000PEPEUSDT' if market=='futures' and asset=='PEPE' else asset+'USDT'
     kind='spot' if market=='spot' else 'futures/um'
     path=directory/market/'5m'/asset/(date+'.npz')
     key=f'{market}/{asset}/{date}'
     if path.exists(): return key,'cached',None
-    if key in missing and time.time()-missing[key].get('checkedAt',0)<7*86400: return key,'previousMissing',missing[key]
+    if key in missing and missing[key].get('symbol')==symbol and time.time()-missing[key].get('checkedAt',0)<7*86400: return key,'previousMissing',missing[key]
     url=f'{baseUrl}/{kind}/{period}/klines/{symbol}/5m/{symbol}-5m-{date}.zip'
     start=pd.Timestamp(date+('-01' if period=='monthly' else ''),tz='UTC')
     end=start+(pd.offsets.MonthBegin(1) if period=='monthly' else pd.Timedelta(days=1))
@@ -55,10 +55,10 @@ def fetch(directory,market,asset,period,date,missing):
             return key,'downloaded',dict(rows=len(values),size=path.stat().st_size)
         except urllib.error.HTTPError as error:
             if error.code==404:
-                return key,'missing',dict(reason='HTTP 404',checkedAt=time.time())
-            if attempt==2: return key,'error',dict(reason=str(error),checkedAt=time.time())
+                return key,'missing',dict(reason='HTTP 404',symbol=symbol,checkedAt=time.time())
+            if attempt==2: return key,'error',dict(reason=str(error),symbol=symbol,checkedAt=time.time())
         except Exception as error:
-            if isinstance(error,ValueError) or attempt==2: return key,'error',dict(reason=str(error),checkedAt=time.time())
+            if isinstance(error,ValueError) or attempt==2: return key,'error',dict(reason=str(error),symbol=symbol,checkedAt=time.time())
         time.sleep(2**attempt)
 
 def main(directory,markets,start,through,workers):
@@ -90,7 +90,7 @@ def main(directory,markets,start,through,workers):
             for path in folder.glob('????-??-??.npz'):
                 if (folder/(path.stem[:7]+'.npz')).exists(): path.unlink()
     files=list(directory.rglob('*.npz'))
-    manifest=dict(version=1,provider='Binance public historical archives',markets=markets,assets=assets,baseIntervalSeconds=step,columns=['unixSecondsUTC','open','high','low','close','quoteVolume'],start=start,through=str(last.date()),lastRun=datetime.now(timezone.utc).isoformat(),files=len(files),bytes=sum(path.stat().st_size for path in files),stats=stats,unavailable=failures)
+    manifest=dict(version=1,provider='Binance public historical archives',markets=markets,assets=assets,baseIntervalSeconds=step,symbolOverrides={'futures':{'PEPE':'1000PEPEUSDT'}},columns=['unixSecondsUTC','open','high','low','close','quoteVolume'],start=start,through=str(last.date()),lastRun=datetime.now(timezone.utc).isoformat(),files=len(files),bytes=sum(path.stat().st_size for path in files),stats=stats,unavailable=failures)
     writeJson(manifestPath,manifest)
     print(json.dumps({key:value for key,value in manifest.items() if key!='unavailable'}),flush=True)
     if not files: raise RuntimeError('No market data available')
