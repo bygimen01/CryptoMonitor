@@ -1,0 +1,399 @@
+{
+  "version": 1,
+  "mode": "paperSpotPublicQuotesResearchOnly",
+  "initialCapital": 1000.0,
+  "cash": 1000.0,
+  "equity": 1000.0,
+  "positions": {},
+  "closedTrades": 0,
+  "wins": 0,
+  "realizedPnl": 0.0,
+  "totalFees": 0.0,
+  "peakEquity": 1000.0,
+  "maxDrawdown": 0.0,
+  "scans": 15,
+  "signals": 3,
+  "skipped": 3,
+  "observationGaps": 0,
+  "lastObservation": "2026-12-27T22:27:04.294359+00:00",
+  "lastSignalCandles": {
+    "ETH": 1798408800,
+    "PEPE": 1798408800,
+    "LINK": 1798408800
+  },
+  "lastScanBoundary": 1798409700,
+  "errors": {},
+  "assetStats": {},
+  "parameters": {
+    "ETH": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "LINK": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "AVAX": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "DOGE": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "BTC": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "ETC": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "FIL": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "AAVE": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "BNB": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "ADA": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "SOL": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "XRP": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "LTC": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "BCH": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "DOT": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "UNI": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "TRX": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "NEAR": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "ATOM": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "SUI": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "INJ": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "APT": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "HBAR": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "ARB": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "PEPE": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "WIF": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    },
+    "OP": {
+      "window": 24,
+      "target": 0.012,
+      "stop": 0.008,
+      "maxBars": 8
+    }
+  },
+  "staleValuations": [],
+  "liquidAssets": [
+    "XRP",
+    "UNI",
+    "BNB",
+    "SOL",
+    "ETH",
+    "BTC",
+    "INJ",
+    "PEPE",
+    "DOGE",
+    "NEAR",
+    "ADA",
+    "LINK",
+    "AVAX",
+    "LTC",
+    "AAVE"
+  ],
+  "lastSignals": {
+    "INJ": {
+      "candle": 1798408800,
+      "close": 5.14,
+      "lower": 5.099,
+      "upper": 5.217,
+      "width": 0.022957198443579657,
+      "location": 0.3474576271186413,
+      "slope": 0.002633578090093125,
+      "volume": 3302663.3877000003,
+      "signal": false,
+      "score": 0.011857721256996067
+    },
+    "BTC": {
+      "candle": 1798408800,
+      "close": 49839.6,
+      "lower": 49459.3,
+      "upper": 50417.9,
+      "width": 0.019233701715102018,
+      "location": 0.39672438973502633,
+      "slope": 0.0029221746062724208,
+      "volume": 455567451.8723999,
+      "signal": false,
+      "score": 0.008979311527179365
+    },
+    "BNB": {
+      "candle": 1798408800,
+      "close": 468.5,
+      "lower": 466.3,
+      "upper": 472.9,
+      "width": 0.014087513340448166,
+      "location": 0.3333333333333333,
+      "slope": 0.0029148433555029607,
+      "volume": 6079986.4425,
+      "signal": false,
+      "score": 0.007272001139910864
+    },
+    "UNI": {
+      "candle": 1798408800,
+      "close": 4.6,
+      "lower": 4.547,
+      "upper": 4.659,
+      "width": 0.024347826086956546,
+      "location": 0.4732142857142847,
+      "slope": 0.0031666975041936274,
+      "volume": 5351653.02549,
+      "signal": false,
+      "score": 0.009741309050683844
+    },
+    "SOL": {
+      "candle": 1798408800,
+      "close": 60.5,
+      "lower": 60.15,
+      "upper": 61.35,
+      "width": 0.0198347107438017,
+      "location": 0.2916666666666672,
+      "slope": 0.0036969354019225076,
+      "volume": 30162209.29325,
+      "signal": false,
+      "score": 0.010257467356447867
+    },
+    "ETH": {
+      "candle": 1798408800,
+      "close": 1592.52,
+      "lower": 1581.66,
+      "upper": 1618.66,
+      "width": 0.023233617160224047,
+      "location": 0.2935135135135108,
+      "slope": 0.004021419153816708,
+      "volume": 139139387.090396,
+      "signal": true,
+      "score": 0.011706544377450442
+    },
+    "XRP": {
+      "candle": 1798408800,
+      "close": 0.8015,
+      "lower": 0.7961,
+      "upper": 0.8096,
+      "width": 0.016843418590143426,
+      "location": 0.39999999999999836,
+      "slope": 0.0030834075893091395,
+      "volume": 11837397.8592,
+      "signal": false,
+      "score": 0.0077243264685448254
+    },
+    "PEPE": {
+      "candle": 1798408800,
+      "close": 3.781e-06,
+      "lower": 3.761e-06,
+      "upper": 3.876e-06,
+      "width": 0.030415234065062087,
+      "location": 0.1739130434782596,
+      "slope": 0.0057049917495712865,
+      "volume": 6827077.48721574,
+      "signal": true,
+      "score": 0.015998498147182648
+    },
+    "DOGE": {
+      "candle": 1798408800,
+      "close": 0.04868,
+      "lower": 0.04823,
+      "upper": 0.0493,
+      "width": 0.021980279375513445,
+      "location": 0.4205607476635526,
+      "slope": 0.003199699857724614,
+      "volume": 8336909.603433999,
+      "signal": false,
+      "score": 0.009648883523696453
+    },
+    "ADA": {
+      "candle": 1798408800,
+      "close": 0.1256,
+      "lower": 0.12441,
+      "upper": 0.12767,
+      "width": 0.025955414012738848,
+      "location": 0.3650306748466206,
+      "slope": 0.004775824607626378,
+      "volume": 2528160.3145500002,
+      "signal": false,
+      "score": 0.011153957330570183
+    },
+    "NEAR": {
+      "candle": 1798408800,
+      "close": 2.222,
+      "lower": 2.187,
+      "upper": 2.264,
+      "width": 0.034653465346534636,
+      "location": 0.45454545454545664,
+      "slope": 0.002875762203300325,
+      "volume": 6980127.9483,
+      "signal": false,
+      "score": 0.014680210686225532
+    },
+    "LINK": {
+      "candle": 1798408800,
+      "close": 7.816,
+      "lower": 7.765,
+      "upper": 7.96,
+      "width": 0.024948822927328595,
+      "location": 0.26153846153846194,
+      "slope": 0.005218335429784116,
+      "volume": 2066412.58882,
+      "signal": true,
+      "score": 0.012106282087633629
+    },
+    "LTC": {
+      "candle": 1798408800,
+      "close": 42.21,
+      "lower": 42.01,
+      "upper": 42.85,
+      "width": 0.01990049751243789,
+      "location": 0.23809523809524052,
+      "slope": 0.005014357801220171,
+      "volume": 2363849.73666,
+      "signal": false,
+      "score": 0.01009852304023823
+    },
+    "AVAX": {
+      "candle": 1798408800,
+      "close": 5.774,
+      "lower": 5.738,
+      "upper": 5.843,
+      "width": 0.01818496709386899,
+      "location": 0.3428571428571404,
+      "slope": 0.0026108084784410845,
+      "volume": 2022204.950169,
+      "signal": false,
+      "score": 0.00947609445781639
+    },
+    "AAVE": {
+      "candle": 1798408800,
+      "close": 95.56,
+      "lower": 94.73,
+      "upper": 96.72,
+      "width": 0.020824612808706518,
+      "location": 0.4170854271356786,
+      "slope": 0.001953709256478864,
+      "volume": 3961920.59254,
+      "signal": false,
+      "score": 0.010154982039464246
+    }
+  },
+  "lastSuccessfulScan": "2026-12-27T22:27:04.293875+00:00",
+  "currentRun": {
+    "seconds": 3.3,
+    "quotes": 0,
+    "scans": 15,
+    "entries": 0,
+    "exits": 0
+  }
+}
