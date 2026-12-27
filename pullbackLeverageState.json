@@ -2,13 +2,13 @@
   "version": 1,
   "mode": "paperIsolatedMargin",
   "initialCapital": 1000.0,
-  "lastObservation": "2026-12-27T14:20:54.243532+00:00",
+  "lastObservation": "2026-12-27T14:36:11.766502+00:00",
   "observationGaps": 3,
   "portfolios": {
     "50": {
       "leverage": 50,
       "cash": 791.1909060588399,
-      "equity": 797.6540484588406,
+      "equity": 778.6250186988398,
       "positions": {
         "ETH": {
           "side": -1,
@@ -18,7 +18,7 @@
           "entryFee": 3.97535424,
           "margin": 159.0141696,
           "openedAt": 1798377585096,
-          "markCursor": 1798381200000,
+          "markCursor": 1798382160000,
           "fundingCursor": 1798377585096,
           "nextFunding": 1798387200000,
           "funding": 0.0
@@ -34,8 +34,8 @@
       "wins": 0,
       "liquidations": 1,
       "peakEquity": 1000.1474057204674,
-      "maxDrawdown": 0.21295040875320137,
-      "grossExposure": 7940.275199999999,
+      "maxDrawdown": 0.22148973816719697,
+      "grossExposure": 7959.294720000001,
       "lockedMargin": 159.0141696,
       "signalRiskLimits": {
         "ETH": {
@@ -47,10 +47,10 @@
       },
       "positionValuation": {
         "ETH": {
-          "exitQuote": 1590.6,
-          "estimatedExitFee": 3.9701375999999997,
-          "unrealizedPnl": 10.433280000000726,
-          "notional": 7940.275199999999,
+          "exitQuote": 1594.41,
+          "estimatedExitFee": 3.9796473600000004,
+          "unrealizedPnl": -8.586240000000137,
+          "notional": 7959.294720000001,
           "isolatedCollateral": 159.0141696
         }
       }
@@ -58,7 +58,7 @@
     "75": {
       "leverage": 75,
       "cash": 623.7052119679419,
-      "equity": 612.5253829679424,
+      "equity": 589.9207863179427,
       "positions": {
         "ETH": {
           "side": -1,
@@ -68,7 +68,7 @@
           "entryFee": 4.712897150000001,
           "margin": 125.67725733333336,
           "openedAt": 1798358691793,
-          "markCursor": 1798381200000,
+          "markCursor": 1798382160000,
           "fundingCursor": 1798358691793,
           "nextFunding": 1798387200000,
           "funding": 0.0
@@ -85,7 +85,7 @@
       "liquidations": 2,
       "peakEquity": 1000.0,
       "maxDrawdown": 0.44627030018205815,
-      "grossExposure": 9432.258,
+      "grossExposure": 9454.8513,
       "lockedMargin": 125.67725733333336,
       "signalRiskLimits": {
         "ETH": {
@@ -97,10 +97,10 @@
       },
       "positionValuation": {
         "ETH": {
-          "exitQuote": 1590.6000000000001,
-          "estimatedExitFee": 4.716129,
-          "unrealizedPnl": -6.463699999999514,
-          "notional": 9432.258,
+          "exitQuote": 1594.41,
+          "estimatedExitFee": 4.72742565,
+          "unrealizedPnl": -29.05699999999919,
+          "notional": 9454.8513,
           "isolatedCollateral": 125.67725733333336
         }
       }
@@ -108,7 +108,7 @@
     "100": {
       "leverage": 100,
       "cash": 385.91681614765594,
-      "equity": 392.25437264765554,
+      "equity": 373.5950976726547,
       "positions": {
         "ETH": {
           "side": -1,
@@ -118,7 +118,7 @@
           "entryFee": 3.8981087750000003,
           "margin": 77.9621755,
           "openedAt": 1798377585096,
-          "markCursor": 1798381200000,
+          "markCursor": 1798382160000,
           "fundingCursor": 1798377585096,
           "nextFunding": 1798387200000,
           "funding": 0.0
@@ -134,8 +134,8 @@
       "wins": 0,
       "liquidations": 4,
       "peakEquity": 1000.0,
-      "maxDrawdown": 0.6180302671023452,
-      "grossExposure": 7785.987,
+      "maxDrawdown": 0.6264049023273452,
+      "grossExposure": 7804.636950000001,
       "lockedMargin": 77.9621755,
       "signalRiskLimits": {
         "ETH": {
@@ -147,10 +147,10 @@
       },
       "positionValuation": {
         "ETH": {
-          "exitQuote": 1590.6,
-          "estimatedExitFee": 3.8929935,
-          "unrealizedPnl": 10.2305499999996,
-          "notional": 7785.987,
+          "exitQuote": 1594.41,
+          "estimatedExitFee": 3.9023184750000004,
+          "unrealizedPnl": -8.419400000001247,
+          "notional": 7804.636950000001,
           "isolatedCollateral": 77.9621755
         }
       }
