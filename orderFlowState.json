@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-27T10:23:56.552884+00:00",
+  "lastObservation": "2026-12-27T10:27:57.624831+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 197765,
+      "validFrames": 198686,
       "rawSignals": 0,
       "flowConfirmed": 0,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 194121,
+      "validFrames": 194982,
       "rawSignals": 0,
       "flowConfirmed": 0,
       "costEligible": 0,
@@ -279,27 +279,27 @@
     }
   },
   "runs": 3,
-  "runSeconds": 14542.7,
+  "runSeconds": 14783.8,
   "currentRunFeedMessages": {
     "BTCStaleGateDepth": 408,
-    "ETHStaleGateDepth": 184,
-    "binanceBook": 275403,
-    "bybitBook": 701535,
-    "binanceTrades": 402290,
-    "gateDepth": 290322,
-    "gateBbo": 800382,
-    "BTCSynchronizedDepth": 55195,
-    "gateTrades": 230870,
-    "bybitTrades": 527498,
-    "gateMarks": 24978,
-    "ETHSynchronizedDepth": 53897,
-    "ETHGateBboMismatch": 3840,
-    "BTCGateBboMismatch": 2318,
+    "ETHStaleGateDepth": 190,
+    "binanceBook": 279928,
+    "bybitBook": 711132,
+    "binanceTrades": 406249,
+    "gateDepth": 295128,
+    "gateBbo": 810974,
+    "BTCSynchronizedDepth": 56131,
+    "gateTrades": 233400,
+    "bybitTrades": 532167,
+    "gateMarks": 25351,
+    "ETHSynchronizedDepth": 54785,
+    "ETHGateBboMismatch": 3906,
+    "BTCGateBboMismatch": 2342,
     "bybitReconnect": 2
   },
   "currentRunValidFrames": {
-    "BTC": 53686,
-    "ETH": 52579
+    "BTC": 54607,
+    "ETH": 53440
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {
