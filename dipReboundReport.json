@@ -1,0 +1,4029 @@
+{
+  "source": "Binance spot USDT",
+  "assets": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ARB",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BNB",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "INJ",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "OP",
+    "PEPE",
+    "SOL",
+    "SUI",
+    "TRX",
+    "UNI",
+    "WIF",
+    "XRP"
+  ],
+  "exclusions": [
+    "TON"
+  ],
+  "intervalMinutes": 15,
+  "capital": 1000.0,
+  "orderSize": 300.0,
+  "maxPositions": 3,
+  "feePerSide": 0.002,
+  "slippagePerSide": 0.0005,
+  "stressSlippagePerSide": 0.0015,
+  "selection": "Maximize the weaker 2025 half after stress costs, break ties by combined net. Minimum 25 portfolio trades per half and positive net and stress net in both halves. Individual screens require 5 trades per half.",
+  "test": "2026-01-01 to 2026-11-30 UTC",
+  "events2026": {
+    "3": {
+      "count": 4577,
+      "hits": 1586,
+      "medianHitMinutes": 150.0,
+      "meanNetAt6hPct": -0.344,
+      "winAt6hPct": 44.42
+    },
+    "5": {
+      "count": 1201,
+      "hits": 639,
+      "medianHitMinutes": 120.0,
+      "meanNetAt6hPct": -0.05,
+      "winAt6hPct": 49.21
+    },
+    "8": {
+      "count": 218,
+      "hits": 123,
+      "medianHitMinutes": 60.0,
+      "meanNetAt6hPct": 0.648,
+      "winAt6hPct": 56.42
+    },
+    "12": {
+      "count": 16,
+      "hits": 10,
+      "medianHitMinutes": 52.5,
+      "meanNetAt6hPct": 2.49,
+      "winAt6hPct": 68.75
+    }
+  },
+  "configurations": 2160,
+  "eligible": 5,
+  "individual": {
+    "AAVE": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 58,
+        "net": 116.3,
+        "stress": 81.3
+      },
+      "second": {
+        "trades": 19,
+        "net": 67.78,
+        "stress": 56.26
+      },
+      "test": {
+        "trades": 34,
+        "net": 133.47,
+        "stress": 112.82,
+        "gross": 185.27,
+        "skipped": 15,
+        "medianMinutes": 720.0,
+        "wins": 21,
+        "drawdownPct": 6.31,
+        "monthlyNet": {
+          "2026-01": 17.69635,
+          "2026-02": 18.99514,
+          "2026-03": -6.36517,
+          "2026-04": -5.78205,
+          "2026-06": 77.66588,
+          "2026-08": 46.49149,
+          "2026-09": -10.35188,
+          "2026-10": -4.88048
+        },
+        "bestTrade": 38.97063,
+        "worstTrade": -35.32039
+      }
+    },
+    "ADA": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.6,
+        "holdHours": 6.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 33,
+        "net": 36.77,
+        "stress": 16.92
+      },
+      "second": {
+        "trades": 13,
+        "net": 12.59,
+        "stress": 4.78
+      },
+      "test": {
+        "trades": 7,
+        "net": -17.54,
+        "stress": -21.71,
+        "gross": -7.11,
+        "skipped": 1,
+        "medianMinutes": 360.0,
+        "wins": 2,
+        "drawdownPct": 3.56,
+        "monthlyNet": {
+          "2026-01": -14.49642,
+          "2026-02": 11.72646,
+          "2026-06": -2.42329,
+          "2026-08": -8.86194,
+          "2026-09": -3.48961
+        },
+        "bestTrade": 31.32757,
+        "worstTrade": -19.60111
+      }
+    },
+    "APT": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 5.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 7,
+        "net": 41.47,
+        "stress": 37.19
+      },
+      "second": {
+        "trades": 6,
+        "net": 31.43,
+        "stress": 27.77
+      },
+      "test": {
+        "trades": 15,
+        "net": -48.31,
+        "stress": -57.2,
+        "gross": -25.99,
+        "skipped": 4,
+        "medianMinutes": 720.0,
+        "wins": 6,
+        "drawdownPct": 8.11,
+        "monthlyNet": {
+          "2026-01": -3.19531,
+          "2026-02": -19.3384,
+          "2026-05": -7.98547,
+          "2026-06": -15.73126,
+          "2026-09": -4.41719,
+          "2026-10": 2.37072,
+          "2026-11": -0.0101
+        },
+        "bestTrade": 23.50929,
+        "worstTrade": -26.9092
+      }
+    },
+    "ATOM": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 15,
+        "net": 61.06,
+        "stress": 51.94
+      },
+      "second": {
+        "trades": 7,
+        "net": 18.2,
+        "stress": 13.97
+      },
+      "test": {
+        "trades": 11,
+        "net": -38.18,
+        "stress": -44.7,
+        "gross": -21.83,
+        "skipped": 8,
+        "medianMinutes": 720.0,
+        "wins": 4,
+        "drawdownPct": 7.13,
+        "monthlyNet": {
+          "2026-01": 12.95259,
+          "2026-02": -21.10664,
+          "2026-05": -5.02016,
+          "2026-06": -16.52882,
+          "2026-08": -2.25484,
+          "2026-09": -10.29539,
+          "2026-10": 3.86965,
+          "2026-11": 0.19979
+        },
+        "bestTrade": 12.95259,
+        "worstTrade": -25.97165
+      }
+    },
+    "BCH": {
+      "params": {
+        "minimumCycles": 0,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 15,
+        "net": 34.39,
+        "stress": 25.33
+      },
+      "second": {
+        "trades": 6,
+        "net": 21.08,
+        "stress": 17.44
+      },
+      "test": {
+        "trades": 19,
+        "net": 2.4,
+        "stress": -8.99,
+        "gross": 30.99,
+        "skipped": 19,
+        "medianMinutes": 720.0,
+        "wins": 9,
+        "drawdownPct": 8.34,
+        "monthlyNet": {
+          "2026-01": 24.98187,
+          "2026-02": -36.05289,
+          "2026-05": -2.14767,
+          "2026-06": -23.03356,
+          "2026-08": -1.06814,
+          "2026-09": 3.13788,
+          "2026-10": 23.21835,
+          "2026-11": 13.36887
+        },
+        "bestTrade": 17.44746,
+        "worstTrade": -24.00859
+      }
+    },
+    "BNB": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 5.0,
+        "bouncePct": 0.6,
+        "holdHours": 12.0,
+        "targetPct": 2.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 5,
+        "net": 16.26,
+        "stress": 13.23
+      },
+      "second": {
+        "trades": 7,
+        "net": 34.75,
+        "stress": 30.48
+      },
+      "test": {
+        "trades": 1,
+        "net": -7.85,
+        "stress": -8.43,
+        "gross": -6.38,
+        "skipped": 1,
+        "medianMinutes": 720.0,
+        "wins": 0,
+        "drawdownPct": 1.06,
+        "monthlyNet": {
+          "2026-06": -7.84597
+        },
+        "bestTrade": -7.84597,
+        "worstTrade": -7.84597
+      }
+    },
+    "DOGE": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 4.0,
+        "fallPct": 5.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": "trail",
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 46,
+        "net": 29.99,
+        "stress": 2.36
+      },
+      "second": {
+        "trades": 26,
+        "net": 27.58,
+        "stress": 11.94
+      },
+      "test": {
+        "trades": 13,
+        "net": 10.67,
+        "stress": 2.85,
+        "gross": 30.27,
+        "skipped": 7,
+        "medianMinutes": 195.0,
+        "wins": 8,
+        "drawdownPct": 3.45,
+        "monthlyNet": {
+          "2026-01": -17.07261,
+          "2026-02": 13.561,
+          "2026-03": -1.40171,
+          "2026-06": 15.00297,
+          "2026-08": 3.06206,
+          "2026-09": -2.48471
+        },
+        "bestTrade": 24.90942,
+        "worstTrade": -17.01351
+      }
+    },
+    "DOT": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": "trail",
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 41,
+        "net": 32.93,
+        "stress": 8.29
+      },
+      "second": {
+        "trades": 25,
+        "net": 15.26,
+        "stress": 0.25
+      },
+      "test": {
+        "trades": 33,
+        "net": -25.93,
+        "stress": -45.65,
+        "gross": 23.57,
+        "skipped": 10,
+        "medianMinutes": 450.0,
+        "wins": 20,
+        "drawdownPct": 9.15,
+        "monthlyNet": {
+          "2026-01": -14.23777,
+          "2026-02": 32.80552,
+          "2026-05": 1.0164,
+          "2026-06": -19.61712,
+          "2026-08": -7.1284,
+          "2026-09": -36.6325,
+          "2026-10": 13.10406,
+          "2026-11": 4.76375
+        },
+        "bestTrade": 22.12447,
+        "worstTrade": -19.69771
+      }
+    },
+    "ETC": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": "trail",
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 8,
+        "net": 24.25,
+        "stress": 19.41
+      },
+      "second": {
+        "trades": 9,
+        "net": 29.29,
+        "stress": 23.84
+      },
+      "test": {
+        "trades": 7,
+        "net": 8.95,
+        "stress": 4.74,
+        "gross": 19.52,
+        "skipped": 8,
+        "medianMinutes": 195.0,
+        "wins": 6,
+        "drawdownPct": 2.7,
+        "monthlyNet": {
+          "2026-01": 7.59682,
+          "2026-02": -17.35906,
+          "2026-06": 3.32539,
+          "2026-08": 4.06592,
+          "2026-09": 11.32112
+        },
+        "bestTrade": 8.38572,
+        "worstTrade": -17.98236
+      }
+    },
+    "ETH": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 4.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 27,
+        "net": 35.88,
+        "stress": 19.63
+      },
+      "second": {
+        "trades": 18,
+        "net": 40.54,
+        "stress": 29.67
+      },
+      "test": {
+        "trades": 15,
+        "net": -24.37,
+        "stress": -33.31,
+        "gross": -1.94,
+        "skipped": 16,
+        "medianMinutes": 720.0,
+        "wins": 9,
+        "drawdownPct": 6.66,
+        "monthlyNet": {
+          "2026-02": -13.05984,
+          "2026-03": 0.23384,
+          "2026-06": -11.54326
+        },
+        "bestTrade": 12.0418,
+        "worstTrade": -24.1249
+      }
+    },
+    "FIL": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 1.5,
+        "holdHours": 6.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 12,
+        "net": 52.44,
+        "stress": 45.15
+      },
+      "second": {
+        "trades": 24,
+        "net": 130.06,
+        "stress": 115.42
+      },
+      "test": {
+        "trades": 17,
+        "net": -127.73,
+        "stress": -137.66,
+        "gross": -102.8,
+        "skipped": 10,
+        "medianMinutes": 360.0,
+        "wins": 5,
+        "drawdownPct": 13.92,
+        "monthlyNet": {
+          "2026-01": -20.01455,
+          "2026-02": -21.99704,
+          "2026-03": 7.85363,
+          "2026-05": 4.36223,
+          "2026-06": -76.63896,
+          "2026-08": -9.90641,
+          "2026-09": -19.45554,
+          "2026-10": 8.0933,
+          "2026-11": -0.02433
+        },
+        "bestTrade": 10.71978,
+        "worstTrade": -21.99704
+      }
+    },
+    "HBAR": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.0,
+        "holdHours": 6.0,
+        "targetPct": 0.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 68,
+        "net": 118.62,
+        "stress": 77.63
+      },
+      "second": {
+        "trades": 33,
+        "net": 128.2,
+        "stress": 108.16
+      },
+      "test": {
+        "trades": 22,
+        "net": -23.44,
+        "stress": -36.58,
+        "gross": 9.53,
+        "skipped": 3,
+        "medianMinutes": 360.0,
+        "wins": 10,
+        "drawdownPct": 5.98,
+        "monthlyNet": {
+          "2026-01": -6.29477,
+          "2026-02": -0.02503,
+          "2026-05": -23.81638,
+          "2026-06": 9.71909,
+          "2026-08": -9.2692,
+          "2026-09": -15.49201,
+          "2026-10": 16.81486,
+          "2026-11": 4.92383
+        },
+        "bestTrade": 18.78239,
+        "worstTrade": -20.89783
+      }
+    },
+    "LINK": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 29,
+        "net": 43.55,
+        "stress": 26.08
+      },
+      "second": {
+        "trades": 10,
+        "net": 32.47,
+        "stress": 26.41
+      },
+      "test": {
+        "trades": 6,
+        "net": -21.29,
+        "stress": -24.84,
+        "gross": -12.37,
+        "skipped": 8,
+        "medianMinutes": 442.5,
+        "wins": 3,
+        "drawdownPct": 5.27,
+        "monthlyNet": {
+          "2026-01": 10.9414,
+          "2026-02": -17.8819,
+          "2026-06": -7.10648,
+          "2026-08": 1.86915,
+          "2026-10": -19.76092,
+          "2026-11": 10.65275
+        },
+        "bestTrade": 10.9414,
+        "worstTrade": -19.76092
+      }
+    },
+    "LTC": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 0.0,
+        "holdHours": 6.0,
+        "targetPct": 0.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 22,
+        "net": 41.08,
+        "stress": 27.81
+      },
+      "second": {
+        "trades": 10,
+        "net": 37.49,
+        "stress": 31.42
+      },
+      "test": {
+        "trades": 3,
+        "net": -6.97,
+        "stress": -8.75,
+        "gross": -2.49,
+        "skipped": 4,
+        "medianMinutes": 360.0,
+        "wins": 1,
+        "drawdownPct": 2.92,
+        "monthlyNet": {
+          "2026-01": -9.20152,
+          "2026-02": -13.38506,
+          "2026-10": 15.61863
+        },
+        "bestTrade": 15.61863,
+        "worstTrade": -13.38506
+      }
+    },
+    "NEAR": {
+      "params": {
+        "minimumCycles": 0,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 0.6,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 11,
+        "net": 43.27,
+        "stress": 36.59
+      },
+      "second": {
+        "trades": 5,
+        "net": 23.18,
+        "stress": 20.14
+      },
+      "test": {
+        "trades": 14,
+        "net": -34.69,
+        "stress": -43.01,
+        "gross": -13.81,
+        "skipped": 15,
+        "medianMinutes": 720.0,
+        "wins": 6,
+        "drawdownPct": 10.69,
+        "monthlyNet": {
+          "2026-01": 7.76765,
+          "2026-02": -7.20781,
+          "2026-05": -7.52047,
+          "2026-06": -65.25371,
+          "2026-08": -1.18121,
+          "2026-09": -1.62242,
+          "2026-10": 19.37189,
+          "2026-11": 20.9598
+        },
+        "bestTrade": 20.98863,
+        "worstTrade": -33.43436
+      }
+    },
+    "OP": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 4.0,
+        "fallPct": 8.0,
+        "bouncePct": 1.5,
+        "holdHours": 12.0,
+        "targetPct": 1.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 7,
+        "net": 11.34,
+        "stress": 7.13
+      },
+      "second": {
+        "trades": 5,
+        "net": 12.97,
+        "stress": 9.95
+      },
+      "test": {
+        "trades": 10,
+        "net": -23.65,
+        "stress": -29.59,
+        "gross": -8.73,
+        "skipped": 4,
+        "medianMinutes": 142.5,
+        "wins": 7,
+        "drawdownPct": 4.71,
+        "monthlyNet": {
+          "2026-01": 2.04331,
+          "2026-02": -31.04605,
+          "2026-06": 8.93086,
+          "2026-08": -2.8253,
+          "2026-09": 1.36709,
+          "2026-10": -3.81473,
+          "2026-11": 1.69785
+        },
+        "bestTrade": 4.017,
+        "worstTrade": -32.62571
+      }
+    },
+    "PEPE": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 5.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 35,
+        "net": 69.52,
+        "stress": 48.41
+      },
+      "second": {
+        "trades": 5,
+        "net": 13.27,
+        "stress": 10.24
+      },
+      "test": {
+        "trades": 17,
+        "net": 93.16,
+        "stress": 82.78,
+        "gross": 119.19,
+        "skipped": 2,
+        "medianMinutes": 720.0,
+        "wins": 11,
+        "drawdownPct": 5.64,
+        "monthlyNet": {
+          "2026-01": 41.90015,
+          "2026-02": 23.56103,
+          "2026-06": -0.58583,
+          "2026-08": 50.53909,
+          "2026-09": -15.63807,
+          "2026-10": -29.13065,
+          "2026-11": 22.51133
+        },
+        "bestTrade": 41.41366,
+        "worstTrade": -23.47199
+      }
+    },
+    "SOL": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 0.0,
+        "holdHours": 6.0,
+        "targetPct": 1.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 27,
+        "net": 17.92,
+        "stress": 1.7
+      },
+      "second": {
+        "trades": 12,
+        "net": 7.74,
+        "stress": 0.53
+      },
+      "test": {
+        "trades": 7,
+        "net": -20.59,
+        "stress": -24.74,
+        "gross": -10.16,
+        "skipped": 2,
+        "medianMinutes": 60.0,
+        "wins": 5,
+        "drawdownPct": 3.5,
+        "monthlyNet": {
+          "2026-01": -20.37429,
+          "2026-02": -4.86019,
+          "2026-04": 1.46298,
+          "2026-06": 3.18358
+        },
+        "bestTrade": 3.18358,
+        "worstTrade": -20.37429
+      }
+    },
+    "SUI": {
+      "params": {
+        "minimumCycles": 0,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 1.5,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 31,
+        "net": 88.91,
+        "stress": 70.15
+      },
+      "second": {
+        "trades": 16,
+        "net": 33.13,
+        "stress": 23.47
+      },
+      "test": {
+        "trades": 15,
+        "net": -122.25,
+        "stress": -131.0,
+        "gross": -100.31,
+        "skipped": 13,
+        "medianMinutes": 720.0,
+        "wins": 4,
+        "drawdownPct": 12.94,
+        "monthlyNet": {
+          "2026-01": -4.62964,
+          "2026-02": -38.29527,
+          "2026-03": -4.22728,
+          "2026-05": 7.39554,
+          "2026-06": -16.39014,
+          "2026-08": -12.16331,
+          "2026-09": -14.87159,
+          "2026-10": -1.75694,
+          "2026-11": -37.31542
+        },
+        "bestTrade": 9.04788,
+        "worstTrade": -38.29527
+      }
+    },
+    "TRX": {
+      "params": {
+        "minimumCycles": 0,
+        "lookbackHours": 4.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.6,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 16,
+        "net": 26.72,
+        "stress": 17.08
+      },
+      "second": {
+        "trades": 6,
+        "net": 16.93,
+        "stress": 13.3
+      },
+      "test": {
+        "trades": 2,
+        "net": -12.99,
+        "stress": -14.16,
+        "gross": -10.05,
+        "skipped": 2,
+        "medianMinutes": 720.0,
+        "wins": 0,
+        "drawdownPct": 2.66,
+        "monthlyNet": {
+          "2026-10": -12.98901
+        },
+        "bestTrade": -0.72593,
+        "worstTrade": -12.26308
+      }
+    },
+    "UNI": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 8.0,
+        "bouncePct": 1.5,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 5.0
+      },
+      "first": {
+        "trades": 15,
+        "net": 41.18,
+        "stress": 32.11
+      },
+      "second": {
+        "trades": 10,
+        "net": 43.69,
+        "stress": 37.61
+      },
+      "test": {
+        "trades": 21,
+        "net": -89.97,
+        "stress": -102.38,
+        "gross": -58.84,
+        "skipped": 10,
+        "medianMinutes": 720.0,
+        "wins": 8,
+        "drawdownPct": 9.37,
+        "monthlyNet": {
+          "2026-01": -6.26186,
+          "2026-02": -10.32006,
+          "2026-06": -27.48791,
+          "2026-08": 13.88309,
+          "2026-09": -25.73403,
+          "2026-10": -6.70201,
+          "2026-11": -27.34491
+        },
+        "bestTrade": 11.84228,
+        "worstTrade": -17.78784
+      }
+    },
+    "WIF": {
+      "params": {
+        "minimumCycles": 0,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 1.5,
+        "holdHours": 6.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 27,
+        "net": 35.11,
+        "stress": 18.86
+      },
+      "second": {
+        "trades": 6,
+        "net": 64.66,
+        "stress": 60.93
+      },
+      "test": {
+        "trades": 9,
+        "net": 30.08,
+        "stress": 24.63,
+        "gross": 43.77,
+        "skipped": 4,
+        "medianMinutes": 360.0,
+        "wins": 6,
+        "drawdownPct": 3.97,
+        "monthlyNet": {
+          "2026-01": -1.41304,
+          "2026-02": -7.07577,
+          "2026-06": 7.87842,
+          "2026-08": 2.05912,
+          "2026-10": 19.37684,
+          "2026-11": 9.25642
+        },
+        "bestTrade": 19.37684,
+        "worstTrade": -8.35841
+      }
+    },
+    "XRP": {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 1.0,
+        "fallPct": 3.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 34,
+        "net": 50.03,
+        "stress": 29.55
+      },
+      "second": {
+        "trades": 7,
+        "net": 42.78,
+        "stress": 38.5
+      },
+      "test": {
+        "trades": 14,
+        "net": 24.54,
+        "stress": 16.1,
+        "gross": 45.72,
+        "skipped": 10,
+        "medianMinutes": 720.0,
+        "wins": 7,
+        "drawdownPct": 5.13,
+        "monthlyNet": {
+          "2026-01": 3.73777,
+          "2026-02": 21.80171,
+          "2026-06": 0.62135,
+          "2026-08": 12.66816,
+          "2026-09": -5.27504,
+          "2026-11": -9.01008
+        },
+        "bestTrade": 36.3052,
+        "worstTrade": -32.43619
+      }
+    }
+  },
+  "rules": "Entry and exit at next 15m open after close signals. Only enter when full holding window fits in period. Trailing exit after 2 percent gain and 1 percentage point retreat. At most three simultaneous holdings, largest drop first. No averaging. Minimum trailing daily quote volume 2M. Bounce confirmation expires after 2 hours and requires at least half the drop remaining.",
+  "combinedTest": {
+    "trades": 183,
+    "net": -148.07,
+    "stress": -257.47,
+    "gross": 126.37,
+    "skipped": 305,
+    "medianMinutes": 720.0,
+    "wins": 97,
+    "drawdownPct": 28.11,
+    "monthlyNet": {
+      "2026-01": 67.25686,
+      "2026-02": -31.94714,
+      "2026-03": -3.90669,
+      "2026-04": -4.31907,
+      "2026-05": -33.71598,
+      "2026-06": -88.00444,
+      "2026-08": 114.72407,
+      "2026-09": -119.24669,
+      "2026-10": -34.13306,
+      "2026-11": -14.78042
+    },
+    "bestTrade": 38.97063,
+    "worstTrade": -35.32039,
+    "log": [
+      {
+        "time": "2026-01-03T07:30:00+00:00",
+        "asset": "PEPE",
+        "entry": 5.77e-06,
+        "exit": 6.08e-06,
+        "minutes": 720,
+        "pnl": 14.5412
+      },
+      {
+        "time": "2026-01-06T16:15:00+00:00",
+        "asset": "DOGE",
+        "entry": 0.14747,
+        "exit": 0.14818,
+        "minutes": 525,
+        "pnl": -0.0591
+      },
+      {
+        "time": "2026-01-06T16:15:00+00:00",
+        "asset": "PEPE",
+        "entry": 6.46e-06,
+        "exit": 6.68e-06,
+        "minutes": 720,
+        "pnl": 8.6695
+      },
+      {
+        "time": "2026-01-06T16:30:00+00:00",
+        "asset": "DOT",
+        "entry": 2.164,
+        "exit": 2.207,
+        "minutes": 495,
+        "pnl": 4.43519
+      },
+      {
+        "time": "2026-01-15T19:15:00+00:00",
+        "asset": "BCH",
+        "entry": 575.0,
+        "exit": 599.5,
+        "minutes": 720,
+        "pnl": 11.2226
+      },
+      {
+        "time": "2026-01-19T01:15:00+00:00",
+        "asset": "WIF",
+        "entry": 0.337,
+        "exit": 0.34,
+        "minutes": 360,
+        "pnl": 1.16105
+      },
+      {
+        "time": "2026-01-21T16:45:00+00:00",
+        "asset": "AAVE",
+        "entry": 153.68,
+        "exit": 160.84,
+        "minutes": 720,
+        "pnl": 12.41113
+      },
+      {
+        "time": "2026-01-21T17:00:00+00:00",
+        "asset": "PEPE",
+        "entry": 4.88e-06,
+        "exit": 5.21e-06,
+        "minutes": 720,
+        "pnl": 18.68945
+      },
+      {
+        "time": "2026-01-29T15:15:00+00:00",
+        "asset": "APT",
+        "entry": 1.472,
+        "exit": 1.471,
+        "minutes": 720,
+        "pnl": -1.69905
+      },
+      {
+        "time": "2026-01-29T15:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.721,
+        "exit": 1.736,
+        "minutes": 150,
+        "pnl": 1.10546
+      },
+      {
+        "time": "2026-01-30T02:30:00+00:00",
+        "asset": "DOT",
+        "entry": 1.687,
+        "exit": 1.695,
+        "minutes": 225,
+        "pnl": -0.08071
+      },
+      {
+        "time": "2026-01-31T14:30:00+00:00",
+        "asset": "DOT",
+        "entry": 1.558,
+        "exit": 1.463,
+        "minutes": 255,
+        "pnl": -19.69771
+      },
+      {
+        "time": "2026-01-31T14:30:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.0899,
+        "exit": 0.08934,
+        "minutes": 360,
+        "pnl": -3.35568
+      },
+      {
+        "time": "2026-01-31T14:30:00+00:00",
+        "asset": "XRP",
+        "entry": 1.6368,
+        "exit": 1.6655,
+        "minutes": 720,
+        "pnl": 3.73777
+      },
+      {
+        "time": "2026-01-31T18:45:00+00:00",
+        "asset": "ATOM",
+        "entry": 1.88,
+        "exit": 1.971,
+        "minutes": 285,
+        "pnl": 12.95259
+      },
+      {
+        "time": "2026-01-31T23:30:00+00:00",
+        "asset": "WIF",
+        "entry": 0.253,
+        "exit": 0.257,
+        "minutes": 360,
+        "pnl": 3.22317
+      },
+      {
+        "time": "2026-02-01T15:15:00+00:00",
+        "asset": "ETH",
+        "entry": 2337.71,
+        "exit": 2231.68,
+        "minutes": 720,
+        "pnl": -15.0353
+      },
+      {
+        "time": "2026-02-02T03:15:00+00:00",
+        "asset": "ETH",
+        "entry": 2231.68,
+        "exit": 2321.63,
+        "minutes": 630,
+        "pnl": 10.53522
+      },
+      {
+        "time": "2026-02-02T03:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 121.08,
+        "exit": 129.9,
+        "minutes": 720,
+        "pnl": 20.24807
+      },
+      {
+        "time": "2026-02-02T03:30:00+00:00",
+        "asset": "DOGE",
+        "entry": 0.10044,
+        "exit": 0.1021,
+        "minutes": 45,
+        "pnl": 3.4372
+      },
+      {
+        "time": "2026-02-02T05:30:00+00:00",
+        "asset": "DOT",
+        "entry": 1.462,
+        "exit": 1.556,
+        "minutes": 690,
+        "pnl": 17.69619
+      },
+      {
+        "time": "2026-02-03T17:00:00+00:00",
+        "asset": "ETH",
+        "entry": 2240.6,
+        "exit": 2127.03,
+        "minutes": 105,
+        "pnl": -16.62661
+      },
+      {
+        "time": "2026-02-03T18:00:00+00:00",
+        "asset": "DOGE",
+        "entry": 0.10425,
+        "exit": 0.10535,
+        "minutes": 135,
+        "pnl": 1.65342
+      },
+      {
+        "time": "2026-02-03T19:15:00+00:00",
+        "asset": "OP",
+        "entry": 0.2135,
+        "exit": 0.2157,
+        "minutes": 75,
+        "pnl": 1.57966
+      },
+      {
+        "time": "2026-02-03T23:00:00+00:00",
+        "asset": "ETH",
+        "entry": 2236.38,
+        "exit": 2260.74,
+        "minutes": 720,
+        "pnl": 1.75522
+      },
+      {
+        "time": "2026-02-04T15:00:00+00:00",
+        "asset": "ETH",
+        "entry": 2171.87,
+        "exit": 2124.3,
+        "minutes": 720,
+        "pnl": -8.03432
+      },
+      {
+        "time": "2026-02-04T17:30:00+00:00",
+        "asset": "SOL",
+        "entry": 90.59,
+        "exit": 91.78,
+        "minutes": 60,
+        "pnl": 2.42492
+      },
+      {
+        "time": "2026-02-05T04:15:00+00:00",
+        "asset": "ETH",
+        "entry": 2092.29,
+        "exit": 1933.68,
+        "minutes": 675,
+        "pnl": -24.1249
+      },
+      {
+        "time": "2026-02-05T11:00:00+00:00",
+        "asset": "XRP",
+        "entry": 1.3671,
+        "exit": 1.2254,
+        "minutes": 720,
+        "pnl": -32.43619
+      },
+      {
+        "time": "2026-02-05T11:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 117.11,
+        "exit": 103.84,
+        "minutes": 720,
+        "pnl": -35.32039
+      },
+      {
+        "time": "2026-02-05T15:30:00+00:00",
+        "asset": "APT",
+        "entry": 1.095,
+        "exit": 1.021,
+        "minutes": 720,
+        "pnl": -21.66911
+      },
+      {
+        "time": "2026-02-05T23:45:00+00:00",
+        "asset": "ETH",
+        "entry": 1845.06,
+        "exit": 1921.16,
+        "minutes": 120,
+        "pnl": 10.81561
+      },
+      {
+        "time": "2026-02-06T00:00:00+00:00",
+        "asset": "AAVE",
+        "entry": 100.97,
+        "exit": 106.42,
+        "minutes": 720,
+        "pnl": 14.61591
+      },
+      {
+        "time": "2026-02-06T04:15:00+00:00",
+        "asset": "ATOM",
+        "entry": 1.787,
+        "exit": 1.859,
+        "minutes": 375,
+        "pnl": 10.53075
+      },
+      {
+        "time": "2026-02-06T07:15:00+00:00",
+        "asset": "ETH",
+        "entry": 1898.88,
+        "exit": 1985.0,
+        "minutes": 450,
+        "pnl": 12.0418
+      },
+      {
+        "time": "2026-02-06T18:00:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09431,
+        "exit": 0.09129,
+        "minutes": 360,
+        "pnl": -11.05496
+      },
+      {
+        "time": "2026-02-06T18:30:00+00:00",
+        "asset": "XRP",
+        "entry": 1.4573,
+        "exit": 1.4627,
+        "minutes": 720,
+        "pnl": -0.39016
+      },
+      {
+        "time": "2026-02-07T07:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 111.1,
+        "exit": 114.56,
+        "minutes": 720,
+        "pnl": 7.80008
+      },
+      {
+        "time": "2026-02-07T07:15:00+00:00",
+        "asset": "ETH",
+        "entry": 2014.84,
+        "exit": 2100.69,
+        "minutes": 690,
+        "pnl": 11.22264
+      },
+      {
+        "time": "2026-02-11T15:00:00+00:00",
+        "asset": "ETH",
+        "entry": 1943.34,
+        "exit": 1958.7,
+        "minutes": 720,
+        "pnl": 0.86309
+      },
+      {
+        "time": "2026-02-11T15:15:00+00:00",
+        "asset": "APT",
+        "entry": 0.936,
+        "exit": 0.948,
+        "minutes": 720,
+        "pnl": 2.33071
+      },
+      {
+        "time": "2026-02-12T16:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 106.56,
+        "exit": 111.71,
+        "minutes": 720,
+        "pnl": 12.9303
+      },
+      {
+        "time": "2026-02-12T16:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.258,
+        "exit": 1.273,
+        "minutes": 510,
+        "pnl": 2.06301
+      },
+      {
+        "time": "2026-02-12T16:15:00+00:00",
+        "asset": "ETH",
+        "entry": 1919.73,
+        "exit": 1952.04,
+        "minutes": 720,
+        "pnl": 3.52771
+      },
+      {
+        "time": "2026-02-20T13:45:00+00:00",
+        "asset": "AAVE",
+        "entry": 118.79,
+        "exit": 115.17,
+        "minutes": 720,
+        "pnl": -10.59284
+      },
+      {
+        "time": "2026-02-23T20:15:00+00:00",
+        "asset": "BCH",
+        "entry": 500.9,
+        "exit": 483.2,
+        "minutes": 720,
+        "pnl": -12.0443
+      },
+      {
+        "time": "2026-02-25T23:45:00+00:00",
+        "asset": "ATOM",
+        "entry": 1.933,
+        "exit": 1.906,
+        "minutes": 720,
+        "pnl": -5.66574
+      },
+      {
+        "time": "2026-02-26T03:30:00+00:00",
+        "asset": "DOT",
+        "entry": 1.618,
+        "exit": 1.597,
+        "minutes": 720,
+        "pnl": -5.37053
+      },
+      {
+        "time": "2026-02-26T16:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.555,
+        "exit": 1.675,
+        "minutes": 720,
+        "pnl": 21.5394
+      },
+      {
+        "time": "2026-02-27T05:00:00+00:00",
+        "asset": "DOT",
+        "entry": 1.623,
+        "exit": 1.556,
+        "minutes": 720,
+        "pnl": -13.81896
+      },
+      {
+        "time": "2026-02-28T07:00:00+00:00",
+        "asset": "AAVE",
+        "entry": 106.31,
+        "exit": 110.16,
+        "minutes": 720,
+        "pnl": 9.31401
+      },
+      {
+        "time": "2026-02-28T07:00:00+00:00",
+        "asset": "DOT",
+        "entry": 1.488,
+        "exit": 1.502,
+        "minutes": 60,
+        "pnl": 1.31225
+      },
+      {
+        "time": "2026-03-03T11:00:00+00:00",
+        "asset": "AAVE",
+        "entry": 113.42,
+        "exit": 111.57,
+        "minutes": 720,
+        "pnl": -6.36517
+      },
+      {
+        "time": "2026-03-05T15:30:00+00:00",
+        "asset": "ETH",
+        "entry": 2073.88,
+        "exit": 2085.9,
+        "minutes": 720,
+        "pnl": 0.23384
+      },
+      {
+        "time": "2026-03-06T19:15:00+00:00",
+        "asset": "SUI",
+        "entry": 0.9072,
+        "exit": 0.8989,
+        "minutes": 720,
+        "pnl": -4.22728
+      },
+      {
+        "time": "2026-03-11T04:45:00+00:00",
+        "asset": "FIL",
+        "entry": 0.862,
+        "exit": 0.889,
+        "minutes": 360,
+        "pnl": 7.85363
+      },
+      {
+        "time": "2026-03-18T14:30:00+00:00",
+        "asset": "DOGE",
+        "entry": 0.09472,
+        "exit": 0.09475,
+        "minutes": 720,
+        "pnl": -1.40171
+      },
+      {
+        "time": "2026-04-02T02:15:00+00:00",
+        "asset": "SOL",
+        "entry": 78.68,
+        "exit": 79.46,
+        "minutes": 330,
+        "pnl": 1.46298
+      },
+      {
+        "time": "2026-04-16T14:00:00+00:00",
+        "asset": "AAVE",
+        "entry": 104.92,
+        "exit": 113.62,
+        "minutes": 720,
+        "pnl": 23.25577
+      },
+      {
+        "time": "2026-04-18T23:00:00+00:00",
+        "asset": "AAVE",
+        "entry": 103.6,
+        "exit": 93.43,
+        "minutes": 720,
+        "pnl": -30.79918
+      },
+      {
+        "time": "2026-04-19T12:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 89.8,
+        "exit": 90.78,
+        "minutes": 720,
+        "pnl": 1.76136
+      },
+      {
+        "time": "2026-05-06T16:00:00+00:00",
+        "asset": "FIL",
+        "entry": 1.07,
+        "exit": 1.091,
+        "minutes": 360,
+        "pnl": 4.36223
+      },
+      {
+        "time": "2026-05-10T21:15:00+00:00",
+        "asset": "APT",
+        "entry": 1.15,
+        "exit": 1.125,
+        "minutes": 720,
+        "pnl": -7.98547
+      },
+      {
+        "time": "2026-05-11T07:45:00+00:00",
+        "asset": "SUI",
+        "entry": 1.2824,
+        "exit": 1.3206,
+        "minutes": 720,
+        "pnl": 7.39554
+      },
+      {
+        "time": "2026-05-13T16:00:00+00:00",
+        "asset": "ATOM",
+        "entry": 2.033,
+        "exit": 2.009,
+        "minutes": 720,
+        "pnl": -5.02016
+      },
+      {
+        "time": "2026-05-18T05:30:00+00:00",
+        "asset": "BCH",
+        "entry": 377.9,
+        "exit": 373.8,
+        "minutes": 720,
+        "pnl": -4.73485
+      },
+      {
+        "time": "2026-05-23T10:00:00+00:00",
+        "asset": "BCH",
+        "entry": 344.5,
+        "exit": 356.6,
+        "minutes": 720,
+        "pnl": 8.9882
+      },
+      {
+        "time": "2026-05-26T19:00:00+00:00",
+        "asset": "NEAR",
+        "entry": 2.625,
+        "exit": 2.542,
+        "minutes": 720,
+        "pnl": -10.93466
+      },
+      {
+        "time": "2026-05-28T04:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.188,
+        "exit": 1.198,
+        "minutes": 720,
+        "pnl": 1.0164
+      },
+      {
+        "time": "2026-05-28T11:30:00+00:00",
+        "asset": "BCH",
+        "entry": 304.3,
+        "exit": 299.3,
+        "minutes": 720,
+        "pnl": -6.40102
+      },
+      {
+        "time": "2026-05-29T07:00:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09215,
+        "exit": 0.09002,
+        "minutes": 360,
+        "pnl": -8.39602
+      },
+      {
+        "time": "2026-05-30T02:45:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.10387,
+        "exit": 0.09866,
+        "minutes": 120,
+        "pnl": -16.46886
+      },
+      {
+        "time": "2026-05-30T05:00:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09736,
+        "exit": 0.09819,
+        "minutes": 360,
+        "pnl": 1.0485
+      },
+      {
+        "time": "2026-05-30T05:00:00+00:00",
+        "asset": "NEAR",
+        "entry": 2.31,
+        "exit": 2.348,
+        "minutes": 720,
+        "pnl": 3.41419
+      },
+      {
+        "time": "2026-06-02T21:00:00+00:00",
+        "asset": "FIL",
+        "entry": 0.878,
+        "exit": 0.88,
+        "minutes": 360,
+        "pnl": -0.81629
+      },
+      {
+        "time": "2026-06-03T01:45:00+00:00",
+        "asset": "BCH",
+        "entry": 261.2,
+        "exit": 248.5,
+        "minutes": 720,
+        "pnl": -16.01003
+      },
+      {
+        "time": "2026-06-03T21:15:00+00:00",
+        "asset": "FIL",
+        "entry": 0.928,
+        "exit": 0.887,
+        "minutes": 360,
+        "pnl": -14.68446
+      },
+      {
+        "time": "2026-06-04T01:30:00+00:00",
+        "asset": "DOT",
+        "entry": 1.066,
+        "exit": 1.011,
+        "minutes": 585,
+        "pnl": -16.89748
+      },
+      {
+        "time": "2026-06-04T02:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 70.32,
+        "exit": 72.41,
+        "minutes": 720,
+        "pnl": 7.37565
+      },
+      {
+        "time": "2026-06-04T05:45:00+00:00",
+        "asset": "NEAR",
+        "entry": 2.583,
+        "exit": 2.399,
+        "minutes": 720,
+        "pnl": -22.76017
+      },
+      {
+        "time": "2026-06-04T12:30:00+00:00",
+        "asset": "SUI",
+        "entry": 0.7794,
+        "exit": 0.7686,
+        "minutes": 720,
+        "pnl": -5.63257
+      },
+      {
+        "time": "2026-06-05T03:30:00+00:00",
+        "asset": "NEAR",
+        "entry": 2.159,
+        "exit": 1.928,
+        "minutes": 720,
+        "pnl": -33.43436
+      },
+      {
+        "time": "2026-06-05T04:15:00+00:00",
+        "asset": "FIL",
+        "entry": 0.839,
+        "exit": 0.797,
+        "minutes": 360,
+        "pnl": -16.43923
+      },
+      {
+        "time": "2026-06-05T04:30:00+00:00",
+        "asset": "SUI",
+        "entry": 0.7467,
+        "exit": 0.7009,
+        "minutes": 720,
+        "pnl": -19.80545
+      },
+      {
+        "time": "2026-06-05T11:15:00+00:00",
+        "asset": "BCH",
+        "entry": 223.6,
+        "exit": 213.1,
+        "minutes": 720,
+        "pnl": -15.51365
+      },
+      {
+        "time": "2026-06-05T16:30:00+00:00",
+        "asset": "NEAR",
+        "entry": 1.934,
+        "exit": 1.885,
+        "minutes": 720,
+        "pnl": -9.05918
+      },
+      {
+        "time": "2026-06-06T00:15:00+00:00",
+        "asset": "FIL",
+        "entry": 0.743,
+        "exit": 0.716,
+        "minutes": 360,
+        "pnl": -12.34363
+      },
+      {
+        "time": "2026-06-06T04:30:00+00:00",
+        "asset": "DOT",
+        "entry": 0.906,
+        "exit": 0.926,
+        "minutes": 150,
+        "pnl": 5.09323
+      },
+      {
+        "time": "2026-06-08T08:15:00+00:00",
+        "asset": "BCH",
+        "entry": 213.2,
+        "exit": 210.2,
+        "minutes": 720,
+        "pnl": -5.69659
+      },
+      {
+        "time": "2026-06-17T12:15:00+00:00",
+        "asset": "UNI",
+        "entry": 3.328,
+        "exit": 3.22,
+        "minutes": 720,
+        "pnl": -11.18328
+      },
+      {
+        "time": "2026-06-17T19:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 74.4,
+        "exit": 74.76,
+        "minutes": 720,
+        "pnl": -0.05188
+      },
+      {
+        "time": "2026-06-18T15:45:00+00:00",
+        "asset": "AAVE",
+        "entry": 71.6,
+        "exit": 73.31,
+        "minutes": 720,
+        "pnl": 5.63281
+      },
+      {
+        "time": "2026-06-18T15:45:00+00:00",
+        "asset": "BCH",
+        "entry": 194.4,
+        "exit": 194.8,
+        "minutes": 720,
+        "pnl": -0.88205
+      },
+      {
+        "time": "2026-06-24T17:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 74.06,
+        "exit": 84.1,
+        "minutes": 720,
+        "pnl": 38.97063
+      },
+      {
+        "time": "2026-06-25T13:45:00+00:00",
+        "asset": "AAVE",
+        "entry": 81.13,
+        "exit": 82.09,
+        "minutes": 720,
+        "pnl": 2.0359
+      },
+      {
+        "time": "2026-06-26T02:15:00+00:00",
+        "asset": "ETH",
+        "entry": 1522.69,
+        "exit": 1566.05,
+        "minutes": 720,
+        "pnl": 7.00391
+      },
+      {
+        "time": "2026-06-26T10:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 83.67,
+        "exit": 94.51,
+        "minutes": 720,
+        "pnl": 37.17687
+      },
+      {
+        "time": "2026-06-27T03:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 93.76,
+        "exit": 97.46,
+        "minutes": 720,
+        "pnl": 10.28343
+      },
+      {
+        "time": "2026-06-29T14:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 89.84,
+        "exit": 90.18,
+        "minutes": 720,
+        "pnl": -0.36657
+      },
+      {
+        "time": "2026-08-21T09:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 105.84,
+        "exit": 118.16,
+        "minutes": 720,
+        "pnl": 33.25021
+      },
+      {
+        "time": "2026-08-21T09:45:00+00:00",
+        "asset": "ADA",
+        "entry": 0.2142,
+        "exit": 0.218,
+        "minutes": 360,
+        "pnl": 3.79933
+      },
+      {
+        "time": "2026-08-21T10:45:00+00:00",
+        "asset": "XRP",
+        "entry": 1.3737,
+        "exit": 1.4488,
+        "minutes": 720,
+        "pnl": 14.8229
+      },
+      {
+        "time": "2026-08-21T19:15:00+00:00",
+        "asset": "PEPE",
+        "entry": 3.77e-06,
+        "exit": 4.17e-06,
+        "minutes": 720,
+        "pnl": 30.17523
+      },
+      {
+        "time": "2026-08-22T05:15:00+00:00",
+        "asset": "AAVE",
+        "entry": 120.07,
+        "exit": 125.06,
+        "minutes": 720,
+        "pnl": 10.90929
+      },
+      {
+        "time": "2026-08-22T05:15:00+00:00",
+        "asset": "BCH",
+        "entry": 278.9,
+        "exit": 279.3,
+        "minutes": 720,
+        "pnl": -1.06814
+      },
+      {
+        "time": "2026-08-22T08:00:00+00:00",
+        "asset": "XRP",
+        "entry": 1.5638,
+        "exit": 1.5012,
+        "minutes": 720,
+        "pnl": -13.44557
+      },
+      {
+        "time": "2026-08-22T22:00:00+00:00",
+        "asset": "XRP",
+        "entry": 1.4547,
+        "exit": 1.4773,
+        "minutes": 720,
+        "pnl": 3.14125
+      },
+      {
+        "time": "2026-08-23T14:45:00+00:00",
+        "asset": "AAVE",
+        "entry": 135.68,
+        "exit": 139.64,
+        "minutes": 720,
+        "pnl": 7.21597
+      },
+      {
+        "time": "2026-08-23T14:45:00+00:00",
+        "asset": "XRP",
+        "entry": 1.4981,
+        "exit": 1.4872,
+        "minutes": 720,
+        "pnl": -3.66814
+      },
+      {
+        "time": "2026-08-24T17:30:00+00:00",
+        "asset": "PEPE",
+        "entry": 3.96e-06,
+        "exit": 4.25e-06,
+        "minutes": 720,
+        "pnl": 20.36386
+      },
+      {
+        "time": "2026-08-24T17:30:00+00:00",
+        "asset": "XRP",
+        "entry": 1.4659,
+        "exit": 1.5265,
+        "minutes": 720,
+        "pnl": 10.84382
+      },
+      {
+        "time": "2026-08-25T03:45:00+00:00",
+        "asset": "AAVE",
+        "entry": 127.71,
+        "exit": 129.0,
+        "minutes": 720,
+        "pnl": 1.51893
+      },
+      {
+        "time": "2026-08-28T02:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 126.54,
+        "exit": 124.46,
+        "minutes": 720,
+        "pnl": -6.40291
+      },
+      {
+        "time": "2026-08-31T05:15:00+00:00",
+        "asset": "UNI",
+        "entry": 5.075,
+        "exit": 5.156,
+        "minutes": 720,
+        "pnl": 3.26804
+      },
+      {
+        "time": "2026-09-02T12:30:00+00:00",
+        "asset": "UNI",
+        "entry": 5.882,
+        "exit": 5.801,
+        "minutes": 720,
+        "pnl": -5.6069
+      },
+      {
+        "time": "2026-09-04T13:15:00+00:00",
+        "asset": "PEPE",
+        "entry": 3.53e-06,
+        "exit": 3.5e-06,
+        "minutes": 720,
+        "pnl": -4.03312
+      },
+      {
+        "time": "2026-09-07T20:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.051,
+        "exit": 1.062,
+        "minutes": 120,
+        "pnl": 1.62795
+      },
+      {
+        "time": "2026-09-08T20:45:00+00:00",
+        "asset": "DOT",
+        "entry": 1.242,
+        "exit": 1.178,
+        "minutes": 615,
+        "pnl": -16.87809
+      },
+      {
+        "time": "2026-09-09T21:45:00+00:00",
+        "asset": "ATOM",
+        "entry": 1.843,
+        "exit": 1.813,
+        "minutes": 720,
+        "pnl": -6.35524
+      },
+      {
+        "time": "2026-09-10T03:45:00+00:00",
+        "asset": "UNI",
+        "entry": 6.078,
+        "exit": 5.943,
+        "minutes": 720,
+        "pnl": -8.1264
+      },
+      {
+        "time": "2026-09-10T13:30:00+00:00",
+        "asset": "BCH",
+        "entry": 230.2,
+        "exit": 225.4,
+        "minutes": 720,
+        "pnl": -7.72049
+      },
+      {
+        "time": "2026-09-11T08:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.12,
+        "exit": 1.057,
+        "minutes": 420,
+        "pnl": -18.28709
+      },
+      {
+        "time": "2026-09-12T00:30:00+00:00",
+        "asset": "NEAR",
+        "entry": 2.366,
+        "exit": 2.365,
+        "minutes": 720,
+        "pnl": -1.62242
+      },
+      {
+        "time": "2026-09-15T15:30:00+00:00",
+        "asset": "UNI",
+        "entry": 6.359,
+        "exit": 6.337,
+        "minutes": 720,
+        "pnl": -2.52898
+      },
+      {
+        "time": "2026-09-19T06:00:00+00:00",
+        "asset": "APT",
+        "entry": 0.718,
+        "exit": 0.733,
+        "minutes": 720,
+        "pnl": 4.73989
+      },
+      {
+        "time": "2026-09-19T21:30:00+00:00",
+        "asset": "FIL",
+        "entry": 1.0222,
+        "exit": 0.9607,
+        "minutes": 360,
+        "pnl": -19.45554
+      },
+      {
+        "time": "2026-09-19T22:45:00+00:00",
+        "asset": "UNI",
+        "entry": 8.602,
+        "exit": 8.801,
+        "minutes": 720,
+        "pnl": 5.40937
+      },
+      {
+        "time": "2026-09-20T03:00:00+00:00",
+        "asset": "DOT",
+        "entry": 1.076,
+        "exit": 1.093,
+        "minutes": 450,
+        "pnl": 3.21988
+      },
+      {
+        "time": "2026-09-20T15:45:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.08586,
+        "exit": 0.08551,
+        "minutes": 360,
+        "pnl": -2.71308
+      },
+      {
+        "time": "2026-09-22T05:00:00+00:00",
+        "asset": "PEPE",
+        "entry": 5.02e-06,
+        "exit": 4.85e-06,
+        "minutes": 720,
+        "pnl": -11.60495
+      },
+      {
+        "time": "2026-09-22T05:30:00+00:00",
+        "asset": "DOGE",
+        "entry": 0.09887,
+        "exit": 0.09988,
+        "minutes": 540,
+        "pnl": 1.55309
+      },
+      {
+        "time": "2026-09-22T05:30:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09159,
+        "exit": 0.09324,
+        "minutes": 360,
+        "pnl": 3.88131
+      },
+      {
+        "time": "2026-09-22T15:00:00+00:00",
+        "asset": "UNI",
+        "entry": 8.974,
+        "exit": 9.375,
+        "minutes": 330,
+        "pnl": 11.84228
+      },
+      {
+        "time": "2026-09-22T16:30:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09537,
+        "exit": 0.09857,
+        "minutes": 360,
+        "pnl": 8.5196
+      },
+      {
+        "time": "2026-09-23T11:00:00+00:00",
+        "asset": "UNI",
+        "entry": 9.902,
+        "exit": 9.395,
+        "minutes": 195,
+        "pnl": -16.78018
+      },
+      {
+        "time": "2026-09-23T14:15:00+00:00",
+        "asset": "APT",
+        "entry": 0.7793,
+        "exit": 0.7593,
+        "minutes": 720,
+        "pnl": -9.15708
+      },
+      {
+        "time": "2026-09-23T14:15:00+00:00",
+        "asset": "DOT",
+        "entry": 1.115,
+        "exit": 1.097,
+        "minutes": 720,
+        "pnl": -6.31515
+      },
+      {
+        "time": "2026-09-23T14:15:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09061,
+        "exit": 0.09021,
+        "minutes": 360,
+        "pnl": -2.81401
+      },
+      {
+        "time": "2026-09-23T20:15:00+00:00",
+        "asset": "ETC",
+        "entry": 8.74,
+        "exit": 9.05,
+        "minutes": 435,
+        "pnl": 9.0914
+      },
+      {
+        "time": "2026-09-24T21:15:00+00:00",
+        "asset": "ETC",
+        "entry": 9.43,
+        "exit": 9.57,
+        "minutes": 720,
+        "pnl": 2.9354
+      },
+      {
+        "time": "2026-09-28T05:45:00+00:00",
+        "asset": "BCH",
+        "entry": 309.3,
+        "exit": 311.1,
+        "minutes": 720,
+        "pnl": 0.24091
+      },
+      {
+        "time": "2026-09-28T10:45:00+00:00",
+        "asset": "UNI",
+        "entry": 8.976,
+        "exit": 8.722,
+        "minutes": 720,
+        "pnl": -9.94322
+      },
+      {
+        "time": "2026-09-28T13:00:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.11938,
+        "exit": 0.12749,
+        "minutes": 360,
+        "pnl": 18.78239
+      },
+      {
+        "time": "2026-09-28T20:00:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.1218,
+        "exit": 0.1197,
+        "minutes": 360,
+        "pnl": -6.64287
+      },
+      {
+        "time": "2026-09-29T12:45:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.11493,
+        "exit": 0.10746,
+        "minutes": 240,
+        "pnl": -20.89783
+      },
+      {
+        "time": "2026-09-29T16:45:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.10746,
+        "exit": 0.1031,
+        "minutes": 360,
+        "pnl": -13.60752
+      },
+      {
+        "time": "2026-10-01T17:30:00+00:00",
+        "asset": "NEAR",
+        "entry": 4.904,
+        "exit": 4.98,
+        "minutes": 720,
+        "pnl": 3.12982
+      },
+      {
+        "time": "2026-10-02T18:45:00+00:00",
+        "asset": "APT",
+        "entry": 0.778,
+        "exit": 0.7949,
+        "minutes": 720,
+        "pnl": 4.98795
+      },
+      {
+        "time": "2026-10-02T18:45:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.09859,
+        "exit": 0.10247,
+        "minutes": 360,
+        "pnl": 10.25133
+      },
+      {
+        "time": "2026-10-07T02:00:00+00:00",
+        "asset": "DOT",
+        "entry": 1.16,
+        "exit": 1.1,
+        "minutes": 705,
+        "pnl": -16.93611
+      },
+      {
+        "time": "2026-10-07T02:15:00+00:00",
+        "asset": "APT",
+        "entry": 0.7795,
+        "exit": 0.7527,
+        "minutes": 720,
+        "pnl": -11.75912
+      },
+      {
+        "time": "2026-10-07T20:30:00+00:00",
+        "asset": "FIL",
+        "entry": 1.0381,
+        "exit": 1.0658,
+        "minutes": 360,
+        "pnl": 6.46883
+      },
+      {
+        "time": "2026-10-08T15:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 166.07,
+        "exit": 165.52,
+        "minutes": 720,
+        "pnl": -2.48486
+      },
+      {
+        "time": "2026-10-08T15:30:00+00:00",
+        "asset": "APT",
+        "entry": 0.7284,
+        "exit": 0.7648,
+        "minutes": 720,
+        "pnl": 13.42073
+      },
+      {
+        "time": "2026-10-13T00:00:00+00:00",
+        "asset": "NEAR",
+        "entry": 5.092,
+        "exit": 5.033,
+        "minutes": 720,
+        "pnl": -4.95496
+      },
+      {
+        "time": "2026-10-13T01:15:00+00:00",
+        "asset": "SUI",
+        "entry": 1.0237,
+        "exit": 1.041,
+        "minutes": 720,
+        "pnl": 3.5483
+      },
+      {
+        "time": "2026-10-13T01:15:00+00:00",
+        "asset": "UNI",
+        "entry": 6.942,
+        "exit": 7.23,
+        "minutes": 135,
+        "pnl": 10.88765
+      },
+      {
+        "time": "2026-10-13T15:45:00+00:00",
+        "asset": "DOT",
+        "entry": 1.16,
+        "exit": 1.169,
+        "minutes": 330,
+        "pnl": 0.81972
+      },
+      {
+        "time": "2026-10-15T02:30:00+00:00",
+        "asset": "DOT",
+        "entry": 1.084,
+        "exit": 1.099,
+        "minutes": 75,
+        "pnl": 2.63433
+      },
+      {
+        "time": "2026-10-16T03:45:00+00:00",
+        "asset": "DOT",
+        "entry": 1.144,
+        "exit": 1.171,
+        "minutes": 555,
+        "pnl": 5.54885
+      },
+      {
+        "time": "2026-10-17T21:45:00+00:00",
+        "asset": "DOT",
+        "entry": 1.102,
+        "exit": 1.116,
+        "minutes": 720,
+        "pnl": 2.29599
+      },
+      {
+        "time": "2026-10-18T20:00:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.08185,
+        "exit": 0.08406,
+        "minutes": 360,
+        "pnl": 6.56353
+      },
+      {
+        "time": "2026-10-20T15:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 152.43,
+        "exit": 155.5,
+        "minutes": 720,
+        "pnl": 4.51572
+      },
+      {
+        "time": "2026-10-22T02:30:00+00:00",
+        "asset": "AAVE",
+        "entry": 150.49,
+        "exit": 147.76,
+        "minutes": 720,
+        "pnl": -6.91134
+      },
+      {
+        "time": "2026-10-29T20:45:00+00:00",
+        "asset": "APT",
+        "entry": 0.6222,
+        "exit": 0.6164,
+        "minutes": 720,
+        "pnl": -4.27884
+      },
+      {
+        "time": "2026-10-29T20:45:00+00:00",
+        "asset": "PEPE",
+        "entry": 4.89e-06,
+        "exit": 4.53e-06,
+        "minutes": 90,
+        "pnl": -23.47199
+      },
+      {
+        "time": "2026-10-29T21:00:00+00:00",
+        "asset": "LINK",
+        "entry": 10.999,
+        "exit": 10.326,
+        "minutes": 210,
+        "pnl": -19.76092
+      },
+      {
+        "time": "2026-10-29T22:45:00+00:00",
+        "asset": "TRX",
+        "entry": 0.3521,
+        "exit": 0.3394,
+        "minutes": 720,
+        "pnl": -12.26308
+      },
+      {
+        "time": "2026-10-30T15:45:00+00:00",
+        "asset": "PEPE",
+        "entry": 5.02e-06,
+        "exit": 4.95e-06,
+        "minutes": 720,
+        "pnl": -5.65866
+      },
+      {
+        "time": "2026-10-31T18:45:00+00:00",
+        "asset": "TRX",
+        "entry": 0.31,
+        "exit": 0.3108,
+        "minutes": 720,
+        "pnl": -0.72593
+      },
+      {
+        "time": "2026-11-05T15:15:00+00:00",
+        "asset": "APT",
+        "entry": 0.5926,
+        "exit": 0.6023,
+        "minutes": 720,
+        "pnl": 3.38981
+      },
+      {
+        "time": "2026-11-05T15:30:00+00:00",
+        "asset": "DOT",
+        "entry": 0.906,
+        "exit": 0.925,
+        "minutes": 360,
+        "pnl": 4.76375
+      },
+      {
+        "time": "2026-11-05T21:30:00+00:00",
+        "asset": "ATOM",
+        "entry": 1.408,
+        "exit": 1.416,
+        "minutes": 720,
+        "pnl": 0.19979
+      },
+      {
+        "time": "2026-11-10T15:45:00+00:00",
+        "asset": "PEPE",
+        "entry": 5.24e-06,
+        "exit": 5.35e-06,
+        "minutes": 720,
+        "pnl": 4.77004
+      },
+      {
+        "time": "2026-11-14T16:15:00+00:00",
+        "asset": "PEPE",
+        "entry": 3.92e-06,
+        "exit": 3.94e-06,
+        "minutes": 720,
+        "pnl": 0.02672
+      },
+      {
+        "time": "2026-11-14T21:15:00+00:00",
+        "asset": "BCH",
+        "entry": 198.8,
+        "exit": 208.7,
+        "minutes": 720,
+        "pnl": 13.36887
+      },
+      {
+        "time": "2026-11-20T15:30:00+00:00",
+        "asset": "XRP",
+        "entry": 0.9177,
+        "exit": 0.8946,
+        "minutes": 720,
+        "pnl": -9.01008
+      },
+      {
+        "time": "2026-11-20T15:45:00+00:00",
+        "asset": "APT",
+        "entry": 0.3794,
+        "exit": 0.3471,
+        "minutes": 720,
+        "pnl": -26.9092
+      },
+      {
+        "time": "2026-11-21T03:45:00+00:00",
+        "asset": "HBAR",
+        "entry": 0.04882,
+        "exit": 0.04987,
+        "minutes": 360,
+        "pnl": 4.92383
+      },
+      {
+        "time": "2026-11-21T03:45:00+00:00",
+        "asset": "PEPE",
+        "entry": 3.26e-06,
+        "exit": 3.42e-06,
+        "minutes": 720,
+        "pnl": 13.15423
+      },
+      {
+        "time": "2026-11-24T01:30:00+00:00",
+        "asset": "SUI",
+        "entry": 0.682,
+        "exit": 0.6485,
+        "minutes": 720,
+        "pnl": -16.15883
+      },
+      {
+        "time": "2026-11-24T04:00:00+00:00",
+        "asset": "UNI",
+        "entry": 4.839,
+        "exit": 4.671,
+        "minutes": 720,
+        "pnl": -11.85969
+      },
+      {
+        "time": "2026-11-27T15:00:00+00:00",
+        "asset": "PEPE",
+        "entry": 3.45e-06,
+        "exit": 3.52e-06,
+        "minutes": 720,
+        "pnl": 4.56034
+      }
+    ]
+  },
+  "winner": {
+    "params": {
+      "minimumCycles": 3,
+      "lookbackHours": 12.0,
+      "fallPct": 12.0,
+      "bouncePct": 0.6,
+      "holdHours": 12.0,
+      "targetPct": 4.0,
+      "stopPct": 0.0
+    },
+    "first": {
+      "trades": 83,
+      "net": 129.57,
+      "stress": 79.56
+    },
+    "second": {
+      "trades": 37,
+      "net": 129.52,
+      "stress": 107.08
+    },
+    "test": {
+      "trades": 50,
+      "net": -73.37,
+      "stress": -103.19,
+      "gross": 1.45,
+      "skipped": 182,
+      "medianMinutes": 720.0,
+      "wins": 23,
+      "drawdownPct": 17.73,
+      "monthlyNet": {
+        "2026-01": 14.79504,
+        "2026-02": -42.8128,
+        "2026-05": -6.30373,
+        "2026-06": -85.74898,
+        "2026-08": 6.30486,
+        "2026-09": -29.68085,
+        "2026-10": 61.43819,
+        "2026-11": 8.63794
+      },
+      "bestTrade": 14.33124,
+      "worstTrade": -33.43436,
+      "log": [
+        {
+          "time": "2026-01-06T16:45:00+00:00",
+          "asset": "WIF",
+          "entry": 0.425,
+          "exit": 0.408,
+          "minutes": 720,
+          "pnl": -13.43641
+        },
+        {
+          "time": "2026-01-19T06:00:00+00:00",
+          "asset": "APT",
+          "entry": 1.638,
+          "exit": 1.601,
+          "minutes": 720,
+          "pnl": -8.23902
+        },
+        {
+          "time": "2026-01-31T19:00:00+00:00",
+          "asset": "APT",
+          "entry": 1.212,
+          "exit": 1.268,
+          "minutes": 165,
+          "pnl": 12.29599
+        },
+        {
+          "time": "2026-01-31T19:00:00+00:00",
+          "asset": "WIF",
+          "entry": 0.242,
+          "exit": 0.253,
+          "minutes": 270,
+          "pnl": 12.07209
+        },
+        {
+          "time": "2026-01-31T19:00:00+00:00",
+          "asset": "OP",
+          "entry": 0.2239,
+          "exit": 0.2341,
+          "minutes": 270,
+          "pnl": 12.10239
+        },
+        {
+          "time": "2026-02-05T17:30:00+00:00",
+          "asset": "XRP",
+          "entry": 1.2785,
+          "exit": 1.2982,
+          "minutes": 720,
+          "pnl": 3.10329
+        },
+        {
+          "time": "2026-02-05T19:00:00+00:00",
+          "asset": "UNI",
+          "entry": 3.339,
+          "exit": 3.215,
+          "minutes": 720,
+          "pnl": -12.58175
+        },
+        {
+          "time": "2026-02-05T19:00:00+00:00",
+          "asset": "SOL",
+          "entry": 82.96,
+          "exit": 79.51,
+          "minutes": 720,
+          "pnl": -13.90993
+        },
+        {
+          "time": "2026-02-27T20:15:00+00:00",
+          "asset": "ARB",
+          "entry": 0.0999,
+          "exit": 0.0939,
+          "minutes": 720,
+          "pnl": -19.42441
+        },
+        {
+          "time": "2026-05-06T14:30:00+00:00",
+          "asset": "WIF",
+          "entry": 0.222,
+          "exit": 0.216,
+          "minutes": 720,
+          "pnl": -9.56393
+        },
+        {
+          "time": "2026-05-13T17:15:00+00:00",
+          "asset": "INJ",
+          "entry": 5.355,
+          "exit": 5.199,
+          "minutes": 720,
+          "pnl": -10.19217
+        },
+        {
+          "time": "2026-05-23T06:30:00+00:00",
+          "asset": "INJ",
+          "entry": 4.845,
+          "exit": 5.044,
+          "minutes": 405,
+          "pnl": 10.76427
+        },
+        {
+          "time": "2026-05-26T19:00:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.625,
+          "exit": 2.542,
+          "minutes": 720,
+          "pnl": -10.93466
+        },
+        {
+          "time": "2026-05-30T05:00:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.31,
+          "exit": 2.427,
+          "minutes": 255,
+          "pnl": 13.62276
+        },
+        {
+          "time": "2026-06-04T02:30:00+00:00",
+          "asset": "FIL",
+          "entry": 0.867,
+          "exit": 0.867,
+          "minutes": 720,
+          "pnl": -1.49626
+        },
+        {
+          "time": "2026-06-04T02:30:00+00:00",
+          "asset": "OP",
+          "entry": 0.1129,
+          "exit": 0.1117,
+          "minutes": 720,
+          "pnl": -4.66902
+        },
+        {
+          "time": "2026-06-04T05:45:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.583,
+          "exit": 2.399,
+          "minutes": 720,
+          "pnl": -22.76017
+        },
+        {
+          "time": "2026-06-04T15:00:00+00:00",
+          "asset": "INJ",
+          "entry": 5.69,
+          "exit": 5.278,
+          "minutes": 720,
+          "pnl": -23.11024
+        },
+        {
+          "time": "2026-06-05T03:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.159,
+          "exit": 1.928,
+          "minutes": 720,
+          "pnl": -33.43436
+        },
+        {
+          "time": "2026-06-05T04:15:00+00:00",
+          "asset": "ADA",
+          "entry": 0.1644,
+          "exit": 0.1577,
+          "minutes": 720,
+          "pnl": -13.66156
+        },
+        {
+          "time": "2026-06-05T06:45:00+00:00",
+          "asset": "WIF",
+          "entry": 0.1561,
+          "exit": 0.1505,
+          "minutes": 720,
+          "pnl": -12.20491
+        },
+        {
+          "time": "2026-06-05T16:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 1.934,
+          "exit": 2.013,
+          "minutes": 255,
+          "pnl": 10.69702
+        },
+        {
+          "time": "2026-06-05T19:30:00+00:00",
+          "asset": "OP",
+          "entry": 0.0947,
+          "exit": 0.0989,
+          "minutes": 75,
+          "pnl": 11.74256
+        },
+        {
+          "time": "2026-06-08T09:00:00+00:00",
+          "asset": "BCH",
+          "entry": 201.8,
+          "exit": 212.5,
+          "minutes": 375,
+          "pnl": 14.33124
+        },
+        {
+          "time": "2026-06-17T12:15:00+00:00",
+          "asset": "UNI",
+          "entry": 3.328,
+          "exit": 3.22,
+          "minutes": 720,
+          "pnl": -11.18328
+        },
+        {
+          "time": "2026-08-22T10:30:00+00:00",
+          "asset": "XRP",
+          "entry": 1.4748,
+          "exit": 1.4711,
+          "minutes": 720,
+          "pnl": -2.24515
+        },
+        {
+          "time": "2026-08-22T10:45:00+00:00",
+          "asset": "ADA",
+          "entry": 0.2236,
+          "exit": 0.2339,
+          "minutes": 570,
+          "pnl": 12.25414
+        },
+        {
+          "time": "2026-08-25T13:45:00+00:00",
+          "asset": "WIF",
+          "entry": 0.2028,
+          "exit": 0.2013,
+          "minutes": 720,
+          "pnl": -3.70413
+        },
+        {
+          "time": "2026-09-07T09:00:00+00:00",
+          "asset": "ARB",
+          "entry": 0.1652,
+          "exit": 0.169,
+          "minutes": 720,
+          "pnl": 5.37005
+        },
+        {
+          "time": "2026-09-09T17:30:00+00:00",
+          "asset": "ARB",
+          "entry": 0.1536,
+          "exit": 0.1515,
+          "minutes": 720,
+          "pnl": -5.57736
+        },
+        {
+          "time": "2026-09-12T00:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.366,
+          "exit": 2.365,
+          "minutes": 720,
+          "pnl": -1.62242
+        },
+        {
+          "time": "2026-09-19T23:00:00+00:00",
+          "asset": "FIL",
+          "entry": 0.9644,
+          "exit": 0.9528,
+          "minutes": 720,
+          "pnl": -5.08672
+        },
+        {
+          "time": "2026-09-23T13:45:00+00:00",
+          "asset": "UNI",
+          "entry": 9.613,
+          "exit": 9.253,
+          "minutes": 720,
+          "pnl": -12.67501
+        },
+        {
+          "time": "2026-09-23T16:15:00+00:00",
+          "asset": "PEPE",
+          "entry": 4.42e-06,
+          "exit": 4.36e-06,
+          "minutes": 720,
+          "pnl": -5.54834
+        },
+        {
+          "time": "2026-09-29T18:15:00+00:00",
+          "asset": "HBAR",
+          "entry": 0.1049,
+          "exit": 0.10383,
+          "minutes": 720,
+          "pnl": -4.54105
+        },
+        {
+          "time": "2026-10-01T17:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 4.904,
+          "exit": 4.98,
+          "minutes": 720,
+          "pnl": 3.12982
+        },
+        {
+          "time": "2026-10-07T10:15:00+00:00",
+          "asset": "INJ",
+          "entry": 7.328,
+          "exit": 7.38,
+          "minutes": 720,
+          "pnl": 0.62195
+        },
+        {
+          "time": "2026-10-08T16:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 4.728,
+          "exit": 4.755,
+          "minutes": 720,
+          "pnl": 0.2084
+        },
+        {
+          "time": "2026-10-08T18:15:00+00:00",
+          "asset": "APT",
+          "entry": 0.7033,
+          "exit": 0.7344,
+          "minutes": 45,
+          "pnl": 11.70361
+        },
+        {
+          "time": "2026-10-13T00:00:00+00:00",
+          "asset": "NEAR",
+          "entry": 5.092,
+          "exit": 5.299,
+          "minutes": 210,
+          "pnl": 10.63852
+        },
+        {
+          "time": "2026-10-13T01:15:00+00:00",
+          "asset": "FIL",
+          "entry": 1.0964,
+          "exit": 1.152,
+          "minutes": 120,
+          "pnl": 13.64129
+        },
+        {
+          "time": "2026-10-14T15:00:00+00:00",
+          "asset": "OP",
+          "entry": 0.141,
+          "exit": 0.1344,
+          "minutes": 720,
+          "pnl": -15.46877
+        },
+        {
+          "time": "2026-10-29T22:15:00+00:00",
+          "asset": "UNI",
+          "entry": 6.436,
+          "exit": 6.745,
+          "minutes": 330,
+          "pnl": 12.83526
+        },
+        {
+          "time": "2026-10-29T22:45:00+00:00",
+          "asset": "PEPE",
+          "entry": 4.54e-06,
+          "exit": 4.77e-06,
+          "minutes": 225,
+          "pnl": 13.62618
+        },
+        {
+          "time": "2026-10-30T02:30:00+00:00",
+          "asset": "LINK",
+          "entry": 10.698,
+          "exit": 11.128,
+          "minutes": 165,
+          "pnl": 10.50193
+        },
+        {
+          "time": "2026-11-05T16:15:00+00:00",
+          "asset": "UNI",
+          "entry": 6.879,
+          "exit": 6.959,
+          "minutes": 720,
+          "pnl": 1.97522
+        },
+        {
+          "time": "2026-11-14T16:45:00+00:00",
+          "asset": "INJ",
+          "entry": 7.166,
+          "exit": 7.015,
+          "minutes": 720,
+          "pnl": -7.78625
+        },
+        {
+          "time": "2026-11-14T21:30:00+00:00",
+          "asset": "UNI",
+          "entry": 4.748,
+          "exit": 4.996,
+          "minutes": 300,
+          "pnl": 14.09534
+        },
+        {
+          "time": "2026-11-14T21:30:00+00:00",
+          "asset": "PEPE",
+          "entry": 3.79e-06,
+          "exit": 3.97e-06,
+          "minutes": 375,
+          "pnl": 12.6807
+        },
+        {
+          "time": "2026-11-20T21:00:00+00:00",
+          "asset": "APT",
+          "entry": 0.3638,
+          "exit": 0.3506,
+          "minutes": 720,
+          "pnl": -12.32707
+        }
+      ]
+    }
+  },
+  "qualifiedTests": [
+    {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 0.6,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 83,
+        "net": 129.57,
+        "stress": 79.56
+      },
+      "second": {
+        "trades": 37,
+        "net": 129.52,
+        "stress": 107.08
+      },
+      "test": {
+        "trades": 50,
+        "net": -73.37,
+        "stress": -103.19,
+        "gross": 1.45,
+        "skipped": 182,
+        "medianMinutes": 720.0,
+        "wins": 23,
+        "drawdownPct": 17.73,
+        "monthlyNet": {
+          "2026-01": 14.79504,
+          "2026-02": -42.8128,
+          "2026-05": -6.30373,
+          "2026-06": -85.74898,
+          "2026-08": 6.30486,
+          "2026-09": -29.68085,
+          "2026-10": 61.43819,
+          "2026-11": 8.63794
+        },
+        "bestTrade": 14.33124,
+        "worstTrade": -33.43436
+      }
+    },
+    {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 0.6,
+        "holdHours": 12.0,
+        "targetPct": 2.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 93,
+        "net": 94.91,
+        "stress": 38.97
+      },
+      "second": {
+        "trades": 46,
+        "net": 102.76,
+        "stress": 74.98
+      },
+      "test": {
+        "trades": 64,
+        "net": -61.18,
+        "stress": -99.41,
+        "gross": 34.76,
+        "skipped": 168,
+        "medianMinutes": 300.0,
+        "wins": 40,
+        "drawdownPct": 17.63,
+        "monthlyNet": {
+          "2026-01": 19.24939,
+          "2026-02": -41.22514,
+          "2026-05": -24.73551,
+          "2026-06": -71.3469,
+          "2026-08": -2.16793,
+          "2026-09": -25.52493,
+          "2026-10": 46.93536,
+          "2026-11": 37.64058
+        },
+        "bestTrade": 10.33392,
+        "worstTrade": -33.43436
+      }
+    },
+    {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 0.0,
+        "holdHours": 12.0,
+        "targetPct": 4.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 86,
+        "net": 213.74,
+        "stress": 161.77
+      },
+      "second": {
+        "trades": 36,
+        "net": 40.91,
+        "stress": 19.25
+      },
+      "test": {
+        "trades": 61,
+        "net": 46.36,
+        "stress": 9.7,
+        "gross": 138.32,
+        "skipped": 179,
+        "medianMinutes": 720.0,
+        "wins": 31,
+        "drawdownPct": 10.7,
+        "monthlyNet": {
+          "2026-01": 1.90287,
+          "2026-02": -14.91682,
+          "2026-03": -6.20947,
+          "2026-04": -29.67289,
+          "2026-05": 2.03438,
+          "2026-06": 0.87176,
+          "2026-08": 16.36684,
+          "2026-09": -21.80488,
+          "2026-10": 80.55987,
+          "2026-11": 17.22599
+        },
+        "bestTrade": 13.70474,
+        "worstTrade": -29.67289
+      }
+    },
+    {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 0.6,
+        "holdHours": 12.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 74,
+        "net": 62.29,
+        "stress": 17.81
+      },
+      "second": {
+        "trades": 32,
+        "net": 51.45,
+        "stress": 32.16
+      },
+      "test": {
+        "trades": 49,
+        "net": -54.65,
+        "stress": -83.91,
+        "gross": 18.76,
+        "skipped": 183,
+        "medianMinutes": 720.0,
+        "wins": 20,
+        "drawdownPct": 20.99,
+        "monthlyNet": {
+          "2026-01": 24.73714,
+          "2026-02": -42.8128,
+          "2026-05": 2.09412,
+          "2026-06": -115.88774,
+          "2026-08": -3.44057,
+          "2026-09": -29.68085,
+          "2026-10": 90.40668,
+          "2026-11": 19.9317
+        },
+        "bestTrade": 47.01644,
+        "worstTrade": -33.43436
+      }
+    },
+    {
+      "params": {
+        "minimumCycles": 3,
+        "lookbackHours": 12.0,
+        "fallPct": 12.0,
+        "bouncePct": 1.5,
+        "holdHours": 6.0,
+        "targetPct": 0.0,
+        "stopPct": 0.0
+      },
+      "first": {
+        "trades": 85,
+        "net": 62.88,
+        "stress": 11.81
+      },
+      "second": {
+        "trades": 33,
+        "net": 35.4,
+        "stress": 15.55
+      },
+      "test": {
+        "trades": 56,
+        "net": -95.28,
+        "stress": -128.65,
+        "gross": -11.55,
+        "skipped": 124,
+        "medianMinutes": 360.0,
+        "wins": 23,
+        "drawdownPct": 21.5,
+        "monthlyNet": {
+          "2026-01": 16.69122,
+          "2026-02": -13.37457,
+          "2026-05": -23.90209,
+          "2026-06": -106.38518,
+          "2026-08": 2.39556,
+          "2026-09": -37.27421,
+          "2026-10": 68.08963,
+          "2026-11": -1.51836
+        },
+        "bestTrade": 28.03911,
+        "worstTrade": -28.30258
+      }
+    }
+  ],
+  "bestTwoHour": {
+    "params": {
+      "minimumCycles": 0,
+      "lookbackHours": 1.0,
+      "fallPct": 5.0,
+      "bouncePct": 1.5,
+      "holdHours": 2.0,
+      "targetPct": 0.0,
+      "stopPct": 5.0
+    },
+    "first": {
+      "trades": 55,
+      "net": -19.1,
+      "stress": -52.03
+    },
+    "second": {
+      "trades": 29,
+      "net": 12.03,
+      "stress": -5.37
+    },
+    "test": {
+      "trades": 55,
+      "net": 13.92,
+      "stress": -19.07,
+      "gross": 96.7,
+      "skipped": 73,
+      "medianMinutes": 120.0,
+      "wins": 28,
+      "drawdownPct": 6.59,
+      "monthlyNet": {
+        "2026-01": -5.22251,
+        "2026-02": 41.13206,
+        "2026-04": 1.58198,
+        "2026-05": -4.11994,
+        "2026-06": -29.83792,
+        "2026-08": 5.96476,
+        "2026-09": 13.27466,
+        "2026-10": 2.01453,
+        "2026-11": -10.86381
+      },
+      "bestTrade": 24.01582,
+      "worstTrade": -19.17766,
+      "log": [
+        {
+          "time": "2026-01-19T00:45:00+00:00",
+          "asset": "NEAR",
+          "entry": 1.57,
+          "exit": 1.579,
+          "minutes": 120,
+          "pnl": 0.21491
+        },
+        {
+          "time": "2026-01-19T00:45:00+00:00",
+          "asset": "UNI",
+          "entry": 4.935,
+          "exit": 4.979,
+          "minutes": 120,
+          "pnl": 1.16517
+        },
+        {
+          "time": "2026-01-19T01:00:00+00:00",
+          "asset": "ATOM",
+          "entry": 2.351,
+          "exit": 2.366,
+          "minutes": 120,
+          "pnl": 0.40827
+        },
+        {
+          "time": "2026-01-29T15:30:00+00:00",
+          "asset": "INJ",
+          "entry": 4.098,
+          "exit": 4.14,
+          "minutes": 120,
+          "pnl": 1.56308
+        },
+        {
+          "time": "2026-01-29T15:30:00+00:00",
+          "asset": "WIF",
+          "entry": 0.295,
+          "exit": 0.298,
+          "minutes": 120,
+          "pnl": 1.53937
+        },
+        {
+          "time": "2026-01-31T15:00:00+00:00",
+          "asset": "ARB",
+          "entry": 0.1412,
+          "exit": 0.1411,
+          "minutes": 120,
+          "pnl": -1.70766
+        },
+        {
+          "time": "2026-01-31T15:00:00+00:00",
+          "asset": "OP",
+          "entry": 0.2398,
+          "exit": 0.2374,
+          "minutes": 120,
+          "pnl": -4.48378
+        },
+        {
+          "time": "2026-01-31T15:00:00+00:00",
+          "asset": "SUI",
+          "entry": 1.1691,
+          "exit": 1.1596,
+          "minutes": 120,
+          "pnl": -3.92187
+        },
+        {
+          "time": "2026-02-05T15:45:00+00:00",
+          "asset": "OP",
+          "entry": 0.1965,
+          "exit": 0.1943,
+          "minutes": 120,
+          "pnl": -4.83828
+        },
+        {
+          "time": "2026-02-05T15:45:00+00:00",
+          "asset": "ETH",
+          "entry": 1964.84,
+          "exit": 1973.53,
+          "minutes": 120,
+          "pnl": -0.17605
+        },
+        {
+          "time": "2026-02-05T15:45:00+00:00",
+          "asset": "ARB",
+          "entry": 0.1171,
+          "exit": 0.1146,
+          "minutes": 120,
+          "pnl": -7.8691
+        },
+        {
+          "time": "2026-02-06T00:30:00+00:00",
+          "asset": "AAVE",
+          "entry": 95.71,
+          "exit": 103.89,
+          "minutes": 120,
+          "pnl": 24.01582
+        },
+        {
+          "time": "2026-02-06T00:30:00+00:00",
+          "asset": "PEPE",
+          "entry": 3.27e-06,
+          "exit": 3.46e-06,
+          "minutes": 120,
+          "pnl": 15.848
+        },
+        {
+          "time": "2026-02-06T00:30:00+00:00",
+          "asset": "BTC",
+          "entry": 61373.29,
+          "exit": 64612.73,
+          "minutes": 120,
+          "pnl": 14.25954
+        },
+        {
+          "time": "2026-02-26T00:00:00+00:00",
+          "asset": "WIF",
+          "entry": 0.215,
+          "exit": 0.216,
+          "minutes": 120,
+          "pnl": -0.10787
+        },
+        {
+          "time": "2026-04-02T14:45:00+00:00",
+          "asset": "UNI",
+          "entry": 3.18,
+          "exit": 3.209,
+          "minutes": 120,
+          "pnl": 1.22595
+        },
+        {
+          "time": "2026-04-18T19:00:00+00:00",
+          "asset": "AAVE",
+          "entry": 104.75,
+          "exit": 105.4,
+          "minutes": 120,
+          "pnl": 0.35603
+        },
+        {
+          "time": "2026-05-06T07:45:00+00:00",
+          "asset": "WIF",
+          "entry": 0.233,
+          "exit": 0.23,
+          "minutes": 120,
+          "pnl": -5.33965
+        },
+        {
+          "time": "2026-05-12T15:15:00+00:00",
+          "asset": "INJ",
+          "entry": 4.726,
+          "exit": 4.769,
+          "minutes": 120,
+          "pnl": 1.21971
+        },
+        {
+          "time": "2026-06-04T01:45:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.751,
+          "exit": 2.779,
+          "minutes": 120,
+          "pnl": 1.54195
+        },
+        {
+          "time": "2026-06-04T02:45:00+00:00",
+          "asset": "FIL",
+          "entry": 0.877,
+          "exit": 0.885,
+          "minutes": 120,
+          "pnl": 1.2267
+        },
+        {
+          "time": "2026-06-04T02:45:00+00:00",
+          "asset": "OP",
+          "entry": 0.1137,
+          "exit": 0.1135,
+          "minutes": 120,
+          "pnl": -2.02133
+        },
+        {
+          "time": "2026-06-04T05:45:00+00:00",
+          "asset": "NEAR",
+          "entry": 2.583,
+          "exit": 2.43,
+          "minutes": 90,
+          "pnl": -19.17766
+        },
+        {
+          "time": "2026-06-05T06:45:00+00:00",
+          "asset": "FIL",
+          "entry": 0.803,
+          "exit": 0.78,
+          "minutes": 120,
+          "pnl": -10.04618
+        },
+        {
+          "time": "2026-06-05T06:45:00+00:00",
+          "asset": "ARB",
+          "entry": 0.0828,
+          "exit": 0.0828,
+          "minutes": 120,
+          "pnl": -1.49626
+        },
+        {
+          "time": "2026-06-05T06:45:00+00:00",
+          "asset": "APT",
+          "entry": 0.702,
+          "exit": 0.692,
+          "minutes": 120,
+          "pnl": -5.74845
+        },
+        {
+          "time": "2026-06-06T05:00:00+00:00",
+          "asset": "NEAR",
+          "entry": 1.868,
+          "exit": 1.932,
+          "minutes": 120,
+          "pnl": 8.73085
+        },
+        {
+          "time": "2026-06-08T09:15:00+00:00",
+          "asset": "BCH",
+          "entry": 206.3,
+          "exit": 205.8,
+          "minutes": 120,
+          "pnl": -2.21973
+        },
+        {
+          "time": "2026-06-25T14:15:00+00:00",
+          "asset": "APT",
+          "entry": 0.593,
+          "exit": 0.592,
+          "minutes": 120,
+          "pnl": -1.99964
+        },
+        {
+          "time": "2026-06-25T14:15:00+00:00",
+          "asset": "FIL",
+          "entry": 0.72,
+          "exit": 0.727,
+          "minutes": 120,
+          "pnl": 1.40586
+        },
+        {
+          "time": "2026-06-25T14:15:00+00:00",
+          "asset": "WIF",
+          "entry": 0.1429,
+          "exit": 0.1436,
+          "minutes": 120,
+          "pnl": -0.03403
+        },
+        {
+          "time": "2026-08-22T05:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 1.925,
+          "exit": 1.987,
+          "minutes": 120,
+          "pnl": 8.11789
+        },
+        {
+          "time": "2026-08-22T05:30:00+00:00",
+          "asset": "WIF",
+          "entry": 0.2079,
+          "exit": 0.2062,
+          "minutes": 120,
+          "pnl": -3.93713
+        },
+        {
+          "time": "2026-08-22T05:30:00+00:00",
+          "asset": "ETC",
+          "entry": 8.19,
+          "exit": 8.28,
+          "minutes": 120,
+          "pnl": 1.784
+        },
+        {
+          "time": "2026-09-13T18:15:00+00:00",
+          "asset": "FIL",
+          "entry": 0.9844,
+          "exit": 0.9894,
+          "minutes": 120,
+          "pnl": 0.01991
+        },
+        {
+          "time": "2026-09-15T19:00:00+00:00",
+          "asset": "ARB",
+          "entry": 0.1455,
+          "exit": 0.1463,
+          "minutes": 120,
+          "pnl": 0.145
+        },
+        {
+          "time": "2026-09-19T06:45:00+00:00",
+          "asset": "APT",
+          "entry": 0.718,
+          "exit": 0.715,
+          "minutes": 120,
+          "pnl": -2.74349
+        },
+        {
+          "time": "2026-09-19T19:30:00+00:00",
+          "asset": "NEAR",
+          "entry": 3.524,
+          "exit": 3.545,
+          "minutes": 120,
+          "pnl": 0.28257
+        },
+        {
+          "time": "2026-09-22T05:45:00+00:00",
+          "asset": "WIF",
+          "entry": 0.242,
+          "exit": 0.2536,
+          "minutes": 120,
+          "pnl": 12.81219
+        },
+        {
+          "time": "2026-09-23T14:45:00+00:00",
+          "asset": "BCH",
+          "entry": 338.0,
+          "exit": 349.5,
+          "minutes": 120,
+          "pnl": 8.65993
+        },
+        {
+          "time": "2026-09-23T14:45:00+00:00",
+          "asset": "SUI",
+          "entry": 0.9702,
+          "exit": 0.9595,
+          "minutes": 120,
+          "pnl": -4.78835
+        },
+        {
+          "time": "2026-09-24T18:30:00+00:00",
+          "asset": "INJ",
+          "entry": 8.264,
+          "exit": 8.17,
+          "minutes": 120,
+          "pnl": -4.89163
+        },
+        {
+          "time": "2026-09-28T20:45:00+00:00",
+          "asset": "HBAR",
+          "entry": 0.12167,
+          "exit": 0.12382,
+          "minutes": 120,
+          "pnl": 3.77853
+        },
+        {
+          "time": "2026-10-15T02:45:00+00:00",
+          "asset": "OP",
+          "entry": 0.1351,
+          "exit": 0.1343,
+          "minutes": 120,
+          "pnl": -3.26386
+        },
+        {
+          "time": "2026-10-15T02:45:00+00:00",
+          "asset": "APT",
+          "entry": 0.779,
+          "exit": 0.7871,
+          "minutes": 120,
+          "pnl": 1.60757
+        },
+        {
+          "time": "2026-10-15T02:45:00+00:00",
+          "asset": "DOT",
+          "entry": 1.108,
+          "exit": 1.113,
+          "minutes": 120,
+          "pnl": -0.14922
+        },
+        {
+          "time": "2026-10-29T21:15:00+00:00",
+          "asset": "ARB",
+          "entry": 0.1566,
+          "exit": 0.1545,
+          "minutes": 120,
+          "pnl": -5.49918
+        },
+        {
+          "time": "2026-10-29T21:15:00+00:00",
+          "asset": "OP",
+          "entry": 0.103,
+          "exit": 0.1022,
+          "minutes": 120,
+          "pnl": -3.81473
+        },
+        {
+          "time": "2026-10-29T21:15:00+00:00",
+          "asset": "FIL",
+          "entry": 0.8367,
+          "exit": 0.8383,
+          "minutes": 120,
+          "pnl": -0.92544
+        },
+        {
+          "time": "2026-10-30T00:45:00+00:00",
+          "asset": "OP",
+          "entry": 0.0975,
+          "exit": 0.0989,
+          "minutes": 120,
+          "pnl": 2.78995
+        },
+        {
+          "time": "2026-10-30T00:45:00+00:00",
+          "asset": "FIL",
+          "entry": 0.802,
+          "exit": 0.816,
+          "minutes": 120,
+          "pnl": 3.71453
+        },
+        {
+          "time": "2026-10-30T00:45:00+00:00",
+          "asset": "WIF",
+          "entry": 0.1616,
+          "exit": 0.1665,
+          "minutes": 120,
+          "pnl": 7.55491
+        },
+        {
+          "time": "2026-11-14T21:30:00+00:00",
+          "asset": "OP",
+          "entry": 0.0776,
+          "exit": 0.0784,
+          "minutes": 120,
+          "pnl": 1.5811
+        },
+        {
+          "time": "2026-11-14T21:30:00+00:00",
+          "asset": "DOT",
+          "entry": 0.705,
+          "exit": 0.694,
+          "minutes": 120,
+          "pnl": -6.15376
+        },
+        {
+          "time": "2026-11-14T21:30:00+00:00",
+          "asset": "INJ",
+          "entry": 6.848,
+          "exit": 6.738,
+          "minutes": 120,
+          "pnl": -6.29115
+        }
+      ]
+    }
+  },
+  "direct8pct": {
+    "0.0": {
+      "first": {
+        "trades": 133,
+        "net": 25.26,
+        "stress": -54.51
+      },
+      "second": {
+        "trades": 60,
+        "net": -233.61,
+        "stress": -269.1
+      },
+      "test": {
+        "trades": 111,
+        "net": 28.05,
+        "stress": -38.54,
+        "gross": 195.11,
+        "skipped": 235,
+        "medianMinutes": 360.0,
+        "wins": 59,
+        "drawdownPct": 17.61,
+        "monthlyNet": {
+          "2026-01": 35.1329,
+          "2026-02": 15.48179,
+          "2026-03": -12.04942,
+          "2026-04": -32.03163,
+          "2026-05": -42.23394,
+          "2026-06": 59.7457,
+          "2026-08": -17.57064,
+          "2026-09": 21.8874,
+          "2026-10": 18.86377,
+          "2026-11": -19.17564
+        },
+        "bestTrade": 35.39746,
+        "worstTrade": -25.61934
+      }
+    },
+    "0.01": {
+      "first": {
+        "trades": 143,
+        "net": -186.99,
+        "stress": -272.33
+      },
+      "second": {
+        "trades": 79,
+        "net": -189.21,
+        "stress": -236.19
+      },
+      "test": {
+        "trades": 148,
+        "net": 66.62,
+        "stress": -22.23,
+        "gross": 289.51,
+        "skipped": 198,
+        "medianMinutes": 67.5,
+        "wins": 110,
+        "drawdownPct": 10.62,
+        "monthlyNet": {
+          "2026-01": 12.34846,
+          "2026-02": 1.97821,
+          "2026-03": -16.45862,
+          "2026-04": -12.64407,
+          "2026-05": -31.40464,
+          "2026-06": 107.83951,
+          "2026-08": -22.2738,
+          "2026-09": -38.57562,
+          "2026-10": 36.41414,
+          "2026-11": 29.3937
+        },
+        "bestTrade": 16.61521,
+        "worstTrade": -25.27911
+      }
+    },
+    "0.02": {
+      "first": {
+        "trades": 137,
+        "net": -69.91,
+        "stress": -151.89
+      },
+      "second": {
+        "trades": 69,
+        "net": -243.96,
+        "stress": -284.83
+      },
+      "test": {
+        "trades": 128,
+        "net": 46.55,
+        "stress": -30.27,
+        "gross": 239.26,
+        "skipped": 218,
+        "medianMinutes": 285.0,
+        "wins": 80,
+        "drawdownPct": 14.34,
+        "monthlyNet": {
+          "2026-01": 20.21311,
+          "2026-02": -3.60351,
+          "2026-03": -12.04942,
+          "2026-04": -11.79779,
+          "2026-05": -33.7912,
+          "2026-06": 55.32361,
+          "2026-08": 1.13801,
+          "2026-09": -25.64698,
+          "2026-10": 14.79964,
+          "2026-11": 41.96447
+        },
+        "bestTrade": 18.2819,
+        "worstTrade": -25.61934
+      }
+    },
+    "0.04": {
+      "first": {
+        "trades": 121,
+        "net": -62.79,
+        "stress": -135.19
+      },
+      "second": {
+        "trades": 64,
+        "net": -199.14,
+        "stress": -237.11
+      },
+      "test": {
+        "trades": 116,
+        "net": 63.84,
+        "stress": -5.81,
+        "gross": 238.6,
+        "skipped": 230,
+        "medianMinutes": 360.0,
+        "wins": 67,
+        "drawdownPct": 14.85,
+        "monthlyNet": {
+          "2026-01": 33.24181,
+          "2026-02": 17.3461,
+          "2026-03": -12.04942,
+          "2026-04": -11.87393,
+          "2026-05": -38.90747,
+          "2026-06": 81.76931,
+          "2026-08": -9.76048,
+          "2026-09": 10.84499,
+          "2026-10": 14.61545,
+          "2026-11": -21.38232
+        },
+        "bestTrade": 18.2819,
+        "worstTrade": -25.61934
+      }
+    },
+    "trail": {
+      "first": {
+        "trades": 146,
+        "net": -18.79,
+        "stress": -106.26
+      },
+      "second": {
+        "trades": 67,
+        "net": -302.45,
+        "stress": -342.01
+      },
+      "test": {
+        "trades": 129,
+        "net": -2.34,
+        "stress": -79.66,
+        "gross": 191.63,
+        "skipped": 217,
+        "medianMinutes": 360.0,
+        "wins": 76,
+        "drawdownPct": 18.24,
+        "monthlyNet": {
+          "2026-01": 35.86693,
+          "2026-02": -19.61674,
+          "2026-03": -12.04942,
+          "2026-04": -21.40415,
+          "2026-05": -41.87037,
+          "2026-06": 56.20347,
+          "2026-08": -27.20481,
+          "2026-09": -4.60855,
+          "2026-10": 17.23361,
+          "2026-11": 15.11168
+        },
+        "bestTrade": 26.70594,
+        "worstTrade": -25.61934
+      }
+    }
+  },
+  "oscillating8pct": {
+    "0.0": {
+      "first": {
+        "trades": 122,
+        "net": -5.47,
+        "stress": -78.59
+      },
+      "second": {
+        "trades": 50,
+        "net": -147.02,
+        "stress": -176.69
+      },
+      "test": {
+        "trades": 88,
+        "net": 36.6,
+        "stress": -16.22,
+        "gross": 169.12,
+        "skipped": 165,
+        "medianMinutes": 360.0,
+        "wins": 46,
+        "drawdownPct": 10.81,
+        "monthlyNet": {
+          "2026-01": 25.04444,
+          "2026-02": 89.08999,
+          "2026-03": -12.04942,
+          "2026-04": -19.08926,
+          "2026-05": -43.62997,
+          "2026-06": 17.47795,
+          "2026-08": -23.95529,
+          "2026-09": 25.87787,
+          "2026-10": 13.01863,
+          "2026-11": -35.18237
+        },
+        "bestTrade": 35.39746,
+        "worstTrade": -24.63608
+      }
+    },
+    "0.01": {
+      "first": {
+        "trades": 130,
+        "net": -196.5,
+        "stress": -274.03
+      },
+      "second": {
+        "trades": 64,
+        "net": -158.56,
+        "stress": -196.61
+      },
+      "test": {
+        "trades": 118,
+        "net": 40.61,
+        "stress": -30.2,
+        "gross": 218.26,
+        "skipped": 135,
+        "medianMinutes": 60.0,
+        "wins": 88,
+        "drawdownPct": 10.29,
+        "monthlyNet": {
+          "2026-01": 8.18056,
+          "2026-02": 35.41427,
+          "2026-03": -16.45862,
+          "2026-04": -19.08926,
+          "2026-05": -33.69827,
+          "2026-06": 78.45015,
+          "2026-08": -25.79079,
+          "2026-09": -34.58515,
+          "2026-10": 32.71756,
+          "2026-11": 15.4708
+        },
+        "bestTrade": 16.61521,
+        "worstTrade": -25.27911
+      }
+    },
+    "0.02": {
+      "first": {
+        "trades": 115,
+        "net": -98.94,
+        "stress": -167.68
+      },
+      "second": {
+        "trades": 56,
+        "net": -177.32,
+        "stress": -210.53
+      },
+      "test": {
+        "trades": 102,
+        "net": 34.59,
+        "stress": -26.62,
+        "gross": 188.15,
+        "skipped": 151,
+        "medianMinutes": 270.0,
+        "wins": 63,
+        "drawdownPct": 11.31,
+        "monthlyNet": {
+          "2026-01": 12.69873,
+          "2026-02": 58.39117,
+          "2026-03": -12.04942,
+          "2026-04": -19.08926,
+          "2026-05": -38.27898,
+          "2026-06": 23.80512,
+          "2026-08": -9.00657,
+          "2026-09": -21.65651,
+          "2026-10": 9.7871,
+          "2026-11": 29.98867
+        },
+        "bestTrade": 18.2819,
+        "worstTrade": -25.27911
+      }
+    },
+    "0.04": {
+      "first": {
+        "trades": 106,
+        "net": -78.06,
+        "stress": -141.44
+      },
+      "second": {
+        "trades": 56,
+        "net": -118.03,
+        "stress": -151.36
+      },
+      "test": {
+        "trades": 93,
+        "net": 38.08,
+        "stress": -17.74,
+        "gross": 178.12,
+        "skipped": 160,
+        "medianMinutes": 360.0,
+        "wins": 52,
+        "drawdownPct": 11.44,
+        "monthlyNet": {
+          "2026-01": 23.15335,
+          "2026-02": 72.35452,
+          "2026-03": -12.04942,
+          "2026-04": -19.08926,
+          "2026-05": -40.3035,
+          "2026-06": 41.73291,
+          "2026-08": -16.14513,
+          "2026-09": 14.83546,
+          "2026-10": 8.77031,
+          "2026-11": -35.18237
+        },
+        "bestTrade": 18.2819,
+        "worstTrade": -25.27911
+      }
+    },
+    "trail": {
+      "first": {
+        "trades": 130,
+        "net": -66.13,
+        "stress": -143.92
+      },
+      "second": {
+        "trades": 54,
+        "net": -226.86,
+        "stress": -258.78
+      },
+      "test": {
+        "trades": 103,
+        "net": 14.43,
+        "stress": -47.33,
+        "gross": 169.39,
+        "skipped": 150,
+        "medianMinutes": 360.0,
+        "wins": 58,
+        "drawdownPct": 13.2,
+        "monthlyNet": {
+          "2026-01": 23.91218,
+          "2026-02": 40.38187,
+          "2026-03": -12.04942,
+          "2026-04": -19.08926,
+          "2026-05": -43.2664,
+          "2026-06": 20.91088,
+          "2026-08": -20.99294,
+          "2026-09": -0.61808,
+          "2026-10": 15.31355,
+          "2026-11": 9.93042
+        },
+        "bestTrade": 26.70594,
+        "worstTrade": -25.27911
+      }
+    }
+  },
+  "cycleRule": "Count 2 percent rebounds after 2 percent declines over prior 48 hours. Individual strategy ties use alphabetical order."
+}
