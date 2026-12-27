@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "provider": "Binance public historical archives",
+  "markets": [
+    "spot",
+    "futures"
+  ],
+  "assets": [
+    "LINK",
+    "AVAX",
+    "ETH",
+    "DOGE",
+    "FIL",
+    "AAVE",
+    "ETC",
+    "BTC",
+    "SOL",
+    "XRP",
+    "BNB",
+    "ADA",
+    "LTC",
+    "BCH",
+    "DOT",
+    "UNI",
+    "NEAR",
+    "ATOM",
+    "TRX",
+    "SUI",
+    "APT",
+    "HBAR",
+    "TON",
+    "INJ",
+    "ARB",
+    "OP",
+    "PEPE",
+    "WIF"
+  ],
+  "baseIntervalSeconds": 300,
+  "columns": [
+    "unixSecondsUTC",
+    "open",
+    "high",
+    "low",
+    "close",
+    "quoteVolume"
+  ],
+  "start": "2024-12-01",
+  "through": "2026-12-26",
+  "lastRun": "2026-12-27T22:31:40.501192+00:00",
+  "files": 2718,
+  "bytes": 232459031,
+  "stats": {
+    "downloaded": 2717,
+    "cached": 1,
+    "missing": 81,
+    "error": 1
+  },
+  "unavailable": {
+    "spot/TON/2026-07": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410655.466527
+    },
+    "spot/TON/2026-09": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410655.4789662
+    },
+    "spot/TON/2026-08": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410655.539893
+    },
+    "spot/TON/2026-11": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410655.5652318
+    },
+    "spot/TON/2026-10": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410655.711072
+    },
+    "spot/TON/2026-06": {
+      "reason": "Incomplete or invalid candles 8388/8640",
+      "checkedAt": 1798410655.8775277
+    },
+    "futures/PEPE/2024-12": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.7007852
+    },
+    "futures/PEPE/2025-01": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.7584085
+    },
+    "futures/PEPE/2025-02": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.7608113
+    },
+    "futures/PEPE/2025-03": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.7646139
+    },
+    "futures/PEPE/2025-06": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.842218
+    },
+    "futures/PEPE/2025-08": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.907228
+    },
+    "futures/PEPE/2025-05": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.9877687
+    },
+    "futures/PEPE/2025-04": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410685.9970298
+    },
+    "futures/PEPE/2025-11": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.0139768
+    },
+    "futures/PEPE/2025-07": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.0389264
+    },
+    "futures/PEPE/2026-01": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.052831
+    },
+    "futures/PEPE/2025-10": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.0922952
+    },
+    "futures/PEPE/2025-09": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.094754
+    },
+    "futures/PEPE/2026-04": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.1361969
+    },
+    "futures/PEPE/2026-05": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.1557581
+    },
+    "futures/PEPE/2026-07": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.1913798
+    },
+    "futures/PEPE/2026-09": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.1932566
+    },
+    "futures/PEPE/2025-12": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.1993742
+    },
+    "futures/PEPE/2026-02": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.2990007
+    },
+    "futures/PEPE/2026-06": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.3037698
+    },
+    "futures/PEPE/2026-03": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.3124592
+    },
+    "futures/PEPE/2026-08": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.4007435
+    },
+    "futures/PEPE/2026-11": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.41984
+    },
+    "futures/PEPE/2026-10": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410686.4252374
+    },
+    "spot/TON/2026-12-01": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.4698176
+    },
+    "spot/TON/2026-12-02": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.4792914
+    },
+    "spot/TON/2026-12-03": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.4810162
+    },
+    "spot/TON/2026-12-04": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.4857478
+    },
+    "spot/TON/2026-12-05": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.491042
+    },
+    "spot/TON/2026-12-06": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5025609
+    },
+    "spot/TON/2026-12-07": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5128274
+    },
+    "spot/TON/2026-12-08": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5333545
+    },
+    "spot/TON/2026-12-09": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.538336
+    },
+    "spot/TON/2026-12-10": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5408635
+    },
+    "spot/TON/2026-12-11": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.551298
+    },
+    "spot/TON/2026-12-12": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5582762
+    },
+    "spot/TON/2026-12-14": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5956733
+    },
+    "spot/TON/2026-12-13": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.5997288
+    },
+    "spot/TON/2026-12-16": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.600733
+    },
+    "spot/TON/2026-12-18": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.6046247
+    },
+    "spot/TON/2026-12-19": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.613275
+    },
+    "spot/TON/2026-12-23": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.616581
+    },
+    "spot/TON/2026-12-21": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.6175933
+    },
+    "spot/TON/2026-12-24": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.6264517
+    },
+    "spot/TON/2026-12-25": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.641833
+    },
+    "spot/TON/2026-12-22": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.6486518
+    },
+    "spot/TON/2026-12-26": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.6491017
+    },
+    "spot/TON/2026-12-17": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.6805415
+    },
+    "spot/TON/2026-12-20": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.7039783
+    },
+    "spot/TON/2026-12-15": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410692.788325
+    },
+    "futures/PEPE/2026-12-05": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.7712035
+    },
+    "futures/PEPE/2026-12-07": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.7767584
+    },
+    "futures/PEPE/2026-12-06": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.7833457
+    },
+    "futures/PEPE/2026-12-08": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.7939334
+    },
+    "futures/PEPE/2026-12-09": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.8047724
+    },
+    "futures/PEPE/2026-12-11": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.821977
+    },
+    "futures/PEPE/2026-12-10": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.8253753
+    },
+    "futures/PEPE/2026-12-12": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.8485575
+    },
+    "futures/PEPE/2026-12-03": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9005466
+    },
+    "futures/PEPE/2026-12-14": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9037638
+    },
+    "futures/PEPE/2026-12-15": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9121807
+    },
+    "futures/PEPE/2026-12-16": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9237664
+    },
+    "futures/PEPE/2026-12-17": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9267626
+    },
+    "futures/PEPE/2026-12-18": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9337528
+    },
+    "futures/PEPE/2026-12-21": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.940744
+    },
+    "futures/PEPE/2026-12-01": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.949496
+    },
+    "futures/PEPE/2026-12-02": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9582906
+    },
+    "futures/PEPE/2026-12-04": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9607165
+    },
+    "futures/PEPE/2026-12-23": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9643326
+    },
+    "futures/PEPE/2026-12-22": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9682863
+    },
+    "futures/PEPE/2026-12-24": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410699.9996414
+    },
+    "futures/PEPE/2026-12-26": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410700.0260344
+    },
+    "futures/PEPE/2026-12-19": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410700.0318944
+    },
+    "futures/PEPE/2026-12-13": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410700.0645194
+    },
+    "futures/PEPE/2026-12-20": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410700.132997
+    },
+    "futures/PEPE/2026-12-25": {
+      "reason": "HTTP 404",
+      "checkedAt": 1798410700.1882403
+    }
+  }
+}
