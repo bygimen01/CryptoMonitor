@@ -1,0 +1,5 @@
+strategy,period,scenario,positionBudget,delayMinutes,slippage,net,returnPct,maxDrawdownPct,trades,winningTrades,fees,skipped
+learnedPattern,2026-holdout,stress,400.0,5,0.0015,-306.3043,-30.6304,33.2265,146,63,232.9871,75
+Tail Bounce 12 priceCap,2026-holdout,stress,400.0,5,0.0015,95.3825,9.5383,13.2957,22,19,35.3913,31
+learnedPattern,2026-holdout,normal,400.0,0,0.0005,-284.2724,-28.4272,32.4046,153,68,244.2313,1
+Tail Bounce 12 priceCap,2026-holdout,normal,400.0,0,0.0005,176.825,17.6825,13.0607,28,25,45.1545,0
