@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - .github/workflows/learnPatterns.yml
+      - patternResearch/learnPatterns.py
 permissions:
   contents: write
 concurrency:
