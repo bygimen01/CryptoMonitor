@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "status": "validated",
+  "quarterStart": "2026-10-01T00:00:00+00:00",
+  "validUntil": "2027-01-01T00:00:00+00:00",
+  "trainedFrom": "2026-04-04T00:00:00+00:00",
+  "trainedThrough": "2026-10-01T00:00:00+00:00",
+  "validatedAt": "2026-12-28T19:25:13.613720+00:00",
+  "selected": "Tail Bounce 12 priceCap",
+  "positionBudget": 300,
+  "trainingDelayMinutes": 5,
+  "trainingSlippage": 0.0015,
+  "minimumTradesPerHalf": 3,
+  "maximumDrawdownPct": 20,
+  "source": "walk-forward-results/walkForwardResearch/results/legacySelection.csv; historical quarterly rule trained only before 2026-10-01",
+  "diagnostics": [
+    {
+      "candidate": "Dip Rebound 14",
+      "eligible": false,
+      "score": -29.6114,
+      "firstNet": -29.6114,
+      "secondNet": 26.6073,
+      "firstTrades": 11,
+      "secondTrades": 6
+    },
+    {
+      "candidate": "Tail Bounce 12",
+      "eligible": false,
+      "score": -79.6293,
+      "firstNet": -79.6293,
+      "secondNet": 26.0511,
+      "firstTrades": 7,
+      "secondTrades": 7
+    },
+    {
+      "candidate": "Tail Bounce 12 priceCap",
+      "eligible": true,
+      "score": 22.5737,
+      "firstNet": 48.4439,
+      "secondNet": 22.5737,
+      "firstTrades": 5,
+      "secondTrades": 6
+    }
+  ]
+}
