@@ -58,63 +58,6 @@
   },
   {
     "asset": "LINK",
-    "minutes": 15,
-    "candles": 70080,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.012,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -56.077,
-        "dd": 56.321,
-        "trades": 462,
-        "wins": 179,
-        "meanNetBps": -59.12,
-        "holdMinutes": 90.0
-      },
-      "validation": {
-        "pct": -48.947,
-        "dd": 49.034,
-        "trades": 384,
-        "wins": 139,
-        "meanNetBps": -58.13,
-        "holdMinutes": 90.0
-      },
-      "validationStress": {
-        "pct": -60.903,
-        "dd": 60.969,
-        "trades": 414,
-        "wins": 124,
-        "meanNetBps": -75.36,
-        "holdMinutes": 75.0
-      },
-      "eligible": false,
-      "score": -1.0442722175545687,
-      "test": {
-        "pct": -57.665,
-        "dd": 57.938,
-        "trades": 529,
-        "wins": 182,
-        "meanNetBps": -53.97,
-        "holdMinutes": 150.0
-      },
-      "testStress": {
-        "pct": -72.359,
-        "dd": 72.449,
-        "trades": 571,
-        "wins": 148,
-        "meanNetBps": -74.84,
-        "holdMinutes": 135.0
-      }
-    }
-  },
-  {
-    "asset": "LINK",
     "minutes": 5,
     "candles": 210240,
     "configurations": 36,
@@ -172,58 +115,58 @@
   },
   {
     "asset": "LINK",
-    "minutes": 240,
-    "candles": 4380,
+    "minutes": 15,
+    "candles": 70080,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.008,
-        "maxBars": 4
+        "window": 24,
+        "target": 0.012,
+        "stop": 0.012,
+        "maxBars": 16
       },
       "train": {
-        "pct": -0.002,
-        "dd": 0.359,
-        "trades": 2,
-        "wins": 1,
-        "meanNetBps": -0.08,
-        "holdMinutes": 240.0
+        "pct": -56.077,
+        "dd": 56.321,
+        "trades": 462,
+        "wins": 179,
+        "meanNetBps": -59.12,
+        "holdMinutes": 90.0
       },
       "validation": {
-        "pct": 0.488,
-        "dd": 0.972,
-        "trades": 6,
-        "wins": 4,
-        "meanNetBps": 27.23,
-        "holdMinutes": 240.0
+        "pct": -48.947,
+        "dd": 49.034,
+        "trades": 384,
+        "wins": 139,
+        "meanNetBps": -58.13,
+        "holdMinutes": 90.0
       },
       "validationStress": {
-        "pct": 0.069,
-        "dd": 1.031,
-        "trades": 5,
-        "wins": 3,
-        "meanNetBps": 4.77,
-        "holdMinutes": 480.0
+        "pct": -60.903,
+        "dd": 60.969,
+        "trades": 414,
+        "wins": 124,
+        "meanNetBps": -75.36,
+        "holdMinutes": 75.0
       },
       "eligible": false,
-      "score": -0.0006729475100942127,
+      "score": -1.0442722175545687,
       "test": {
-        "pct": -4.57,
-        "dd": 4.893,
-        "trades": 19,
-        "wins": 3,
-        "meanNetBps": -81.86,
-        "holdMinutes": 480.0
+        "pct": -57.665,
+        "dd": 57.938,
+        "trades": 529,
+        "wins": 182,
+        "meanNetBps": -53.97,
+        "holdMinutes": 150.0
       },
       "testStress": {
-        "pct": -6.268,
-        "dd": 6.268,
-        "trades": 22,
-        "wins": 2,
-        "meanNetBps": -97.87,
-        "holdMinutes": 240.0
+        "pct": -72.359,
+        "dd": 72.449,
+        "trades": 571,
+        "wins": 148,
+        "meanNetBps": -74.84,
+        "holdMinutes": 135.0
       }
     }
   },
@@ -281,6 +224,63 @@
         "wins": 177,
         "meanNetBps": -67.94,
         "holdMinutes": 180.0
+      }
+    }
+  },
+  {
+    "asset": "LINK",
+    "minutes": 240,
+    "candles": 4380,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.008,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -0.002,
+        "dd": 0.359,
+        "trades": 2,
+        "wins": 1,
+        "meanNetBps": -0.08,
+        "holdMinutes": 240.0
+      },
+      "validation": {
+        "pct": 0.488,
+        "dd": 0.972,
+        "trades": 6,
+        "wins": 4,
+        "meanNetBps": 27.23,
+        "holdMinutes": 240.0
+      },
+      "validationStress": {
+        "pct": 0.069,
+        "dd": 1.031,
+        "trades": 5,
+        "wins": 3,
+        "meanNetBps": 4.77,
+        "holdMinutes": 480.0
+      },
+      "eligible": false,
+      "score": -0.0006729475100942127,
+      "test": {
+        "pct": -4.57,
+        "dd": 4.893,
+        "trades": 19,
+        "wins": 3,
+        "meanNetBps": -81.86,
+        "holdMinutes": 480.0
+      },
+      "testStress": {
+        "pct": -6.268,
+        "dd": 6.268,
+        "trades": 22,
+        "wins": 2,
+        "meanNetBps": -97.87,
+        "holdMinutes": 240.0
       }
     }
   },
@@ -628,63 +628,6 @@
   },
   {
     "asset": "ETH",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -31.882,
-        "dd": 32.596,
-        "trades": 209,
-        "wins": 71,
-        "meanNetBps": -60.94,
-        "holdMinutes": 180.0
-      },
-      "validation": {
-        "pct": -25.903,
-        "dd": 26.207,
-        "trades": 205,
-        "wins": 76,
-        "meanNetBps": -48.48,
-        "holdMinutes": 180.0
-      },
-      "validationStress": {
-        "pct": -36.288,
-        "dd": 36.511,
-        "trades": 215,
-        "wins": 64,
-        "meanNetBps": -69.61,
-        "holdMinutes": 180.0
-      },
-      "eligible": false,
-      "score": -1.048907388137357,
-      "test": {
-        "pct": -37.947,
-        "dd": 38.197,
-        "trades": 274,
-        "wins": 90,
-        "meanNetBps": -57.8,
-        "holdMinutes": 240.0
-      },
-      "testStress": {
-        "pct": -48.37,
-        "dd": 48.609,
-        "trades": 290,
-        "wins": 79,
-        "meanNetBps": -75.71,
-        "holdMinutes": 210.0
-      }
-    }
-  },
-  {
-    "asset": "ETH",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -742,58 +685,58 @@
   },
   {
     "asset": "ETH",
-    "minutes": 60,
-    "candles": 17520,
+    "minutes": 30,
+    "candles": 35040,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
         "window": 24,
-        "target": 0.008,
+        "target": 0.016,
         "stop": 0.012,
         "maxBars": 16
       },
       "train": {
-        "pct": -27.611,
-        "dd": 27.828,
-        "trades": 196,
-        "wins": 103,
-        "meanNetBps": -54.76,
-        "holdMinutes": 120.0
+        "pct": -31.882,
+        "dd": 32.596,
+        "trades": 209,
+        "wins": 71,
+        "meanNetBps": -60.94,
+        "holdMinutes": 180.0
       },
       "validation": {
-        "pct": -22.774,
-        "dd": 23.269,
-        "trades": 177,
-        "wins": 95,
-        "meanNetBps": -48.49,
+        "pct": -25.903,
+        "dd": 26.207,
+        "trades": 205,
+        "wins": 76,
+        "meanNetBps": -48.48,
         "holdMinutes": 180.0
       },
       "validationStress": {
-        "pct": -29.137,
-        "dd": 29.512,
-        "trades": 178,
-        "wins": 80,
-        "meanNetBps": -64.29,
+        "pct": -36.288,
+        "dd": 36.511,
+        "trades": 215,
+        "wins": 64,
+        "meanNetBps": -69.61,
         "holdMinutes": 180.0
       },
       "eligible": false,
-      "score": -0.9768338473917125,
+      "score": -1.048907388137357,
       "test": {
-        "pct": -42.663,
-        "dd": 42.925,
-        "trades": 329,
-        "wins": 164,
-        "meanNetBps": -56.16,
-        "holdMinutes": 180.0
+        "pct": -37.947,
+        "dd": 38.197,
+        "trades": 274,
+        "wins": 90,
+        "meanNetBps": -57.8,
+        "holdMinutes": 240.0
       },
       "testStress": {
-        "pct": -52.924,
-        "dd": 53.083,
-        "trades": 322,
-        "wins": 119,
-        "meanNetBps": -77.77,
-        "holdMinutes": 180.0
+        "pct": -48.37,
+        "dd": 48.609,
+        "trades": 290,
+        "wins": 79,
+        "meanNetBps": -75.71,
+        "holdMinutes": 210.0
       }
     }
   },
@@ -851,6 +794,63 @@
         "wins": 7,
         "meanNetBps": -90.94,
         "holdMinutes": 480.0
+      }
+    }
+  },
+  {
+    "asset": "ETH",
+    "minutes": 60,
+    "candles": 17520,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.008,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -27.611,
+        "dd": 27.828,
+        "trades": 196,
+        "wins": 103,
+        "meanNetBps": -54.76,
+        "holdMinutes": 120.0
+      },
+      "validation": {
+        "pct": -22.774,
+        "dd": 23.269,
+        "trades": 177,
+        "wins": 95,
+        "meanNetBps": -48.49,
+        "holdMinutes": 180.0
+      },
+      "validationStress": {
+        "pct": -29.137,
+        "dd": 29.512,
+        "trades": 178,
+        "wins": 80,
+        "meanNetBps": -64.29,
+        "holdMinutes": 180.0
+      },
+      "eligible": false,
+      "score": -0.9768338473917125,
+      "test": {
+        "pct": -42.663,
+        "dd": 42.925,
+        "trades": 329,
+        "wins": 164,
+        "meanNetBps": -56.16,
+        "holdMinutes": 180.0
+      },
+      "testStress": {
+        "pct": -52.924,
+        "dd": 53.083,
+        "trades": 322,
+        "wins": 119,
+        "meanNetBps": -77.77,
+        "holdMinutes": 180.0
       }
     }
   },
@@ -1198,63 +1198,6 @@
   },
   {
     "asset": "FIL",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -47.751,
-        "dd": 48.665,
-        "trades": 297,
-        "wins": 93,
-        "meanNetBps": -72.55,
-        "holdMinutes": 120.0
-      },
-      "validation": {
-        "pct": -33.082,
-        "dd": 34.07,
-        "trades": 253,
-        "wins": 98,
-        "meanNetBps": -52.62,
-        "holdMinutes": 150.0
-      },
-      "validationStress": {
-        "pct": -45.143,
-        "dd": 45.266,
-        "trades": 277,
-        "wins": 87,
-        "meanNetBps": -71.94,
-        "holdMinutes": 120.0
-      },
-      "eligible": false,
-      "score": -0.9424849501628343,
-      "test": {
-        "pct": -52.241,
-        "dd": 52.578,
-        "trades": 482,
-        "wins": 178,
-        "meanNetBps": -50.81,
-        "holdMinutes": 150.0
-      },
-      "testStress": {
-        "pct": -66.537,
-        "dd": 66.746,
-        "trades": 504,
-        "wins": 153,
-        "meanNetBps": -72.09,
-        "holdMinutes": 120.0
-      }
-    }
-  },
-  {
-    "asset": "FIL",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -1312,58 +1255,58 @@
   },
   {
     "asset": "FIL",
-    "minutes": 240,
-    "candles": 4380,
+    "minutes": 30,
+    "candles": 35040,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
-        "window": 48,
+        "window": 24,
         "target": 0.016,
-        "stop": 0.008,
-        "maxBars": 4
+        "stop": 0.012,
+        "maxBars": 16
       },
       "train": {
-        "pct": -0.718,
-        "dd": 1.023,
-        "trades": 4,
-        "wins": 1,
-        "meanNetBps": -59.84,
-        "holdMinutes": 240.0
+        "pct": -47.751,
+        "dd": 48.665,
+        "trades": 297,
+        "wins": 93,
+        "meanNetBps": -72.55,
+        "holdMinutes": 120.0
       },
       "validation": {
-        "pct": 0.716,
-        "dd": 0.533,
-        "trades": 4,
-        "wins": 3,
-        "meanNetBps": 59.68,
-        "holdMinutes": 360.0
+        "pct": -33.082,
+        "dd": 34.07,
+        "trades": 253,
+        "wins": 98,
+        "meanNetBps": -52.62,
+        "holdMinutes": 150.0
       },
       "validationStress": {
-        "pct": -0.004,
-        "dd": 0.634,
-        "trades": 4,
-        "wins": 2,
-        "meanNetBps": -0.08,
-        "holdMinutes": 480.0
+        "pct": -45.143,
+        "dd": 45.266,
+        "trades": 277,
+        "wins": 87,
+        "meanNetBps": -71.94,
+        "holdMinutes": 120.0
       },
       "eligible": false,
-      "score": -0.2375124048957989,
+      "score": -0.9424849501628343,
       "test": {
-        "pct": -0.385,
-        "dd": 1.034,
-        "trades": 4,
-        "wins": 1,
-        "meanNetBps": -31.97,
-        "holdMinutes": 600.0
+        "pct": -52.241,
+        "dd": 52.578,
+        "trades": 482,
+        "wins": 178,
+        "meanNetBps": -50.81,
+        "holdMinutes": 150.0
       },
       "testStress": {
-        "pct": -0.718,
-        "dd": 1.073,
-        "trades": 4,
-        "wins": 1,
-        "meanNetBps": -59.84,
-        "holdMinutes": 480.0
+        "pct": -66.537,
+        "dd": 66.746,
+        "trades": 504,
+        "wins": 153,
+        "meanNetBps": -72.09,
+        "holdMinutes": 120.0
       }
     }
   },
@@ -1421,6 +1364,63 @@
         "wins": 97,
         "meanNetBps": -73.06,
         "holdMinutes": 180.0
+      }
+    }
+  },
+  {
+    "asset": "FIL",
+    "minutes": 240,
+    "candles": 4380,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.008,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -0.718,
+        "dd": 1.023,
+        "trades": 4,
+        "wins": 1,
+        "meanNetBps": -59.84,
+        "holdMinutes": 240.0
+      },
+      "validation": {
+        "pct": 0.716,
+        "dd": 0.533,
+        "trades": 4,
+        "wins": 3,
+        "meanNetBps": 59.68,
+        "holdMinutes": 360.0
+      },
+      "validationStress": {
+        "pct": -0.004,
+        "dd": 0.634,
+        "trades": 4,
+        "wins": 2,
+        "meanNetBps": -0.08,
+        "holdMinutes": 480.0
+      },
+      "eligible": false,
+      "score": -0.2375124048957989,
+      "test": {
+        "pct": -0.385,
+        "dd": 1.034,
+        "trades": 4,
+        "wins": 1,
+        "meanNetBps": -31.97,
+        "holdMinutes": 600.0
+      },
+      "testStress": {
+        "pct": -0.718,
+        "dd": 1.073,
+        "trades": 4,
+        "wins": 1,
+        "meanNetBps": -59.84,
+        "holdMinutes": 480.0
       }
     }
   },
@@ -1483,63 +1483,6 @@
   },
   {
     "asset": "AAVE",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -49.931,
-        "dd": 50.462,
-        "trades": 345,
-        "wins": 112,
-        "meanNetBps": -66.52,
-        "holdMinutes": 120.0
-      },
-      "validation": {
-        "pct": -35.994,
-        "dd": 36.272,
-        "trades": 295,
-        "wins": 112,
-        "meanNetBps": -50.12,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -50.55,
-        "dd": 50.599,
-        "trades": 319,
-        "wins": 95,
-        "meanNetBps": -73.28,
-        "holdMinutes": 120.0
-      },
-      "eligible": false,
-      "score": -0.96355457283367,
-      "test": {
-        "pct": -57.453,
-        "dd": 58.035,
-        "trades": 527,
-        "wins": 193,
-        "meanNetBps": -53.76,
-        "holdMinutes": 180.0
-      },
-      "testStress": {
-        "pct": -70.058,
-        "dd": 70.281,
-        "trades": 569,
-        "wins": 178,
-        "meanNetBps": -70.34,
-        "holdMinutes": 150.0
-      }
-    }
-  },
-  {
-    "asset": "AAVE",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -1592,6 +1535,63 @@
         "wins": 161,
         "meanNetBps": -68.76,
         "holdMinutes": 135.0
+      }
+    }
+  },
+  {
+    "asset": "AAVE",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -49.931,
+        "dd": 50.462,
+        "trades": 345,
+        "wins": 112,
+        "meanNetBps": -66.52,
+        "holdMinutes": 120.0
+      },
+      "validation": {
+        "pct": -35.994,
+        "dd": 36.272,
+        "trades": 295,
+        "wins": 112,
+        "meanNetBps": -50.12,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -50.55,
+        "dd": 50.599,
+        "trades": 319,
+        "wins": 95,
+        "meanNetBps": -73.28,
+        "holdMinutes": 120.0
+      },
+      "eligible": false,
+      "score": -0.96355457283367,
+      "test": {
+        "pct": -57.453,
+        "dd": 58.035,
+        "trades": 527,
+        "wins": 193,
+        "meanNetBps": -53.76,
+        "holdMinutes": 180.0
+      },
+      "testStress": {
+        "pct": -70.058,
+        "dd": 70.281,
+        "trades": 569,
+        "wins": 178,
+        "meanNetBps": -70.34,
+        "holdMinutes": 150.0
       }
     }
   },
@@ -1768,63 +1768,6 @@
   },
   {
     "asset": "ETC",
-    "minutes": 15,
-    "candles": 70080,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -32.652,
-        "dd": 33.666,
-        "trades": 224,
-        "wins": 72,
-        "meanNetBps": -58.57,
-        "holdMinutes": 120.0
-      },
-      "validation": {
-        "pct": -31.94,
-        "dd": 32.235,
-        "trades": 209,
-        "wins": 70,
-        "meanNetBps": -61.11,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -39.283,
-        "dd": 39.389,
-        "trades": 219,
-        "wins": 60,
-        "meanNetBps": -75.67,
-        "holdMinutes": 105.0
-      },
-      "eligible": false,
-      "score": -1.1014131105254306,
-      "test": {
-        "pct": -35.308,
-        "dd": 35.395,
-        "trades": 224,
-        "wins": 59,
-        "meanNetBps": -64.58,
-        "holdMinutes": 165.0
-      },
-      "testStress": {
-        "pct": -43.13,
-        "dd": 43.23,
-        "trades": 237,
-        "wins": 52,
-        "meanNetBps": -79.13,
-        "holdMinutes": 150.0
-      }
-    }
-  },
-  {
-    "asset": "ETC",
     "minutes": 30,
     "candles": 35040,
     "configurations": 36,
@@ -1877,6 +1820,63 @@
         "wins": 70,
         "meanNetBps": -66.47,
         "holdMinutes": 180.0
+      }
+    }
+  },
+  {
+    "asset": "ETC",
+    "minutes": 15,
+    "candles": 70080,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -32.652,
+        "dd": 33.666,
+        "trades": 224,
+        "wins": 72,
+        "meanNetBps": -58.57,
+        "holdMinutes": 120.0
+      },
+      "validation": {
+        "pct": -31.94,
+        "dd": 32.235,
+        "trades": 209,
+        "wins": 70,
+        "meanNetBps": -61.11,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -39.283,
+        "dd": 39.389,
+        "trades": 219,
+        "wins": 60,
+        "meanNetBps": -75.67,
+        "holdMinutes": 105.0
+      },
+      "eligible": false,
+      "score": -1.1014131105254306,
+      "test": {
+        "pct": -35.308,
+        "dd": 35.395,
+        "trades": 224,
+        "wins": 59,
+        "meanNetBps": -64.58,
+        "holdMinutes": 165.0
+      },
+      "testStress": {
+        "pct": -43.13,
+        "dd": 43.23,
+        "trades": 237,
+        "wins": 52,
+        "meanNetBps": -79.13,
+        "holdMinutes": 150.0
       }
     }
   },
@@ -2167,63 +2167,6 @@
   },
   {
     "asset": "BTC",
-    "minutes": 240,
-    "candles": 4380,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.008,
-        "maxBars": 4
-      },
-      "train": {
-        "pct": -4.172,
-        "dd": 4.685,
-        "trades": 21,
-        "wins": 4,
-        "meanNetBps": -67.47,
-        "holdMinutes": 240.0
-      },
-      "validation": {
-        "pct": -7.391,
-        "dd": 8.637,
-        "trades": 41,
-        "wins": 10,
-        "meanNetBps": -62.23,
-        "holdMinutes": 480.0
-      },
-      "validationStress": {
-        "pct": -7.842,
-        "dd": 9.136,
-        "trades": 41,
-        "wins": 8,
-        "meanNetBps": -66.2,
-        "holdMinutes": 480.0
-      },
-      "eligible": false,
-      "score": -0.7372379430290494,
-      "test": {
-        "pct": -12.996,
-        "dd": 13.272,
-        "trades": 66,
-        "wins": 12,
-        "meanNetBps": -70.15,
-        "holdMinutes": 480.0
-      },
-      "testStress": {
-        "pct": -16.88,
-        "dd": 17.144,
-        "trades": 70,
-        "wins": 8,
-        "meanNetBps": -87.86,
-        "holdMinutes": 480.0
-      }
-    }
-  },
-  {
-    "asset": "BTC",
     "minutes": 60,
     "candles": 17520,
     "configurations": 36,
@@ -2276,6 +2219,63 @@
         "wins": 54,
         "meanNetBps": -74.84,
         "holdMinutes": 360.0
+      }
+    }
+  },
+  {
+    "asset": "BTC",
+    "minutes": 240,
+    "candles": 4380,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.008,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -4.172,
+        "dd": 4.685,
+        "trades": 21,
+        "wins": 4,
+        "meanNetBps": -67.47,
+        "holdMinutes": 240.0
+      },
+      "validation": {
+        "pct": -7.391,
+        "dd": 8.637,
+        "trades": 41,
+        "wins": 10,
+        "meanNetBps": -62.23,
+        "holdMinutes": 480.0
+      },
+      "validationStress": {
+        "pct": -7.842,
+        "dd": 9.136,
+        "trades": 41,
+        "wins": 8,
+        "meanNetBps": -66.2,
+        "holdMinutes": 480.0
+      },
+      "eligible": false,
+      "score": -0.7372379430290494,
+      "test": {
+        "pct": -12.996,
+        "dd": 13.272,
+        "trades": 66,
+        "wins": 12,
+        "meanNetBps": -70.15,
+        "holdMinutes": 480.0
+      },
+      "testStress": {
+        "pct": -16.88,
+        "dd": 17.144,
+        "trades": 70,
+        "wins": 8,
+        "meanNetBps": -87.86,
+        "holdMinutes": 480.0
       }
     }
   },
@@ -2338,63 +2338,6 @@
   },
   {
     "asset": "SOL",
-    "minutes": 15,
-    "candles": 70080,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 4
-      },
-      "train": {
-        "pct": -45.721,
-        "dd": 45.951,
-        "trades": 355,
-        "wins": 97,
-        "meanNetBps": -57.21,
-        "holdMinutes": 75.0
-      },
-      "validation": {
-        "pct": -38.586,
-        "dd": 38.656,
-        "trades": 311,
-        "wins": 80,
-        "meanNetBps": -52.12,
-        "holdMinutes": 75.0
-      },
-      "validationStress": {
-        "pct": -49.355,
-        "dd": 49.412,
-        "trades": 317,
-        "wins": 58,
-        "meanNetBps": -71.38,
-        "holdMinutes": 75.0
-      },
-      "eligible": false,
-      "score": -1.0292798898875934,
-      "test": {
-        "pct": -45.3,
-        "dd": 45.801,
-        "trades": 396,
-        "wins": 87,
-        "meanNetBps": -50.66,
-        "holdMinutes": 75.0
-      },
-      "testStress": {
-        "pct": -58.227,
-        "dd": 58.457,
-        "trades": 403,
-        "wins": 61,
-        "meanNetBps": -72.04,
-        "holdMinutes": 75.0
-      }
-    }
-  },
-  {
-    "asset": "SOL",
     "minutes": 30,
     "candles": 35040,
     "configurations": 36,
@@ -2447,6 +2390,63 @@
         "wins": 100,
         "meanNetBps": -79.24,
         "holdMinutes": 210.0
+      }
+    }
+  },
+  {
+    "asset": "SOL",
+    "minutes": 15,
+    "candles": 70080,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -45.721,
+        "dd": 45.951,
+        "trades": 355,
+        "wins": 97,
+        "meanNetBps": -57.21,
+        "holdMinutes": 75.0
+      },
+      "validation": {
+        "pct": -38.586,
+        "dd": 38.656,
+        "trades": 311,
+        "wins": 80,
+        "meanNetBps": -52.12,
+        "holdMinutes": 75.0
+      },
+      "validationStress": {
+        "pct": -49.355,
+        "dd": 49.412,
+        "trades": 317,
+        "wins": 58,
+        "meanNetBps": -71.38,
+        "holdMinutes": 75.0
+      },
+      "eligible": false,
+      "score": -1.0292798898875934,
+      "test": {
+        "pct": -45.3,
+        "dd": 45.801,
+        "trades": 396,
+        "wins": 87,
+        "meanNetBps": -50.66,
+        "holdMinutes": 75.0
+      },
+      "testStress": {
+        "pct": -58.227,
+        "dd": 58.457,
+        "trades": 403,
+        "wins": 61,
+        "meanNetBps": -72.04,
+        "holdMinutes": 75.0
       }
     }
   },
@@ -2566,6 +2566,63 @@
   },
   {
     "asset": "XRP",
+    "minutes": 15,
+    "candles": 70080,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.012,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -49.396,
+        "dd": 50.161,
+        "trades": 392,
+        "wins": 146,
+        "meanNetBps": -57.69,
+        "holdMinutes": 90.0
+      },
+      "validation": {
+        "pct": -45.123,
+        "dd": 45.35,
+        "trades": 310,
+        "wins": 103,
+        "meanNetBps": -64.31,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -55.362,
+        "dd": 55.574,
+        "trades": 333,
+        "wins": 80,
+        "meanNetBps": -80.5,
+        "holdMinutes": 120.0
+      },
+      "eligible": false,
+      "score": -1.0613676885029044,
+      "test": {
+        "pct": -60.598,
+        "dd": 60.64,
+        "trades": 495,
+        "wins": 153,
+        "meanNetBps": -62.52,
+        "holdMinutes": 165.0
+      },
+      "testStress": {
+        "pct": -73.892,
+        "dd": 73.92,
+        "trades": 548,
+        "wins": 122,
+        "meanNetBps": -81.46,
+        "holdMinutes": 150.0
+      }
+    }
+  },
+  {
+    "asset": "XRP",
     "minutes": 5,
     "candles": 210240,
     "configurations": 36,
@@ -2674,63 +2731,6 @@
         "trades": 783,
         "wins": 131,
         "meanNetBps": -74.6,
-        "holdMinutes": 150.0
-      }
-    }
-  },
-  {
-    "asset": "XRP",
-    "minutes": 15,
-    "candles": 70080,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.012,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -49.396,
-        "dd": 50.161,
-        "trades": 392,
-        "wins": 146,
-        "meanNetBps": -57.69,
-        "holdMinutes": 90.0
-      },
-      "validation": {
-        "pct": -45.123,
-        "dd": 45.35,
-        "trades": 310,
-        "wins": 103,
-        "meanNetBps": -64.31,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -55.362,
-        "dd": 55.574,
-        "trades": 333,
-        "wins": 80,
-        "meanNetBps": -80.5,
-        "holdMinutes": 120.0
-      },
-      "eligible": false,
-      "score": -1.0613676885029044,
-      "test": {
-        "pct": -60.598,
-        "dd": 60.64,
-        "trades": 495,
-        "wins": 153,
-        "meanNetBps": -62.52,
-        "holdMinutes": 165.0
-      },
-      "testStress": {
-        "pct": -73.892,
-        "dd": 73.92,
-        "trades": 548,
-        "wins": 122,
-        "meanNetBps": -81.46,
         "holdMinutes": 150.0
       }
     }
@@ -2908,63 +2908,6 @@
   },
   {
     "asset": "BNB",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.008,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -28.312,
-        "dd": 28.832,
-        "trades": 230,
-        "wins": 113,
-        "meanNetBps": -48.08,
-        "holdMinutes": 180.0
-      },
-      "validation": {
-        "pct": -30.128,
-        "dd": 30.501,
-        "trades": 224,
-        "wins": 102,
-        "meanNetBps": -53.18,
-        "holdMinutes": 150.0
-      },
-      "validationStress": {
-        "pct": -37.932,
-        "dd": 38.199,
-        "trades": 227,
-        "wins": 84,
-        "meanNetBps": -69.84,
-        "holdMinutes": 150.0
-      },
-      "eligible": false,
-      "score": -1.167102550690748,
-      "test": {
-        "pct": -44.511,
-        "dd": 44.933,
-        "trades": 401,
-        "wins": 169,
-        "meanNetBps": -48.81,
-        "holdMinutes": 270.0
-      },
-      "testStress": {
-        "pct": -56.629,
-        "dd": 56.985,
-        "trades": 401,
-        "wins": 130,
-        "meanNetBps": -69.26,
-        "holdMinutes": 300.0
-      }
-    }
-  },
-  {
-    "asset": "BNB",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -3017,6 +2960,63 @@
         "wins": 52,
         "meanNetBps": -70.48,
         "holdMinutes": 75.0
+      }
+    }
+  },
+  {
+    "asset": "BNB",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.008,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -28.312,
+        "dd": 28.832,
+        "trades": 230,
+        "wins": 113,
+        "meanNetBps": -48.08,
+        "holdMinutes": 180.0
+      },
+      "validation": {
+        "pct": -30.128,
+        "dd": 30.501,
+        "trades": 224,
+        "wins": 102,
+        "meanNetBps": -53.18,
+        "holdMinutes": 150.0
+      },
+      "validationStress": {
+        "pct": -37.932,
+        "dd": 38.199,
+        "trades": 227,
+        "wins": 84,
+        "meanNetBps": -69.84,
+        "holdMinutes": 150.0
+      },
+      "eligible": false,
+      "score": -1.167102550690748,
+      "test": {
+        "pct": -44.511,
+        "dd": 44.933,
+        "trades": 401,
+        "wins": 169,
+        "meanNetBps": -48.81,
+        "holdMinutes": 270.0
+      },
+      "testStress": {
+        "pct": -56.629,
+        "dd": 56.985,
+        "trades": 401,
+        "wins": 130,
+        "meanNetBps": -69.26,
+        "holdMinutes": 300.0
       }
     }
   },
@@ -3136,63 +3136,6 @@
   },
   {
     "asset": "ADA",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -37.992,
-        "dd": 39.538,
-        "trades": 253,
-        "wins": 87,
-        "meanNetBps": -62.66,
-        "holdMinutes": 120.0
-      },
-      "validation": {
-        "pct": -35.136,
-        "dd": 35.136,
-        "trades": 238,
-        "wins": 78,
-        "meanNetBps": -60.34,
-        "holdMinutes": 150.0
-      },
-      "validationStress": {
-        "pct": -42.06,
-        "dd": 42.06,
-        "trades": 249,
-        "wins": 74,
-        "meanNetBps": -72.77,
-        "holdMinutes": 150.0
-      },
-      "eligible": false,
-      "score": -1.012566806297848,
-      "test": {
-        "pct": -54.139,
-        "dd": 54.582,
-        "trades": 439,
-        "wins": 149,
-        "meanNetBps": -58.92,
-        "holdMinutes": 210.0
-      },
-      "testStress": {
-        "pct": -65.097,
-        "dd": 65.434,
-        "trades": 475,
-        "wins": 138,
-        "meanNetBps": -73.58,
-        "holdMinutes": 180.0
-      }
-    }
-  },
-  {
-    "asset": "ADA",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -3302,6 +3245,63 @@
         "wins": 51,
         "meanNetBps": -69.58,
         "holdMinutes": 75.0
+      }
+    }
+  },
+  {
+    "asset": "ADA",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -37.992,
+        "dd": 39.538,
+        "trades": 253,
+        "wins": 87,
+        "meanNetBps": -62.66,
+        "holdMinutes": 120.0
+      },
+      "validation": {
+        "pct": -35.136,
+        "dd": 35.136,
+        "trades": 238,
+        "wins": 78,
+        "meanNetBps": -60.34,
+        "holdMinutes": 150.0
+      },
+      "validationStress": {
+        "pct": -42.06,
+        "dd": 42.06,
+        "trades": 249,
+        "wins": 74,
+        "meanNetBps": -72.77,
+        "holdMinutes": 150.0
+      },
+      "eligible": false,
+      "score": -1.012566806297848,
+      "test": {
+        "pct": -54.139,
+        "dd": 54.582,
+        "trades": 439,
+        "wins": 149,
+        "meanNetBps": -58.92,
+        "holdMinutes": 210.0
+      },
+      "testStress": {
+        "pct": -65.097,
+        "dd": 65.434,
+        "trades": 475,
+        "wins": 138,
+        "meanNetBps": -73.58,
+        "holdMinutes": 180.0
       }
     }
   },
@@ -3421,6 +3421,63 @@
   },
   {
     "asset": "LTC",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -28.24,
+        "dd": 28.993,
+        "trades": 203,
+        "wins": 76,
+        "meanNetBps": -54.2,
+        "holdMinutes": 180.0
+      },
+      "validation": {
+        "pct": -22.763,
+        "dd": 23.53,
+        "trades": 215,
+        "wins": 88,
+        "meanNetBps": -39.78,
+        "holdMinutes": 180.0
+      },
+      "validationStress": {
+        "pct": -33.661,
+        "dd": 33.756,
+        "trades": 230,
+        "wins": 78,
+        "meanNetBps": -59.2,
+        "holdMinutes": 150.0
+      },
+      "eligible": false,
+      "score": -1.0860839544413257,
+      "test": {
+        "pct": -36.61,
+        "dd": 37.248,
+        "trades": 329,
+        "wins": 123,
+        "meanNetBps": -45.94,
+        "holdMinutes": 240.0
+      },
+      "testStress": {
+        "pct": -52.069,
+        "dd": 52.18,
+        "trades": 358,
+        "wins": 100,
+        "meanNetBps": -68.21,
+        "holdMinutes": 240.0
+      }
+    }
+  },
+  {
+    "asset": "LTC",
     "minutes": 5,
     "candles": 210240,
     "configurations": 36,
@@ -3535,8 +3592,8 @@
   },
   {
     "asset": "LTC",
-    "minutes": 30,
-    "candles": 35040,
+    "minutes": 240,
+    "candles": 4380,
     "configurations": 36,
     "eligible": 0,
     "selected": {
@@ -3544,49 +3601,49 @@
         "window": 48,
         "target": 0.016,
         "stop": 0.012,
-        "maxBars": 16
+        "maxBars": 4
       },
       "train": {
-        "pct": -28.24,
-        "dd": 28.993,
-        "trades": 203,
-        "wins": 76,
-        "meanNetBps": -54.2,
-        "holdMinutes": 180.0
+        "pct": 0.956,
+        "dd": 0.478,
+        "trades": 5,
+        "wins": 4,
+        "meanNetBps": 63.66,
+        "holdMinutes": 480.0
       },
       "validation": {
-        "pct": -22.763,
-        "dd": 23.53,
-        "trades": 215,
-        "wins": 88,
-        "meanNetBps": -39.78,
-        "holdMinutes": 180.0
+        "pct": -1.195,
+        "dd": 1.548,
+        "trades": 6,
+        "wins": 2,
+        "meanNetBps": -66.48,
+        "holdMinutes": 240.0
       },
       "validationStress": {
-        "pct": -33.661,
-        "dd": 33.756,
-        "trades": 230,
-        "wins": 78,
-        "meanNetBps": -59.2,
-        "holdMinutes": 150.0
+        "pct": -1.195,
+        "dd": 1.548,
+        "trades": 6,
+        "wins": 2,
+        "meanNetBps": -66.48,
+        "holdMinutes": 240.0
       },
       "eligible": false,
-      "score": -1.0860839544413257,
+      "score": -0.3368094701240135,
       "test": {
-        "pct": -36.61,
-        "dd": 37.248,
-        "trades": 329,
-        "wins": 123,
-        "meanNetBps": -45.94,
-        "holdMinutes": 240.0
+        "pct": -5.688,
+        "dd": 6.894,
+        "trades": 39,
+        "wins": 16,
+        "meanNetBps": -49.79,
+        "holdMinutes": 480.0
       },
       "testStress": {
-        "pct": -52.069,
-        "dd": 52.18,
-        "trades": 358,
-        "wins": 100,
-        "meanNetBps": -68.21,
-        "holdMinutes": 240.0
+        "pct": -7.304,
+        "dd": 7.775,
+        "trades": 38,
+        "wins": 12,
+        "meanNetBps": -66.26,
+        "holdMinutes": 480.0
       }
     }
   },
@@ -3644,63 +3701,6 @@
         "wins": 106,
         "meanNetBps": -76.99,
         "holdMinutes": 180.0
-      }
-    }
-  },
-  {
-    "asset": "LTC",
-    "minutes": 240,
-    "candles": 4380,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 4
-      },
-      "train": {
-        "pct": 0.956,
-        "dd": 0.478,
-        "trades": 5,
-        "wins": 4,
-        "meanNetBps": 63.66,
-        "holdMinutes": 480.0
-      },
-      "validation": {
-        "pct": -1.195,
-        "dd": 1.548,
-        "trades": 6,
-        "wins": 2,
-        "meanNetBps": -66.48,
-        "holdMinutes": 240.0
-      },
-      "validationStress": {
-        "pct": -1.195,
-        "dd": 1.548,
-        "trades": 6,
-        "wins": 2,
-        "meanNetBps": -66.48,
-        "holdMinutes": 240.0
-      },
-      "eligible": false,
-      "score": -0.3368094701240135,
-      "test": {
-        "pct": -5.688,
-        "dd": 6.894,
-        "trades": 39,
-        "wins": 16,
-        "meanNetBps": -49.79,
-        "holdMinutes": 480.0
-      },
-      "testStress": {
-        "pct": -7.304,
-        "dd": 7.775,
-        "trades": 38,
-        "wins": 12,
-        "meanNetBps": -66.26,
-        "holdMinutes": 480.0
       }
     }
   },
@@ -3763,6 +3763,63 @@
   },
   {
     "asset": "BCH",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -37.802,
+        "dd": 38.285,
+        "trades": 302,
+        "wins": 81,
+        "meanNetBps": -52.23,
+        "holdMinutes": 150.0
+      },
+      "validation": {
+        "pct": -33.028,
+        "dd": 33.149,
+        "trades": 265,
+        "wins": 68,
+        "meanNetBps": -50.28,
+        "holdMinutes": 150.0
+      },
+      "validationStress": {
+        "pct": -41.711,
+        "dd": 41.816,
+        "trades": 272,
+        "wins": 54,
+        "meanNetBps": -65.97,
+        "holdMinutes": 150.0
+      },
+      "eligible": false,
+      "score": -1.0353977907409706,
+      "test": {
+        "pct": -45.69,
+        "dd": 45.928,
+        "trades": 417,
+        "wins": 115,
+        "meanNetBps": -48.64,
+        "holdMinutes": 150.0
+      },
+      "testStress": {
+        "pct": -57.498,
+        "dd": 57.68,
+        "trades": 428,
+        "wins": 95,
+        "meanNetBps": -66.46,
+        "holdMinutes": 150.0
+      }
+    }
+  },
+  {
+    "asset": "BCH",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -3820,58 +3877,58 @@
   },
   {
     "asset": "BCH",
-    "minutes": 30,
-    "candles": 35040,
+    "minutes": 60,
+    "candles": 17520,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 4
+        "window": 48,
+        "target": 0.008,
+        "stop": 0.008,
+        "maxBars": 16
       },
       "train": {
-        "pct": -37.802,
-        "dd": 38.285,
-        "trades": 302,
-        "wins": 81,
-        "meanNetBps": -52.23,
-        "holdMinutes": 150.0
+        "pct": -27.874,
+        "dd": 28.076,
+        "trades": 173,
+        "wins": 61,
+        "meanNetBps": -62.81,
+        "holdMinutes": 120.0
       },
       "validation": {
-        "pct": -33.028,
-        "dd": 33.149,
-        "trades": 265,
-        "wins": 68,
-        "meanNetBps": -50.28,
-        "holdMinutes": 150.0
+        "pct": -26.507,
+        "dd": 26.854,
+        "trades": 173,
+        "wins": 65,
+        "meanNetBps": -59.2,
+        "holdMinutes": 120.0
       },
       "validationStress": {
-        "pct": -41.711,
-        "dd": 41.816,
-        "trades": 272,
-        "wins": 54,
-        "meanNetBps": -65.97,
-        "holdMinutes": 150.0
+        "pct": -32.482,
+        "dd": 32.761,
+        "trades": 183,
+        "wins": 55,
+        "meanNetBps": -71.39,
+        "holdMinutes": 120.0
       },
       "eligible": false,
-      "score": -1.0353977907409706,
+      "score": -1.079997340071818,
       "test": {
-        "pct": -45.69,
-        "dd": 45.928,
-        "trades": 417,
-        "wins": 115,
-        "meanNetBps": -48.64,
-        "holdMinutes": 150.0
+        "pct": -35.291,
+        "dd": 35.748,
+        "trades": 282,
+        "wins": 118,
+        "meanNetBps": -51.32,
+        "holdMinutes": 120.0
       },
       "testStress": {
-        "pct": -57.498,
-        "dd": 57.68,
-        "trades": 428,
-        "wins": 95,
-        "meanNetBps": -66.46,
-        "holdMinutes": 150.0
+        "pct": -46.065,
+        "dd": 46.283,
+        "trades": 300,
+        "wins": 93,
+        "meanNetBps": -68.45,
+        "holdMinutes": 120.0
       }
     }
   },
@@ -3933,59 +3990,59 @@
     }
   },
   {
-    "asset": "BCH",
-    "minutes": 60,
-    "candles": 17520,
+    "asset": "DOT",
+    "minutes": 5,
+    "candles": 210240,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
-        "window": 48,
-        "target": 0.008,
-        "stop": 0.008,
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
         "maxBars": 16
       },
       "train": {
-        "pct": -27.874,
-        "dd": 28.076,
-        "trades": 173,
-        "wins": 61,
-        "meanNetBps": -62.81,
-        "holdMinutes": 120.0
+        "pct": -19.753,
+        "dd": 19.889,
+        "trades": 131,
+        "wins": 39,
+        "meanNetBps": -55.76,
+        "holdMinutes": 50.0
       },
       "validation": {
-        "pct": -26.507,
-        "dd": 26.854,
-        "trades": 173,
-        "wins": 65,
-        "meanNetBps": -59.2,
-        "holdMinutes": 120.0
+        "pct": -16.032,
+        "dd": 16.534,
+        "trades": 132,
+        "wins": 46,
+        "meanNetBps": -43.91,
+        "holdMinutes": 57.5
       },
       "validationStress": {
-        "pct": -32.482,
-        "dd": 32.761,
-        "trades": 183,
-        "wins": 55,
-        "meanNetBps": -71.39,
-        "holdMinutes": 120.0
+        "pct": -22.056,
+        "dd": 22.475,
+        "trades": 137,
+        "wins": 42,
+        "meanNetBps": -60.39,
+        "holdMinutes": 50.0
       },
       "eligible": false,
-      "score": -1.079997340071818,
+      "score": -1.007629402896432,
       "test": {
-        "pct": -35.291,
-        "dd": 35.748,
-        "trades": 282,
-        "wins": 118,
-        "meanNetBps": -51.32,
-        "holdMinutes": 120.0
+        "pct": -29.399,
+        "dd": 29.441,
+        "trades": 221,
+        "wins": 67,
+        "meanNetBps": -52.3,
+        "holdMinutes": 75.0
       },
       "testStress": {
-        "pct": -46.065,
-        "dd": 46.283,
-        "trades": 300,
-        "wins": 93,
-        "meanNetBps": -68.45,
-        "holdMinutes": 120.0
+        "pct": -39.272,
+        "dd": 39.308,
+        "trades": 232,
+        "wins": 58,
+        "meanNetBps": -71.44,
+        "holdMinutes": 65.0
       }
     }
   },
@@ -4105,58 +4162,58 @@
   },
   {
     "asset": "DOT",
-    "minutes": 5,
-    "candles": 210240,
+    "minutes": 60,
+    "candles": 17520,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
-        "window": 24,
+        "window": 48,
         "target": 0.016,
         "stop": 0.012,
         "maxBars": 16
       },
       "train": {
-        "pct": -19.753,
-        "dd": 19.889,
-        "trades": 131,
-        "wins": 39,
-        "meanNetBps": -55.76,
-        "holdMinutes": 50.0
+        "pct": -23.89,
+        "dd": 24.817,
+        "trades": 125,
+        "wins": 38,
+        "meanNetBps": -72.47,
+        "holdMinutes": 180.0
       },
       "validation": {
-        "pct": -16.032,
-        "dd": 16.534,
-        "trades": 132,
-        "wins": 46,
-        "meanNetBps": -43.91,
-        "holdMinutes": 57.5
+        "pct": -15.03,
+        "dd": 15.849,
+        "trades": 114,
+        "wins": 45,
+        "meanNetBps": -47.32,
+        "holdMinutes": 180.0
       },
       "validationStress": {
-        "pct": -22.056,
-        "dd": 22.475,
-        "trades": 137,
-        "wins": 42,
-        "meanNetBps": -60.39,
-        "holdMinutes": 50.0
+        "pct": -23.887,
+        "dd": 24.587,
+        "trades": 121,
+        "wins": 37,
+        "meanNetBps": -74.87,
+        "holdMinutes": 180.0
       },
       "eligible": false,
-      "score": -1.007629402896432,
+      "score": -0.8908528172427937,
       "test": {
-        "pct": -29.399,
-        "dd": 29.441,
-        "trades": 221,
-        "wins": 67,
-        "meanNetBps": -52.3,
-        "holdMinutes": 75.0
+        "pct": -36.188,
+        "dd": 36.768,
+        "trades": 242,
+        "wins": 82,
+        "meanNetBps": -61.56,
+        "holdMinutes": 240.0
       },
       "testStress": {
-        "pct": -39.272,
-        "dd": 39.308,
-        "trades": 232,
-        "wins": 58,
-        "meanNetBps": -71.44,
-        "holdMinutes": 65.0
+        "pct": -48.433,
+        "dd": 48.932,
+        "trades": 264,
+        "wins": 70,
+        "meanNetBps": -83.29,
+        "holdMinutes": 180.0
       }
     }
   },
@@ -4214,120 +4271,6 @@
         "wins": 7,
         "meanNetBps": -73.12,
         "holdMinutes": 240.0
-      }
-    }
-  },
-  {
-    "asset": "DOT",
-    "minutes": 60,
-    "candles": 17520,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -23.89,
-        "dd": 24.817,
-        "trades": 125,
-        "wins": 38,
-        "meanNetBps": -72.47,
-        "holdMinutes": 180.0
-      },
-      "validation": {
-        "pct": -15.03,
-        "dd": 15.849,
-        "trades": 114,
-        "wins": 45,
-        "meanNetBps": -47.32,
-        "holdMinutes": 180.0
-      },
-      "validationStress": {
-        "pct": -23.887,
-        "dd": 24.587,
-        "trades": 121,
-        "wins": 37,
-        "meanNetBps": -74.87,
-        "holdMinutes": 180.0
-      },
-      "eligible": false,
-      "score": -0.8908528172427937,
-      "test": {
-        "pct": -36.188,
-        "dd": 36.768,
-        "trades": 242,
-        "wins": 82,
-        "meanNetBps": -61.56,
-        "holdMinutes": 240.0
-      },
-      "testStress": {
-        "pct": -48.433,
-        "dd": 48.932,
-        "trades": 264,
-        "wins": 70,
-        "meanNetBps": -83.29,
-        "holdMinutes": 180.0
-      }
-    }
-  },
-  {
-    "asset": "UNI",
-    "minutes": 5,
-    "candles": 210240,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.008,
-        "stop": 0.012,
-        "maxBars": 4
-      },
-      "train": {
-        "pct": -90.28,
-        "dd": 90.285,
-        "trades": 1547,
-        "wins": 283,
-        "meanNetBps": -50.14,
-        "holdMinutes": 25.0
-      },
-      "validation": {
-        "pct": -85.311,
-        "dd": 85.318,
-        "trades": 1270,
-        "wins": 239,
-        "meanNetBps": -50.26,
-        "holdMinutes": 25.0
-      },
-      "validationStress": {
-        "pct": -93.297,
-        "dd": 93.3,
-        "trades": 1273,
-        "wins": 122,
-        "meanNetBps": -70.65,
-        "holdMinutes": 25.0
-      },
-      "eligible": false,
-      "score": -1.0109660291488325,
-      "test": {
-        "pct": -96.148,
-        "dd": 96.164,
-        "trades": 2242,
-        "wins": 380,
-        "meanNetBps": -48.34,
-        "holdMinutes": 25.0
-      },
-      "testStress": {
-        "pct": -99.016,
-        "dd": 99.02,
-        "trades": 2261,
-        "wins": 215,
-        "meanNetBps": -68.02,
-        "holdMinutes": 25.0
       }
     }
   },
@@ -4390,6 +4333,63 @@
   },
   {
     "asset": "UNI",
+    "minutes": 5,
+    "candles": 210240,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.008,
+        "stop": 0.012,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -90.28,
+        "dd": 90.285,
+        "trades": 1547,
+        "wins": 283,
+        "meanNetBps": -50.14,
+        "holdMinutes": 25.0
+      },
+      "validation": {
+        "pct": -85.311,
+        "dd": 85.318,
+        "trades": 1270,
+        "wins": 239,
+        "meanNetBps": -50.26,
+        "holdMinutes": 25.0
+      },
+      "validationStress": {
+        "pct": -93.297,
+        "dd": 93.3,
+        "trades": 1273,
+        "wins": 122,
+        "meanNetBps": -70.65,
+        "holdMinutes": 25.0
+      },
+      "eligible": false,
+      "score": -1.0109660291488325,
+      "test": {
+        "pct": -96.148,
+        "dd": 96.164,
+        "trades": 2242,
+        "wins": 380,
+        "meanNetBps": -48.34,
+        "holdMinutes": 25.0
+      },
+      "testStress": {
+        "pct": -99.016,
+        "dd": 99.02,
+        "trades": 2261,
+        "wins": 215,
+        "meanNetBps": -68.02,
+        "holdMinutes": 25.0
+      }
+    }
+  },
+  {
+    "asset": "UNI",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -4447,63 +4447,6 @@
   },
   {
     "asset": "UNI",
-    "minutes": 60,
-    "candles": 17520,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.008,
-        "maxBars": 8
-      },
-      "train": {
-        "pct": -19.564,
-        "dd": 19.971,
-        "trades": 114,
-        "wins": 27,
-        "meanNetBps": -63.44,
-        "holdMinutes": 60.0
-      },
-      "validation": {
-        "pct": -10.759,
-        "dd": 10.759,
-        "trades": 88,
-        "wins": 30,
-        "meanNetBps": -42.93,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -15.301,
-        "dd": 15.301,
-        "trades": 92,
-        "wins": 22,
-        "meanNetBps": -59.97,
-        "holdMinutes": 60.0
-      },
-      "eligible": false,
-      "score": -0.8904464976560011,
-      "test": {
-        "pct": -27.019,
-        "dd": 27.499,
-        "trades": 220,
-        "wins": 68,
-        "meanNetBps": -47.53,
-        "holdMinutes": 120.0
-      },
-      "testStress": {
-        "pct": -37.592,
-        "dd": 38.021,
-        "trades": 238,
-        "wins": 54,
-        "meanNetBps": -65.83,
-        "holdMinutes": 120.0
-      }
-    }
-  },
-  {
-    "asset": "UNI",
     "minutes": 240,
     "candles": 4380,
     "configurations": 36,
@@ -4556,6 +4499,63 @@
         "wins": 2,
         "meanNetBps": -93.04,
         "holdMinutes": 240.0
+      }
+    }
+  },
+  {
+    "asset": "UNI",
+    "minutes": 60,
+    "candles": 17520,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.008,
+        "maxBars": 8
+      },
+      "train": {
+        "pct": -19.564,
+        "dd": 19.971,
+        "trades": 114,
+        "wins": 27,
+        "meanNetBps": -63.44,
+        "holdMinutes": 60.0
+      },
+      "validation": {
+        "pct": -10.759,
+        "dd": 10.759,
+        "trades": 88,
+        "wins": 30,
+        "meanNetBps": -42.93,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -15.301,
+        "dd": 15.301,
+        "trades": 92,
+        "wins": 22,
+        "meanNetBps": -59.97,
+        "holdMinutes": 60.0
+      },
+      "eligible": false,
+      "score": -0.8904464976560011,
+      "test": {
+        "pct": -27.019,
+        "dd": 27.499,
+        "trades": 220,
+        "wins": 68,
+        "meanNetBps": -47.53,
+        "holdMinutes": 120.0
+      },
+      "testStress": {
+        "pct": -37.592,
+        "dd": 38.021,
+        "trades": 238,
+        "wins": 54,
+        "meanNetBps": -65.83,
+        "holdMinutes": 120.0
       }
     }
   },
@@ -5131,58 +5131,58 @@
   },
   {
     "asset": "TRX",
-    "minutes": 15,
-    "candles": 70080,
+    "minutes": 30,
+    "candles": 35040,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
         "window": 24,
         "target": 0.016,
-        "stop": 0.012,
+        "stop": 0.008,
         "maxBars": 16
       },
       "train": {
-        "pct": -7.323,
-        "dd": 7.767,
-        "trades": 71,
-        "wins": 28,
-        "meanNetBps": -35.53,
-        "holdMinutes": 255.0
+        "pct": -10.623,
+        "dd": 11.569,
+        "trades": 119,
+        "wins": 45,
+        "meanNetBps": -31.28,
+        "holdMinutes": 210.0
       },
       "validation": {
-        "pct": -2.867,
-        "dd": 2.94,
-        "trades": 25,
-        "wins": 9,
-        "meanNetBps": -38.65,
-        "holdMinutes": 255.0
+        "pct": -4.635,
+        "dd": 4.758,
+        "trades": 43,
+        "wins": 16,
+        "meanNetBps": -36.65,
+        "holdMinutes": 390.0
       },
       "validationStress": {
-        "pct": -4.307,
-        "dd": 4.379,
-        "trades": 26,
-        "wins": 9,
-        "meanNetBps": -56.28,
-        "holdMinutes": 255.0
+        "pct": -7.477,
+        "dd": 7.577,
+        "trades": 47,
+        "wins": 14,
+        "meanNetBps": -54.96,
+        "holdMinutes": 360.0
       },
       "eligible": false,
-      "score": -0.7497696324357531,
+      "score": -0.7828874640725182,
       "test": {
-        "pct": -1.068,
-        "dd": 1.849,
-        "trades": 13,
+        "pct": -6.42,
+        "dd": 6.986,
+        "trades": 30,
         "wins": 4,
-        "meanNetBps": -27.4,
-        "holdMinutes": 255.0
+        "meanNetBps": -73.57,
+        "holdMinutes": 210.0
       },
       "testStress": {
-        "pct": -2.113,
-        "dd": 2.763,
-        "trades": 14,
+        "pct": -8.515,
+        "dd": 9.122,
+        "trades": 34,
         "wins": 4,
-        "meanNetBps": -50.68,
-        "holdMinutes": 255.0
+        "meanNetBps": -87.07,
+        "holdMinutes": 135.0
       }
     }
   },
@@ -5245,115 +5245,58 @@
   },
   {
     "asset": "TRX",
-    "minutes": 30,
-    "candles": 35040,
+    "minutes": 15,
+    "candles": 70080,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
         "window": 24,
         "target": 0.016,
-        "stop": 0.008,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -10.623,
-        "dd": 11.569,
-        "trades": 119,
-        "wins": 45,
-        "meanNetBps": -31.28,
-        "holdMinutes": 210.0
-      },
-      "validation": {
-        "pct": -4.635,
-        "dd": 4.758,
-        "trades": 43,
-        "wins": 16,
-        "meanNetBps": -36.65,
-        "holdMinutes": 390.0
-      },
-      "validationStress": {
-        "pct": -7.477,
-        "dd": 7.577,
-        "trades": 47,
-        "wins": 14,
-        "meanNetBps": -54.96,
-        "holdMinutes": 360.0
-      },
-      "eligible": false,
-      "score": -0.7828874640725182,
-      "test": {
-        "pct": -6.42,
-        "dd": 6.986,
-        "trades": 30,
-        "wins": 4,
-        "meanNetBps": -73.57,
-        "holdMinutes": 210.0
-      },
-      "testStress": {
-        "pct": -8.515,
-        "dd": 9.122,
-        "trades": 34,
-        "wins": 4,
-        "meanNetBps": -87.07,
-        "holdMinutes": 135.0
-      }
-    }
-  },
-  {
-    "asset": "TRX",
-    "minutes": 240,
-    "candles": 4380,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
         "stop": 0.012,
         "maxBars": 16
       },
       "train": {
-        "pct": -1.083,
-        "dd": 2.237,
-        "trades": 11,
-        "wins": 5,
-        "meanNetBps": -32.68,
-        "holdMinutes": 240.0
+        "pct": -7.323,
+        "dd": 7.767,
+        "trades": 71,
+        "wins": 28,
+        "meanNetBps": -35.53,
+        "holdMinutes": 255.0
       },
       "validation": {
-        "pct": -7.466,
-        "dd": 9.281,
-        "trades": 28,
-        "wins": 7,
-        "meanNetBps": -92.03,
-        "holdMinutes": 1200.0
+        "pct": -2.867,
+        "dd": 2.94,
+        "trades": 25,
+        "wins": 9,
+        "meanNetBps": -38.65,
+        "holdMinutes": 255.0
       },
       "validationStress": {
-        "pct": -7.521,
-        "dd": 9.39,
-        "trades": 28,
-        "wins": 7,
-        "meanNetBps": -92.75,
-        "holdMinutes": 1080.0
+        "pct": -4.307,
+        "dd": 4.379,
+        "trades": 26,
+        "wins": 9,
+        "meanNetBps": -56.28,
+        "holdMinutes": 255.0
       },
       "eligible": false,
-      "score": -0.6666962148745678,
+      "score": -0.7497696324357531,
       "test": {
-        "pct": -3.078,
-        "dd": 4.042,
-        "trades": 33,
-        "wins": 14,
-        "meanNetBps": -31.36,
-        "holdMinutes": 2160.0
+        "pct": -1.068,
+        "dd": 1.849,
+        "trades": 13,
+        "wins": 4,
+        "meanNetBps": -27.4,
+        "holdMinutes": 255.0
       },
       "testStress": {
-        "pct": -5.845,
-        "dd": 6.461,
-        "trades": 36,
-        "wins": 13,
-        "meanNetBps": -55.52,
-        "holdMinutes": 1560.0
+        "pct": -2.113,
+        "dd": 2.763,
+        "trades": 14,
+        "wins": 4,
+        "meanNetBps": -50.68,
+        "holdMinutes": 255.0
       }
     }
   },
@@ -5411,6 +5354,63 @@
         "wins": 12,
         "meanNetBps": -82.19,
         "holdMinutes": 1020.0
+      }
+    }
+  },
+  {
+    "asset": "TRX",
+    "minutes": 240,
+    "candles": 4380,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -1.083,
+        "dd": 2.237,
+        "trades": 11,
+        "wins": 5,
+        "meanNetBps": -32.68,
+        "holdMinutes": 240.0
+      },
+      "validation": {
+        "pct": -7.466,
+        "dd": 9.281,
+        "trades": 28,
+        "wins": 7,
+        "meanNetBps": -92.03,
+        "holdMinutes": 1200.0
+      },
+      "validationStress": {
+        "pct": -7.521,
+        "dd": 9.39,
+        "trades": 28,
+        "wins": 7,
+        "meanNetBps": -92.75,
+        "holdMinutes": 1080.0
+      },
+      "eligible": false,
+      "score": -0.6666962148745678,
+      "test": {
+        "pct": -3.078,
+        "dd": 4.042,
+        "trades": 33,
+        "wins": 14,
+        "meanNetBps": -31.36,
+        "holdMinutes": 2160.0
+      },
+      "testStress": {
+        "pct": -5.845,
+        "dd": 6.461,
+        "trades": 36,
+        "wins": 13,
+        "meanNetBps": -55.52,
+        "holdMinutes": 1560.0
       }
     }
   },
@@ -5473,63 +5473,6 @@
   },
   {
     "asset": "SUI",
-    "minutes": 15,
-    "candles": 70080,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 8
-      },
-      "train": {
-        "pct": -51.606,
-        "dd": 52.226,
-        "trades": 454,
-        "wins": 149,
-        "meanNetBps": -53.05,
-        "holdMinutes": 75.0
-      },
-      "validation": {
-        "pct": -44.059,
-        "dd": 44.206,
-        "trades": 305,
-        "wins": 82,
-        "meanNetBps": -63.28,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -55.757,
-        "dd": 55.911,
-        "trades": 329,
-        "wins": 68,
-        "meanNetBps": -82.39,
-        "holdMinutes": 105.0
-      },
-      "eligible": false,
-      "score": -1.0282336886364474,
-      "test": {
-        "pct": -62.349,
-        "dd": 62.843,
-        "trades": 554,
-        "wins": 163,
-        "meanNetBps": -58.57,
-        "holdMinutes": 120.0
-      },
-      "testStress": {
-        "pct": -72.95,
-        "dd": 73.24,
-        "trades": 581,
-        "wins": 134,
-        "meanNetBps": -74.79,
-        "holdMinutes": 105.0
-      }
-    }
-  },
-  {
-    "asset": "SUI",
     "minutes": 5,
     "candles": 210240,
     "configurations": 36,
@@ -5582,6 +5525,63 @@
         "wins": 57,
         "meanNetBps": -73.2,
         "holdMinutes": 25.0
+      }
+    }
+  },
+  {
+    "asset": "SUI",
+    "minutes": 15,
+    "candles": 70080,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 8
+      },
+      "train": {
+        "pct": -51.606,
+        "dd": 52.226,
+        "trades": 454,
+        "wins": 149,
+        "meanNetBps": -53.05,
+        "holdMinutes": 75.0
+      },
+      "validation": {
+        "pct": -44.059,
+        "dd": 44.206,
+        "trades": 305,
+        "wins": 82,
+        "meanNetBps": -63.28,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -55.757,
+        "dd": 55.911,
+        "trades": 329,
+        "wins": 68,
+        "meanNetBps": -82.39,
+        "holdMinutes": 105.0
+      },
+      "eligible": false,
+      "score": -1.0282336886364474,
+      "test": {
+        "pct": -62.349,
+        "dd": 62.843,
+        "trades": 554,
+        "wins": 163,
+        "meanNetBps": -58.57,
+        "holdMinutes": 120.0
+      },
+      "testStress": {
+        "pct": -72.95,
+        "dd": 73.24,
+        "trades": 581,
+        "wins": 134,
+        "meanNetBps": -74.79,
+        "holdMinutes": 105.0
       }
     }
   },
@@ -5872,63 +5872,6 @@
   },
   {
     "asset": "APT",
-    "minutes": 60,
-    "candles": 17520,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -34.737,
-        "dd": 36.471,
-        "trades": 198,
-        "wins": 63,
-        "meanNetBps": -71.52,
-        "holdMinutes": 150.0
-      },
-      "validation": {
-        "pct": -21.075,
-        "dd": 21.417,
-        "trades": 200,
-        "wins": 87,
-        "meanNetBps": -39.14,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -31.558,
-        "dd": 32.221,
-        "trades": 205,
-        "wins": 72,
-        "meanNetBps": -61.34,
-        "holdMinutes": 120.0
-      },
-      "eligible": false,
-      "score": -0.9029398767903097,
-      "test": {
-        "pct": -45.763,
-        "dd": 46.48,
-        "trades": 345,
-        "wins": 123,
-        "meanNetBps": -58.79,
-        "holdMinutes": 180.0
-      },
-      "testStress": {
-        "pct": -54.364,
-        "dd": 54.778,
-        "trades": 362,
-        "wins": 112,
-        "meanNetBps": -71.91,
-        "holdMinutes": 180.0
-      }
-    }
-  },
-  {
-    "asset": "APT",
     "minutes": 240,
     "candles": 4380,
     "configurations": 36,
@@ -5985,9 +5928,9 @@
     }
   },
   {
-    "asset": "HBAR",
-    "minutes": 15,
-    "candles": 70080,
+    "asset": "APT",
+    "minutes": 60,
+    "candles": 17520,
     "configurations": 36,
     "eligible": 0,
     "selected": {
@@ -5998,46 +5941,46 @@
         "maxBars": 16
       },
       "train": {
-        "pct": -47.838,
-        "dd": 49.59,
-        "trades": 372,
-        "wins": 127,
-        "meanNetBps": -58.04,
-        "holdMinutes": 90.0
-      },
-      "validation": {
-        "pct": -34.533,
-        "dd": 34.533,
-        "trades": 285,
-        "wins": 103,
-        "meanNetBps": -49.29,
-        "holdMinutes": 105.0
-      },
-      "validationStress": {
-        "pct": -47.494,
-        "dd": 47.494,
-        "trades": 312,
-        "wins": 95,
-        "meanNetBps": -68.55,
-        "holdMinutes": 90.0
-      },
-      "eligible": false,
-      "score": -0.9272727272727272,
-      "test": {
-        "pct": -40.907,
-        "dd": 41.207,
-        "trades": 350,
-        "wins": 119,
-        "meanNetBps": -49.87,
+        "pct": -34.737,
+        "dd": 36.471,
+        "trades": 198,
+        "wins": 63,
+        "meanNetBps": -71.52,
         "holdMinutes": 150.0
       },
-      "testStress": {
-        "pct": -55.403,
-        "dd": 55.496,
-        "trades": 381,
-        "wins": 109,
-        "meanNetBps": -70.39,
+      "validation": {
+        "pct": -21.075,
+        "dd": 21.417,
+        "trades": 200,
+        "wins": 87,
+        "meanNetBps": -39.14,
         "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -31.558,
+        "dd": 32.221,
+        "trades": 205,
+        "wins": 72,
+        "meanNetBps": -61.34,
+        "holdMinutes": 120.0
+      },
+      "eligible": false,
+      "score": -0.9029398767903097,
+      "test": {
+        "pct": -45.763,
+        "dd": 46.48,
+        "trades": 345,
+        "wins": 123,
+        "meanNetBps": -58.79,
+        "holdMinutes": 180.0
+      },
+      "testStress": {
+        "pct": -54.364,
+        "dd": 54.778,
+        "trades": 362,
+        "wins": 112,
+        "meanNetBps": -71.91,
+        "holdMinutes": 180.0
       }
     }
   },
@@ -6095,6 +6038,63 @@
         "wins": 144,
         "meanNetBps": -70.42,
         "holdMinutes": 210.0
+      }
+    }
+  },
+  {
+    "asset": "HBAR",
+    "minutes": 15,
+    "candles": 70080,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -47.838,
+        "dd": 49.59,
+        "trades": 372,
+        "wins": 127,
+        "meanNetBps": -58.04,
+        "holdMinutes": 90.0
+      },
+      "validation": {
+        "pct": -34.533,
+        "dd": 34.533,
+        "trades": 285,
+        "wins": 103,
+        "meanNetBps": -49.29,
+        "holdMinutes": 105.0
+      },
+      "validationStress": {
+        "pct": -47.494,
+        "dd": 47.494,
+        "trades": 312,
+        "wins": 95,
+        "meanNetBps": -68.55,
+        "holdMinutes": 90.0
+      },
+      "eligible": false,
+      "score": -0.9272727272727272,
+      "test": {
+        "pct": -40.907,
+        "dd": 41.207,
+        "trades": 350,
+        "wins": 119,
+        "meanNetBps": -49.87,
+        "holdMinutes": 150.0
+      },
+      "testStress": {
+        "pct": -55.403,
+        "dd": 55.496,
+        "trades": 381,
+        "wins": 109,
+        "meanNetBps": -70.39,
+        "holdMinutes": 120.0
       }
     }
   },
@@ -6161,11 +6161,6 @@
     "error": "Incomplete end for TON"
   },
   {
-    "asset": "TON",
-    "minutes": 15,
-    "error": "Incomplete end for TON"
-  },
-  {
     "asset": "HBAR",
     "minutes": 240,
     "candles": 4380,
@@ -6221,11 +6216,6 @@
         "holdMinutes": 240.0
       }
     }
-  },
-  {
-    "asset": "TON",
-    "minutes": 30,
-    "error": "Incomplete end for TON"
   },
   {
     "asset": "HBAR",
@@ -6286,12 +6276,22 @@
   },
   {
     "asset": "TON",
-    "minutes": 60,
+    "minutes": 15,
     "error": "Incomplete end for TON"
   },
   {
     "asset": "TON",
     "minutes": 240,
+    "error": "Incomplete end for TON"
+  },
+  {
+    "asset": "TON",
+    "minutes": 30,
+    "error": "Incomplete end for TON"
+  },
+  {
+    "asset": "TON",
+    "minutes": 60,
     "error": "Incomplete end for TON"
   },
   {
@@ -6467,63 +6467,6 @@
   },
   {
     "asset": "INJ",
-    "minutes": 240,
-    "candles": 4380,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.008,
-        "stop": 0.012,
-        "maxBars": 4
-      },
-      "train": {
-        "pct": 0.0,
-        "dd": 0.0,
-        "trades": 0,
-        "wins": 0,
-        "meanNetBps": 0.0,
-        "holdMinutes": 0.0
-      },
-      "validation": {
-        "pct": 0.119,
-        "dd": 0.368,
-        "trades": 1,
-        "wins": 1,
-        "meanNetBps": 39.76,
-        "holdMinutes": 240.0
-      },
-      "validationStress": {
-        "pct": 0.119,
-        "dd": 0.427,
-        "trades": 1,
-        "wins": 1,
-        "meanNetBps": 39.76,
-        "holdMinutes": 480.0
-      },
-      "eligible": false,
-      "score": 0.0,
-      "test": {
-        "pct": -0.836,
-        "dd": 0.922,
-        "trades": 3,
-        "wins": 1,
-        "meanNetBps": -93.04,
-        "holdMinutes": 480.0
-      },
-      "testStress": {
-        "pct": -1.428,
-        "dd": 1.428,
-        "trades": 3,
-        "wins": 0,
-        "meanNetBps": -159.44,
-        "holdMinutes": 480.0
-      }
-    }
-  },
-  {
-    "asset": "INJ",
     "minutes": 60,
     "candles": 17520,
     "configurations": 36,
@@ -6580,9 +6523,9 @@
     }
   },
   {
-    "asset": "ARB",
-    "minutes": 5,
-    "candles": 210240,
+    "asset": "INJ",
+    "minutes": 240,
+    "candles": 4380,
     "configurations": 36,
     "eligible": 0,
     "selected": {
@@ -6593,46 +6536,103 @@
         "maxBars": 4
       },
       "train": {
-        "pct": -90.39,
-        "dd": 90.424,
-        "trades": 1526,
-        "wins": 234,
-        "meanNetBps": -51.09,
-        "holdMinutes": 25.0
+        "pct": 0.0,
+        "dd": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "meanNetBps": 0.0,
+        "holdMinutes": 0.0
       },
       "validation": {
-        "pct": -88.281,
-        "dd": 88.291,
-        "trades": 1435,
-        "wins": 235,
-        "meanNetBps": -49.72,
-        "holdMinutes": 25.0
+        "pct": 0.119,
+        "dd": 0.368,
+        "trades": 1,
+        "wins": 1,
+        "meanNetBps": 39.76,
+        "holdMinutes": 240.0
       },
       "validationStress": {
-        "pct": -95.277,
-        "dd": 95.28,
-        "trades": 1451,
-        "wins": 131,
-        "meanNetBps": -70.01,
-        "holdMinutes": 25.0
+        "pct": 0.119,
+        "dd": 0.427,
+        "trades": 1,
+        "wins": 1,
+        "meanNetBps": 39.76,
+        "holdMinutes": 480.0
       },
       "eligible": false,
-      "score": -1.0308686055569982,
+      "score": 0.0,
       "test": {
-        "pct": -97.673,
-        "dd": 97.679,
-        "trades": 2473,
-        "wins": 329,
-        "meanNetBps": -50.62,
-        "holdMinutes": 25.0
+        "pct": -0.836,
+        "dd": 0.922,
+        "trades": 3,
+        "wins": 1,
+        "meanNetBps": -93.04,
+        "holdMinutes": 480.0
       },
       "testStress": {
-        "pct": -99.458,
-        "dd": 99.459,
-        "trades": 2478,
-        "wins": 193,
-        "meanNetBps": -70.07,
-        "holdMinutes": 25.0
+        "pct": -1.428,
+        "dd": 1.428,
+        "trades": 3,
+        "wins": 0,
+        "meanNetBps": -159.44,
+        "holdMinutes": 480.0
+      }
+    }
+  },
+  {
+    "asset": "ARB",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
+      },
+      "train": {
+        "pct": -39.124,
+        "dd": 40.011,
+        "trades": 246,
+        "wins": 80,
+        "meanNetBps": -66.93,
+        "holdMinutes": 120.0
+      },
+      "validation": {
+        "pct": -26.99,
+        "dd": 27.228,
+        "trades": 205,
+        "wins": 80,
+        "meanNetBps": -50.85,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -37.174,
+        "dd": 37.174,
+        "trades": 216,
+        "wins": 64,
+        "meanNetBps": -71.42,
+        "holdMinutes": 120.0
+      },
+      "eligible": false,
+      "score": -0.9312799028825783,
+      "test": {
+        "pct": -43.287,
+        "dd": 43.692,
+        "trades": 424,
+        "wins": 167,
+        "meanNetBps": -44.3,
+        "holdMinutes": 150.0
+      },
+      "testStress": {
+        "pct": -54.769,
+        "dd": 55.092,
+        "trades": 443,
+        "wins": 153,
+        "meanNetBps": -59.4,
+        "holdMinutes": 150.0
       }
     }
   },
@@ -6695,58 +6695,58 @@
   },
   {
     "asset": "ARB",
-    "minutes": 30,
-    "candles": 35040,
+    "minutes": 5,
+    "candles": 210240,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
         "window": 48,
-        "target": 0.016,
+        "target": 0.008,
         "stop": 0.012,
-        "maxBars": 16
+        "maxBars": 4
       },
       "train": {
-        "pct": -39.124,
-        "dd": 40.011,
-        "trades": 246,
-        "wins": 80,
-        "meanNetBps": -66.93,
-        "holdMinutes": 120.0
+        "pct": -90.39,
+        "dd": 90.424,
+        "trades": 1526,
+        "wins": 234,
+        "meanNetBps": -51.09,
+        "holdMinutes": 25.0
       },
       "validation": {
-        "pct": -26.99,
-        "dd": 27.228,
-        "trades": 205,
-        "wins": 80,
-        "meanNetBps": -50.85,
-        "holdMinutes": 120.0
+        "pct": -88.281,
+        "dd": 88.291,
+        "trades": 1435,
+        "wins": 235,
+        "meanNetBps": -49.72,
+        "holdMinutes": 25.0
       },
       "validationStress": {
-        "pct": -37.174,
-        "dd": 37.174,
-        "trades": 216,
-        "wins": 64,
-        "meanNetBps": -71.42,
-        "holdMinutes": 120.0
+        "pct": -95.277,
+        "dd": 95.28,
+        "trades": 1451,
+        "wins": 131,
+        "meanNetBps": -70.01,
+        "holdMinutes": 25.0
       },
       "eligible": false,
-      "score": -0.9312799028825783,
+      "score": -1.0308686055569982,
       "test": {
-        "pct": -43.287,
-        "dd": 43.692,
-        "trades": 424,
-        "wins": 167,
-        "meanNetBps": -44.3,
-        "holdMinutes": 150.0
+        "pct": -97.673,
+        "dd": 97.679,
+        "trades": 2473,
+        "wins": 329,
+        "meanNetBps": -50.62,
+        "holdMinutes": 25.0
       },
       "testStress": {
-        "pct": -54.769,
-        "dd": 55.092,
-        "trades": 443,
-        "wins": 153,
-        "meanNetBps": -59.4,
-        "holdMinutes": 150.0
+        "pct": -99.458,
+        "dd": 99.459,
+        "trades": 2478,
+        "wins": 193,
+        "meanNetBps": -70.07,
+        "holdMinutes": 25.0
       }
     }
   },
@@ -6923,63 +6923,6 @@
   },
   {
     "asset": "OP",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 48,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 16
-      },
-      "train": {
-        "pct": -34.996,
-        "dd": 36.801,
-        "trades": 220,
-        "wins": 72,
-        "meanNetBps": -64.95,
-        "holdMinutes": 120.0
-      },
-      "validation": {
-        "pct": -24.772,
-        "dd": 25.246,
-        "trades": 187,
-        "wins": 71,
-        "meanNetBps": -50.43,
-        "holdMinutes": 150.0
-      },
-      "validationStress": {
-        "pct": -34.113,
-        "dd": 34.568,
-        "trades": 199,
-        "wins": 62,
-        "meanNetBps": -69.57,
-        "holdMinutes": 120.0
-      },
-      "eligible": false,
-      "score": -0.9019355171258473,
-      "test": {
-        "pct": -44.472,
-        "dd": 44.868,
-        "trades": 360,
-        "wins": 131,
-        "meanNetBps": -54.17,
-        "holdMinutes": 135.0
-      },
-      "testStress": {
-        "pct": -56.212,
-        "dd": 56.524,
-        "trades": 380,
-        "wins": 116,
-        "meanNetBps": -72.12,
-        "holdMinutes": 120.0
-      }
-    }
-  },
-  {
-    "asset": "OP",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -7037,58 +6980,58 @@
   },
   {
     "asset": "OP",
-    "minutes": 240,
-    "candles": 4380,
+    "minutes": 30,
+    "candles": 35040,
     "configurations": 36,
     "eligible": 0,
     "selected": {
       "parameters": {
         "window": 48,
-        "target": 0.008,
-        "stop": 0.008,
-        "maxBars": 4
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 16
       },
       "train": {
-        "pct": 0.0,
-        "dd": 0.0,
-        "trades": 0,
-        "wins": 0,
-        "meanNetBps": 0.0,
-        "holdMinutes": 0.0
+        "pct": -34.996,
+        "dd": 36.801,
+        "trades": 220,
+        "wins": 72,
+        "meanNetBps": -64.95,
+        "holdMinutes": 120.0
       },
       "validation": {
-        "pct": 0.239,
-        "dd": 0.255,
-        "trades": 2,
-        "wins": 2,
-        "meanNetBps": 39.76,
-        "holdMinutes": 240.0
+        "pct": -24.772,
+        "dd": 25.246,
+        "trades": 187,
+        "wins": 71,
+        "meanNetBps": -50.43,
+        "holdMinutes": 150.0
       },
       "validationStress": {
-        "pct": 0.239,
-        "dd": 0.315,
-        "trades": 2,
-        "wins": 2,
-        "meanNetBps": 39.76,
-        "holdMinutes": 240.0
+        "pct": -34.113,
+        "dd": 34.568,
+        "trades": 199,
+        "wins": 62,
+        "meanNetBps": -69.57,
+        "holdMinutes": 120.0
       },
       "eligible": false,
-      "score": 0.0,
+      "score": -0.9019355171258473,
       "test": {
-        "pct": -0.955,
-        "dd": 0.955,
-        "trades": 4,
-        "wins": 1,
-        "meanNetBps": -79.76,
-        "holdMinutes": 240.0
+        "pct": -44.472,
+        "dd": 44.868,
+        "trades": 360,
+        "wins": 131,
+        "meanNetBps": -54.17,
+        "holdMinutes": 135.0
       },
       "testStress": {
-        "pct": -0.955,
-        "dd": 0.958,
-        "trades": 4,
-        "wins": 1,
-        "meanNetBps": -79.76,
-        "holdMinutes": 240.0
+        "pct": -56.212,
+        "dd": 56.524,
+        "trades": 380,
+        "wins": 116,
+        "meanNetBps": -72.12,
+        "holdMinutes": 120.0
       }
     }
   },
@@ -7146,6 +7089,63 @@
         "wins": 59,
         "meanNetBps": -70.07,
         "holdMinutes": 180.0
+      }
+    }
+  },
+  {
+    "asset": "OP",
+    "minutes": 240,
+    "candles": 4380,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 48,
+        "target": 0.008,
+        "stop": 0.008,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": 0.0,
+        "dd": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "meanNetBps": 0.0,
+        "holdMinutes": 0.0
+      },
+      "validation": {
+        "pct": 0.239,
+        "dd": 0.255,
+        "trades": 2,
+        "wins": 2,
+        "meanNetBps": 39.76,
+        "holdMinutes": 240.0
+      },
+      "validationStress": {
+        "pct": 0.239,
+        "dd": 0.315,
+        "trades": 2,
+        "wins": 2,
+        "meanNetBps": 39.76,
+        "holdMinutes": 240.0
+      },
+      "eligible": false,
+      "score": 0.0,
+      "test": {
+        "pct": -0.955,
+        "dd": 0.955,
+        "trades": 4,
+        "wins": 1,
+        "meanNetBps": -79.76,
+        "holdMinutes": 240.0
+      },
+      "testStress": {
+        "pct": -0.955,
+        "dd": 0.958,
+        "trades": 4,
+        "wins": 1,
+        "meanNetBps": -79.76,
+        "holdMinutes": 240.0
       }
     }
   },
@@ -7208,63 +7208,6 @@
   },
   {
     "asset": "PEPE",
-    "minutes": 30,
-    "candles": 35040,
-    "configurations": 36,
-    "eligible": 0,
-    "selected": {
-      "parameters": {
-        "window": 24,
-        "target": 0.016,
-        "stop": 0.012,
-        "maxBars": 4
-      },
-      "train": {
-        "pct": -38.046,
-        "dd": 38.753,
-        "trades": 341,
-        "wins": 123,
-        "meanNetBps": -46.57,
-        "holdMinutes": 90.0
-      },
-      "validation": {
-        "pct": -46.447,
-        "dd": 46.526,
-        "trades": 309,
-        "wins": 83,
-        "meanNetBps": -67.16,
-        "holdMinutes": 120.0
-      },
-      "validationStress": {
-        "pct": -55.21,
-        "dd": 55.277,
-        "trades": 321,
-        "wins": 70,
-        "meanNetBps": -83.17,
-        "holdMinutes": 90.0
-      },
-      "eligible": false,
-      "score": -1.1377405926719697,
-      "test": {
-        "pct": -52.829,
-        "dd": 53.483,
-        "trades": 484,
-        "wins": 161,
-        "meanNetBps": -51.55,
-        "holdMinutes": 120.0
-      },
-      "testStress": {
-        "pct": -66.395,
-        "dd": 66.681,
-        "trades": 492,
-        "wins": 119,
-        "meanNetBps": -73.67,
-        "holdMinutes": 120.0
-      }
-    }
-  },
-  {
-    "asset": "PEPE",
     "minutes": 15,
     "candles": 70080,
     "configurations": 36,
@@ -7317,6 +7260,63 @@
         "wins": 113,
         "meanNetBps": -70.25,
         "holdMinutes": 75.0
+      }
+    }
+  },
+  {
+    "asset": "PEPE",
+    "minutes": 30,
+    "candles": 35040,
+    "configurations": 36,
+    "eligible": 0,
+    "selected": {
+      "parameters": {
+        "window": 24,
+        "target": 0.016,
+        "stop": 0.012,
+        "maxBars": 4
+      },
+      "train": {
+        "pct": -38.046,
+        "dd": 38.753,
+        "trades": 341,
+        "wins": 123,
+        "meanNetBps": -46.57,
+        "holdMinutes": 90.0
+      },
+      "validation": {
+        "pct": -46.447,
+        "dd": 46.526,
+        "trades": 309,
+        "wins": 83,
+        "meanNetBps": -67.16,
+        "holdMinutes": 120.0
+      },
+      "validationStress": {
+        "pct": -55.21,
+        "dd": 55.277,
+        "trades": 321,
+        "wins": 70,
+        "meanNetBps": -83.17,
+        "holdMinutes": 90.0
+      },
+      "eligible": false,
+      "score": -1.1377405926719697,
+      "test": {
+        "pct": -52.829,
+        "dd": 53.483,
+        "trades": 484,
+        "wins": 161,
+        "meanNetBps": -51.55,
+        "holdMinutes": 120.0
+      },
+      "testStress": {
+        "pct": -66.395,
+        "dd": 66.681,
+        "trades": 492,
+        "wins": 119,
+        "meanNetBps": -73.67,
+        "holdMinutes": 120.0
       }
     }
   },
