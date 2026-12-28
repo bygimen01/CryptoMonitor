@@ -1,0 +1,42 @@
+name: Live Rebound Strategy Paper Trading
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */4 * * *'
+  push:
+    paths:
+      - liveStrategies/monitor.py
+      - liveStrategies/testMonitor.py
+      - .github/workflows/liveReboundStrategies.yml
+permissions:
+  contents: write
+concurrency:
+  group: live-rebound-strategy-data
+  cancel-in-progress: false
+jobs:
+  paperTrading:
+    runs-on: ubuntu-latest
+    timeout-minutes: 255
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-rebound-strategy-data
+          path: paperData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python liveStrategies/testMonitor.py
+      - name: Observe live prices and persist paper accounts
+        run: |
+          git -C paperData config user.name "github-actions[bot]"
+          git -C paperData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u liveStrategies/monitor.py --directory paperData --minutes 245 --interval 60 --persistGit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: live-rebound-paper-balances
+          path: |
+            paperData/liveStrategyState.json
+            paperData/liveStrategyBalances
+          retention-days: 7
