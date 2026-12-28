@@ -128,20 +128,23 @@ def openPositions(state,signals,getBook,exited):
         return
     source='Dip Rebound 14' if choice=='Dip Rebound 14' else 'Tail Bounce 12'
     target,hold,cap=policyRules[choice]
+    policyStart=policy.get('quarterStart',policy.get('effectiveFrom'))
+    start=parseTime(policyStart)
+    end=parseTime(policy['validUntil']) if policy.get('validUntil') else None
     ledger=state['accounts'][accountName]
     for depth,asset,timestamp,signalClose in sorted(signals[source],key=lambda item:(-item[0],item[1])):
         information=dict(strategy=choice,asset=asset,signalTime=live.utc(timestamp),signalClose=signalClose,depthPct=depth*100,
-                         policyQuarter=policy['quarterStart'])
+                         policyQuarter=policyStart)
         reason=None
-        if timestamp<parseTime(policy['quarterStart']) or timestamp>=parseTime(policy['validUntil']):
-            reason='signal outside validated quarter'
-        elif live.nowMs()>=parseTime(policy['validUntil']):
+        if timestamp<start or (end is not None and timestamp>=end):
+            reason='signal outside policy window'
+        elif end is not None and live.nowMs()>=end:
             reason='policy expired'
         elif live.nowMs()-timestamp>live.maxSignalAgeMs:
             reason='stale signal; no historical fill'
         elif asset in ledger['positions'] or asset in exited:
             reason='already open or exited this scan'
-        elif len(ledger['positions'])>=3:
+        elif len(ledger['positions'])>=configuration['maxPositions']:
             reason='position limit'
         elif ledger['cash']<live.size:
             reason='insufficient cash'
@@ -150,7 +153,7 @@ def openPositions(state,signals,getBook,exited):
             continue
         try:
             book,observedAt=getBook(asset)
-            if observedAt-timestamp>live.maxSignalAgeMs or observedAt>=parseTime(policy['validUntil']):
+            if observedAt-timestamp>live.maxSignalAgeMs or (end is not None and observedAt>=end):
                 raise ValueError('Order book arrived after signal or policy deadline')
             fill=live.buyFill(book)
             if cap and fill['fillPrice']>signalClose*1.005:
@@ -158,7 +161,7 @@ def openPositions(state,signals,getBook,exited):
             ledger['cash']-=live.size
             ledger['feesPaid']+=fill['fee']
             ledger['positions'][asset]={**fill,'strategy':choice,'entryAt':live.utc(observedAt),'entryBoundary':timestamp,
-                                         'signalClose':signalClose,'pendingExit':None,'policyQuarter':policy['quarterStart']}
+                                         'signalClose':signalClose,'pendingExit':None,'policyQuarter':policyStart}
             live.event(state,'BUY',observedAt,**information,cash=ledger['cash'],bookUpdateId=book['lastUpdateId'],
                        delayedBySeconds=max(0,(observedAt-timestamp)/1000),**fill)
         except Exception as error:
@@ -197,7 +200,7 @@ def snapshot(state,timestamp,quotes,errors,marketError=None):
                 marketError=marketError,candleErrors=errors,quotes=quotes,balances={accountName:balance})
 
 
-def tick(state,policyPath):
+def tick(state,policyPath,policyReader=readPolicy):
     try:
         serverTime=int(live.request('/api/v3/time')['serverTime'])
         if abs(serverTime-live.nowMs())>30000:
@@ -207,7 +210,7 @@ def tick(state,policyPath):
     if state['startedAt'] is None:
         state['startedAt']=live.utc(serverTime)
         live.event(state,'START',serverTime,note='Independent paper account; historical candles only warm indicators')
-    updatePolicy(state,readPolicy(policyPath,serverTime),serverTime)
+    updatePolicy(state,policyReader(policyPath,serverTime),serverTime)
     signals,errors=processCandles(state,serverTime//live.barMs*live.barMs)
     books={}
     def getBook(asset):
@@ -225,8 +228,8 @@ def tick(state,policyPath):
     return snapshot(state,live.nowMs(),quotes,errors,marketError)
 
 
-def storeSnapshot(directory,value):
-    path=directory/'selectorBalances'/(value['timestamp'][:10]+'.jsonl')
+def storeSnapshot(directory,value,balanceFolder='selectorBalances'):
+    path=directory/balanceFolder/(value['timestamp'][:10]+'.jsonl')
     path.parent.mkdir(parents=True,exist_ok=True)
     line=json.dumps(value,ensure_ascii=False,separators=(',',':'),allow_nan=False)
     if path.exists() and path.stat().st_size:
@@ -241,21 +244,21 @@ def storeSnapshot(directory,value):
         os.fsync(output.fileno())
 
 
-def persistGit(directory):
+def persistGit(directory,stateFile='selectorState.json',balanceFolder='selectorBalances',policyFile='selectorPolicy.json',branch='live-selector-data'):
     def git(*arguments):
         return subprocess.run(['git','-C',str(directory),*arguments],check=True,capture_output=True,text=True)
-    staged=['selectorState.json','selectorBalances']
-    if (directory/'selectorPolicy.json').exists():
-        staged.append('selectorPolicy.json')
+    staged=[stateFile,balanceFolder]
+    if (directory/policyFile).exists():
+        staged.append(policyFile)
     git('add',*staged)
     update=subprocess.run(['git','-C',str(directory),'diff','--cached','--quiet'],capture_output=True)
     if update.returncode==1:
-        git('commit','-m','Record quarterly selector paper state')
+        git('commit','-m','Record paper trading state')
     elif update.returncode!=0:
         raise RuntimeError(update.stderr.decode())
     for attempt in range(3):
         try:
-            git('push','origin','HEAD:live-selector-data')
+            git('push','origin','HEAD:'+branch)
             return
         except subprocess.CalledProcessError:
             if attempt==2:
@@ -263,15 +266,16 @@ def persistGit(directory):
             time.sleep(10)
 
 
-def run(directory,minutes,interval,gitEnabled):
-    statePath=directory/'selectorState.json'
-    policyPath=directory/'selectorPolicy.json'
+def run(directory,minutes,interval,gitEnabled,stateFile='selectorState.json',balanceFolder='selectorBalances',
+        policyFile='selectorPolicy.json',branch='live-selector-data',policyReader=readPolicy):
+    statePath=directory/stateFile
+    policyPath=directory/policyFile
     if statePath.exists():
         state=json.loads(statePath.read_text())
         if state['schemaVersion']!=1 or state['configuration']!=configuration:
             raise ValueError('Persisted account configuration differs')
         if state['lastSnapshot']:
-            storeSnapshot(directory,state['lastSnapshot'])
+            storeSnapshot(directory,state['lastSnapshot'],balanceFolder)
     else:
         state=initialState()
     deadline=time.monotonic()+minutes*60
@@ -279,19 +283,19 @@ def run(directory,minutes,interval,gitEnabled):
     while True:
         iteration=time.monotonic()
         oldEvents=len(state['events'])
-        value=tick(state,policyPath)
+        value=tick(state,policyPath,policyReader)
         state['lastSnapshot']=value
         live.atomicWrite(statePath,state)
-        storeSnapshot(directory,value)
+        storeSnapshot(directory,value,balanceFolder)
         print(json.dumps({key:item for key,item in value.items() if key!='quotes'},ensure_ascii=False),flush=True)
         if gitEnabled and (lastPublish is None or iteration-lastPublish>=300 or len(state['events'])!=oldEvents):
-            persistGit(directory)
+            persistGit(directory,stateFile,balanceFolder,policyFile,branch)
             lastPublish=iteration
         if minutes==0 or time.monotonic()>=deadline:
             break
         time.sleep(max(0,min(interval-(time.monotonic()-iteration),deadline-time.monotonic())))
     if gitEnabled:
-        persistGit(directory)
+        persistGit(directory,stateFile,balanceFolder,policyFile,branch)
 
 
 def main():
