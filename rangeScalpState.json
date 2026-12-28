@@ -2,35 +2,20 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 670.5554650468927,
-  "equity": 954.6826424108826,
-  "positions": {
-    "AAVE": {
-      "quantity": 3.114,
-      "entryPrice": 92.07806162331407,
-      "entryTotal": 287.30454606279,
-      "feeRate": 0.002,
-      "openedAt": 1798443016.562594,
-      "signalCandle": 1798442100,
-      "targetPrice": 93.18299836279384,
-      "stopPrice": 91.34143713032756,
-      "maxSeconds": 7200,
-      "lastQuote": 284.12717736399003,
-      "lastExitPrice": 91.42471756743738,
-      "lastQuoteAt": "2026-12-28T07:41:21.248073+00:00"
-    }
-  },
-  "closedTrades": 11,
+  "cash": 954.3105545878627,
+  "equity": 954.3105545878627,
+  "positions": {},
+  "closedTrades": 12,
   "wins": 1,
-  "realizedPnl": -42.139988890317284,
-  "totalFees": 13.538096406084579,
+  "realizedPnl": -45.689445412137275,
+  "totalFees": 14.106743880114578,
   "peakEquity": 1000.0,
-  "maxDrawdown": 0.04531735758911737,
+  "maxDrawdown": 0.045689445412137264,
   "scans": 413,
   "signals": 106,
   "skipped": 83,
   "observationGaps": 1,
-  "lastObservation": "2026-12-28T07:41:21.248123+00:00",
+  "lastObservation": "2026-12-28T07:44:21.706912+00:00",
   "lastSignalCandles": {
     "ETH": 1798429500,
     "PEPE": 1798426800,
@@ -78,9 +63,9 @@
       "pnl": -0.8228833969799894
     },
     "AAVE": {
-      "trades": 2,
+      "trades": 3,
       "wins": 0,
-      "pnl": -11.517705596879864
+      "pnl": -15.067162118699855
     },
     "SOL": {
       "trades": 1,
@@ -477,11 +462,11 @@
   },
   "lastSuccessfulScan": "2026-12-28T07:30:16.562628+00:00",
   "currentRun": {
-    "seconds": 972.2,
-    "quotes": 15,
+    "seconds": 1152.7,
+    "quotes": 16,
     "scans": 32,
     "entries": 1,
-    "exits": 3
+    "exits": 4
   },
   "lastExitCandles": {
     "NEAR": 1798418700,
@@ -489,7 +474,7 @@
     "PEPE": 1798412400,
     "LTC": 1798419600,
     "ADA": 1798421400,
-    "AAVE": 1798441200,
+    "AAVE": 1798442100,
     "SOL": 1798425000,
     "LINK": 1798441200,
     "XRP": 1798441200
