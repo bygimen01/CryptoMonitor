@@ -1,0 +1,21 @@
+strategy,method,period,delayMinutes,slippage,net,returnPct,maxDrawdownPct,trades,winningTrades,fees,skipped
+Dip Rebound 14,fixedPreviouslyResearched,2025,0,0.0005,336.5486,33.6549,39.0161,72,53,87.0748,0
+Dip Rebound 14,fixedPreviouslyResearched,2025,5,0.0015,415.4407,41.5441,21.5658,76,51,92.0329,0
+Dip Rebound 14,fixedPreviouslyResearched,2026,0,0.0005,74.5521,7.4552,10.8429,36,23,43.3496,0
+Dip Rebound 14,fixedPreviouslyResearched,2026,5,0.0015,65.7314,6.5731,10.7778,39,25,46.9319,0
+Dip Rebound 14,fixedPreviouslyResearched,forwardWindow,0,0.0005,128.8463,12.8846,48.972,54,35,65.0585,0
+Dip Rebound 14,fixedPreviouslyResearched,forwardWindow,5,0.0015,337.562,33.7562,21.4764,62,40,75.0768,0
+Tail Bounce 12,fixedPreviouslyResearched,2025,0,0.0005,332.1199,33.212,27.2358,90,74,108.666,0
+Tail Bounce 12,fixedPreviouslyResearched,2025,5,0.0015,235.7634,23.5763,26.6868,81,68,97.6729,0
+Tail Bounce 12,fixedPreviouslyResearched,2026,0,0.0005,182.3797,18.238,15.5788,39,35,47.1657,0
+Tail Bounce 12,fixedPreviouslyResearched,2026,5,0.0015,-5.77,-0.577,15.7132,38,31,45.5886,0
+Tail Bounce 12,fixedPreviouslyResearched,forwardWindow,0,0.0005,411.9101,41.191,12.7747,77,66,93.2258,0
+Tail Bounce 12,fixedPreviouslyResearched,forwardWindow,5,0.0015,145.7172,14.5717,13.703,68,56,81.8923,0
+Tail Bounce 12 priceCap,fixedPreviouslyResearched,2025,0,0.0005,332.1199,33.212,27.2358,90,74,108.666,0
+Tail Bounce 12 priceCap,fixedPreviouslyResearched,2025,5,0.0015,204.7729,20.4773,26.9628,76,62,91.6107,58
+Tail Bounce 12 priceCap,fixedPreviouslyResearched,2026,0,0.0005,182.3797,18.238,15.5788,39,35,47.1657,0
+Tail Bounce 12 priceCap,fixedPreviouslyResearched,2026,5,0.0015,132.9793,13.2979,15.0428,32,29,38.6666,33
+Tail Bounce 12 priceCap,fixedPreviouslyResearched,forwardWindow,0,0.0005,411.9101,41.191,12.7747,77,66,93.2258,0
+Tail Bounce 12 priceCap,fixedPreviouslyResearched,forwardWindow,5,0.0015,279.332,27.9332,13.1761,63,54,76.1601,52
+quarterlySelector,walkForward,forwardWindow,0,0.0005,413.9079,41.3908,12.7548,70,62,84.8298,0
+quarterlySelector,walkForward,forwardWindow,5,0.0015,156.0508,15.6051,13.7673,57,48,68.713,11
