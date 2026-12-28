@@ -358,7 +358,7 @@ def run(directory,output):
         baseline=legacy.episode(raw,bars,groups,lambda current:'Tail Bounce 12 priceCap',testStart,testEnd,delay,slippage)
         summary.append(dict(strategy='Tail Bounce 12 priceCap',period='2026-holdout',scenario=scenario,positionBudget=positionBudget,
                             delayMinutes=delay*5,slippage=slippage,**legacy.stats(baseline)))
-        allTrades.extend(dict(strategy='Tail Bounce 12 priceCap',scenario=scenario,**item) for item in baseline['trades'])
+        allTrades.extend(dict(item,scenario=scenario) for item in baseline['trades'])
         for index in range(288,len(account['equity']),288):
             timestamp=raw.time[testStart*3+index-1]+pd.Timedelta(minutes=5)
             equityRows.append(dict(scenario=scenario,time=timestamp.isoformat(),learnedEquity=account['equity'][index],
