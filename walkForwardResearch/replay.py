@@ -1,5 +1,6 @@
 import argparse
-import hashlib
+import base64
+import gzip
 import json
 from dataclasses import dataclass
 from pathlib import Path
@@ -69,7 +70,9 @@ def loadCarry(directory,index):
     fundingMean={}
     fundingSum={}
     for asset in carryAssets:
-        data=json.loads((directory/(asset+'.json')).read_text())
+        raw=directory/(asset+'.json')
+        compressed=directory/(asset+'.json.gz.b64')
+        data=json.loads(raw.read_text()) if raw.exists() else json.loads(gzip.decompress(base64.b64decode(compressed.read_bytes())))
         for field in ['futures','mark']:
             frame=pd.DataFrame(data[field],columns=['time','open','high','low','close'])
             if not pd.to_datetime(frame['time'],unit='s',utc=True).equals(pd.Series(index)):
