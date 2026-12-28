@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-28T02:26:11.039100+00:00",
+  "lastObservation": "2026-12-28T02:30:12.015368+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 340154,
+      "validFrames": 341007,
       "rawSignals": 2,
       "flowConfirmed": 1,
       "costEligible": 0,
@@ -192,61 +192,61 @@
       }
     },
     "ETH": {
-      "validFrames": 331001,
-      "rawSignals": 2,
-      "flowConfirmed": 1,
+      "validFrames": 331784,
+      "rawSignals": 3,
+      "flowConfirmed": 2,
       "costEligible": 0,
-      "maxLeadGapBps": 4.573428288586277,
+      "maxLeadGapBps": 12.134023017616006,
       "maxCostEligibleGapBps": 0.0,
       "markouts": {
         "1": {
-          "count": 0,
+          "count": 1,
           "positive": 0,
-          "sumNetBps": 0.0,
+          "sumNetBps": -2.059273874914667,
           "missing": 2
         },
         "3": {
-          "count": 0,
+          "count": 1,
           "positive": 0,
-          "sumNetBps": 0.0,
+          "sumNetBps": -1.9951432899564912,
           "missing": 2
         },
         "10": {
-          "count": 1,
+          "count": 2,
           "positive": 0,
-          "sumNetBps": -21.609632315542736,
+          "sumNetBps": -23.861297945329017,
           "missing": 1
         },
         "30": {
-          "count": 1,
+          "count": 2,
           "positive": 0,
-          "sumNetBps": -23.124568911331608,
+          "sumNetBps": -29.608853148315248,
           "missing": 1
         }
       },
       "confirmedMarkouts": {
         "1": {
-          "count": 0,
+          "count": 1,
           "positive": 0,
-          "sumNetBps": 0.0,
+          "sumNetBps": -2.059273874914667,
           "missing": 1
         },
         "3": {
-          "count": 0,
+          "count": 1,
           "positive": 0,
-          "sumNetBps": 0.0,
+          "sumNetBps": -1.9951432899564912,
           "missing": 1
         },
         "10": {
-          "count": 0,
+          "count": 1,
           "positive": 0,
-          "sumNetBps": 0.0,
+          "sumNetBps": -2.251665629786281,
           "missing": 1
         },
         "30": {
-          "count": 0,
+          "count": 1,
           "positive": 0,
-          "sumNetBps": 0.0,
+          "sumNetBps": -6.4842842369836395,
           "missing": 1
         }
       },
@@ -279,26 +279,26 @@
     }
   },
   "runs": 5,
-  "runSeconds": 13817.1,
+  "runSeconds": 14058.1,
   "currentRunFeedMessages": {
     "BTCStaleGateDepth": 158,
     "ETHStaleGateDepth": 140,
-    "binanceBook": 266444,
-    "binanceTrades": 627240,
-    "bybitBook": 1016069,
-    "gateDepth": 276178,
-    "gateBbo": 1165537,
-    "gateTrades": 341537,
-    "bybitTrades": 803029,
-    "gateMarks": 26513,
-    "ETHSynchronizedDepth": 47945,
-    "BTCSynchronizedDepth": 50149,
-    "ETHGateBboMismatch": 6956,
-    "BTCGateBboMismatch": 4734
+    "binanceBook": 271131,
+    "binanceTrades": 650457,
+    "bybitBook": 1039436,
+    "gateDepth": 280998,
+    "gateBbo": 1191409,
+    "gateTrades": 352510,
+    "bybitTrades": 831599,
+    "gateMarks": 26989,
+    "ETHSynchronizedDepth": 48742,
+    "BTCSynchronizedDepth": 51003,
+    "ETHGateBboMismatch": 7119,
+    "BTCGateBboMismatch": 4840
   },
   "currentRunValidFrames": {
-    "BTC": 49966,
-    "ETH": 46901
+    "BTC": 50819,
+    "ETH": 47684
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {},
