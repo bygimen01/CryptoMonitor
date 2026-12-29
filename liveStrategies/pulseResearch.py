@@ -122,9 +122,9 @@ def evaluate(histories, parameters, start, end, halfSpread):
     peak = np.maximum.accumulate(np.r_[rules.capital, equity])[1:]
     drawdown = float(np.max(1 - equity / peak) * 100)
     days = (epoch(end) - epoch(start)) / 86400
-    return dict(netPnl=round(cash - rules.capital, 4), returnPct=round((cash / rules.capital - 1) * 100, 4),
+    return dict(netPnl=round(float(cash - rules.capital), 4), returnPct=round(float((cash / rules.capital - 1) * 100), 4),
                 maxDrawdownPct=round(drawdown, 4), trades=len(profits), wins=int(sum(profit > 0 for profit in profits)),
-                tradesPerDay=round(len(profits) / days, 3), feesPaid=round(feesPaid, 4),
+                tradesPerDay=round(len(profits) / days, 3), feesPaid=round(float(feesPaid), 4),
                 meanHoldMinutes=round(totalHoldBars * 5 / len(profits), 2) if profits else None,
                 eligibleSignals=len(events), signalsSkipped=signalsSkipped)
 
@@ -150,8 +150,8 @@ def selectPolicy(histories, failures, start, validation, holdout, end):
             score = min(train['returnPct'], valid['returnPct'], stress['returnPct']) - .20 * max(
                 train['maxDrawdownPct'], valid['maxDrawdownPct'], stress['maxDrawdownPct'])
             evaluations.append(dict(parameters=parameters, universe=universeName, assets=sorted(universe), train=train,
-                                    validation=valid, validationStress=stress, qualified=qualified, active=active,
-                                    score=round(score, 4)))
+                                    validation=valid, validationStress=stress, qualified=bool(qualified), active=bool(active),
+                                    score=round(float(score), 4)))
             print(json.dumps(evaluations[-1]), flush=True)
     chosen = max(evaluations, key=lambda result: (result['qualified'], result['active'], result['score']))
     parameters = chosen['parameters']

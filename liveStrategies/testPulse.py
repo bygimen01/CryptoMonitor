@@ -103,6 +103,14 @@ class PulseTests(unittest.TestCase):
         self.assertEqual(result['wins'], 0)
         json.dumps(result, allow_nan=False)
 
+    def testPolicySelectionJson(self):
+        outcome = dict(netPnl=np.float64(20), returnPct=np.float64(2), maxDrawdownPct=np.float64(1),
+                       trades=100, tradesPerDay=np.float64(1), feesPaid=1.)
+        with patch.object(research, 'evaluate', return_value=outcome), patch.object(rules, 'parameterGrid', return_value=rules.parameterGrid()[:1]):
+            result = research.selectPolicy({'BTC': {}}, {}, '2025-01-01', '2025-07-01', '2026-01-01', '2026-12-01')
+        json.dumps(result, allow_nan=False)
+        self.assertEqual(result['status'], 'validated')
+
     def testNoHistoricalEntryOnWarmup(self):
         configured = dict(policy(), assets=['BTC'])
         state = pulse.newState(configured)
