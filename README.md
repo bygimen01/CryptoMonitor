@@ -1,2 +1,3 @@
-# CryptoMonitor
-Public market data collection and paper trading. No real orders or API keys.
+# Intraday Pulse paper data
+
+Independent simulated account. Policy, state and balance history are created by the paper trading workflow. No real orders.
