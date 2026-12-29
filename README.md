@@ -1,2 +1,3 @@
-# CryptoMonitor
-Public market data collection and paper trading. No real orders or API keys.
+# Selective sweep historical research
+
+Independent research results; no live orders or paper balance mutations.
