@@ -1,9 +1,0 @@
-# Quarterly Selector live paper worker
-
-A separate simulated Binance Spot account starts at 1,000 USDT, uses 300 USDT per position and at most three concurrent positions, without borrowing or actual orders. It checks market prices every minute and uses closed 15-minute candles, a public order book, 0.2% commission and 0.05% extra slippage per side. The selected candidate is fixed for the UTC quarter. Existing positions retain their own exits if the selection changes. The worker does not fill old entry signals.
-
-For each new quarter, the selector uses only preceding candles in the market-data-cache branch, with a limited public REST backfill for the most recent missing five-minute candles. It tests each candidate independently in both preceding 90-day windows, requiring positive net profit, at least three trades and at most 20% drawdown in both; selection is based on the weaker window's net result with five-minute execution delay and 0.15% slippage per side. If the policy cannot be validated, no new positions open, and existing positions remain eligible for their original exit rules.
-
-State and events are committed to the live-selector-data branch: selectorState.json, selectorPolicy.json and selectorBalances/YYYY-MM-DD.jsonl. The scheduled job runs in renewable four-hour blocks; GitHub scheduling or network delays may cause gaps. The next policy is calculated on startup in a new quarter. Between policy expiry and refresh, the worker stays in cash for new signals.
-
-The position-size experiment is separate from the live account. See walk-forward-results/walkForwardResearch/results/riskSummary.csv for the historical comparison from 300 to 450 USDT with unchanged strategy selection and no borrowing. Results are not predictions; larger positions can reduce the number of simultaneous trades.
