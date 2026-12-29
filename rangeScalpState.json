@@ -2,35 +2,20 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 647.0282836421379,
-  "equity": 923.5424834990779,
-  "positions": {
-    "LINK": {
-      "quantity": 36.76,
-      "entryPrice": 7.586751763057672,
-      "entryTotal": 279.44677279961996,
-      "feeRate": 0.002,
-      "openedAt": 1798540256.060285,
-      "signalCandle": 1798539300,
-      "targetPrice": 7.677792784214364,
-      "stopPrice": 7.52605774895321,
-      "maxSeconds": 7200,
-      "lastQuote": 276.51419985694,
-      "lastExitPrice": 7.537223518226334,
-      "lastQuoteAt": "2026-12-29T10:45:16.307380+00:00"
-    }
-  },
-  "closedTrades": 27,
+  "cash": 922.993089873308,
+  "equity": 922.993089873308,
+  "positions": {},
+  "closedTrades": 28,
   "wins": 2,
-  "realizedPnl": -73.52494355824228,
-  "totalFees": 31.583851195086737,
+  "realizedPnl": -77.00691012669222,
+  "totalFees": 32.136886878916734,
   "peakEquity": 1000.0,
-  "maxDrawdown": 0.07645751650092214,
+  "maxDrawdown": 0.07700691012669203,
   "scans": 1367,
   "signals": 154,
   "skipped": 104,
   "observationGaps": 3,
-  "lastObservation": "2026-12-29T10:45:19.932286+00:00",
+  "lastObservation": "2026-12-29T10:48:20.360642+00:00",
   "lastSignalCandles": {
     "ETH": 1798532100,
     "PEPE": 1798455600,
@@ -88,9 +73,9 @@
       "pnl": -3.5887886241999922
     },
     "LINK": {
-      "trades": 3,
+      "trades": 4,
       "wins": 0,
-      "pnl": -11.556158783569856
+      "pnl": -15.03812535201979
     },
     "XRP": {
       "trades": 2,
@@ -492,11 +477,11 @@
   },
   "lastSuccessfulScan": "2026-12-29T10:45:19.931551+00:00",
   "currentRun": {
-    "seconds": 11080.4,
-    "quotes": 402,
+    "seconds": 11260.8,
+    "quotes": 403,
     "scans": 218,
     "entries": 6,
-    "exits": 5
+    "exits": 6
   },
   "lastExitCandles": {
     "NEAR": 1798418700,
@@ -506,7 +491,7 @@
     "ADA": 1798538400,
     "AAVE": 1798540200,
     "SOL": 1798425000,
-    "LINK": 1798461900,
+    "LINK": 1798540200,
     "XRP": 1798497000,
     "SUI": 1798451100,
     "AVAX": 1798451100,
