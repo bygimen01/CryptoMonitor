@@ -2,23 +2,9 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 374.4534308423977,
-  "equity": 932.9909487791979,
+  "cash": 654.3835130237778,
+  "equity": 933.3111466001978,
   "positions": {
-    "ADA": {
-      "quantity": 2270.0,
-      "entryPrice": 0.12360725732378852,
-      "entryTotal": 281.14965107324997,
-      "feeRate": 0.002,
-      "openedAt": 1798532160.5298042,
-      "signalCandle": 1798531200,
-      "targetPrice": 0.125090544411674,
-      "stopPrice": 0.12261839926519821,
-      "maxSeconds": 7200,
-      "lastQuote": 279.90743890868004,
-      "lastExitPrice": 0.12355435051101324,
-      "lastQuoteAt": "2026-12-29T10:15:43.640221+00:00"
-    },
     "DOGE": {
       "quantity": 5966.0,
       "entryPrice": 0.04700762548944016,
@@ -29,22 +15,22 @@
       "targetPrice": 0.04757171699531344,
       "stopPrice": 0.046631564485524635,
       "maxSeconds": 7200,
-      "lastQuote": 278.63007902812006,
-      "lastExitPrice": 0.046796590000000006,
-      "lastQuoteAt": "2026-12-29T10:15:44.078041+00:00"
+      "lastQuote": 278.92763357642,
+      "lastExitPrice": 0.046846565,
+      "lastQuoteAt": "2026-12-29T10:18:48.040672+00:00"
     }
   },
-  "closedTrades": 23,
+  "closedTrades": 24,
   "wins": 2,
-  "realizedPnl": -63.388529427012486,
-  "totalFees": 27.683996924826737,
+  "realizedPnl": -64.60809831888241,
+  "totalFees": 28.244979053446738,
   "peakEquity": 1000.0,
   "maxDrawdown": 0.06727105483346241,
   "scans": 1335,
   "signals": 151,
   "skipped": 104,
   "observationGaps": 3,
-  "lastObservation": "2026-12-29T10:15:46.350198+00:00",
+  "lastObservation": "2026-12-29T10:18:48.040717+00:00",
   "lastSignalCandles": {
     "ETH": 1798532100,
     "PEPE": 1798455600,
@@ -87,9 +73,9 @@
       "pnl": -11.487472232049925
     },
     "ADA": {
-      "trades": 1,
+      "trades": 2,
       "wins": 0,
-      "pnl": -0.8228833969799894
+      "pnl": -2.0424522888499155
     },
     "AAVE": {
       "trades": 5,
@@ -501,18 +487,18 @@
   },
   "lastSuccessfulScan": "2026-12-29T10:15:46.349455+00:00",
   "currentRun": {
-    "seconds": 9306.8,
-    "quotes": 341,
+    "seconds": 9488.5,
+    "quotes": 345,
     "scans": 186,
     "entries": 3,
-    "exits": 1
+    "exits": 2
   },
   "lastExitCandles": {
     "NEAR": 1798418700,
     "INJ": 1798460100,
     "PEPE": 1798454700,
     "LTC": 1798497000,
-    "ADA": 1798421400,
+    "ADA": 1798538400,
     "AAVE": 1798537500,
     "SOL": 1798425000,
     "LINK": 1798461900,
