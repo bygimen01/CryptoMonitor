@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-29T23:58:01.376639+00:00",
+  "lastObservation": "2026-12-30T00:02:02.431720+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 565862,
+      "validFrames": 566700,
       "rawSignals": 2,
       "flowConfirmed": 1,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 550324,
+      "validFrames": 551166,
       "rawSignals": 3,
       "flowConfirmed": 2,
       "costEligible": 0,
@@ -279,27 +279,27 @@
     }
   },
   "runs": 9,
-  "runSeconds": 13062.5,
+  "runSeconds": 13303.6,
   "currentRunFeedMessages": {
-    "BTCStaleGateDepth": 556,
-    "ETHStaleGateDepth": 494,
-    "binanceTrades": 227507,
-    "binanceBook": 242206,
-    "bybitBook": 509723,
-    "gateBbo": 621557,
-    "gateDepth": 260723,
-    "gateTrades": 133309,
-    "gateMarks": 19263,
-    "BTCSynchronizedDepth": 49973,
-    "ETHSynchronizedDepth": 48348,
-    "bybitTrades": 309048,
-    "ETHGateBboMismatch": 3199,
-    "BTCGateBboMismatch": 1512,
+    "BTCStaleGateDepth": 558,
+    "ETHStaleGateDepth": 501,
+    "binanceTrades": 230267,
+    "binanceBook": 246604,
+    "bybitBook": 518427,
+    "gateBbo": 631746,
+    "gateDepth": 265539,
+    "gateTrades": 134973,
+    "gateMarks": 19569,
+    "BTCSynchronizedDepth": 50916,
+    "ETHSynchronizedDepth": 49254,
+    "bybitTrades": 312448,
+    "ETHGateBboMismatch": 3246,
+    "BTCGateBboMismatch": 1527,
     "BTCStaleReference": 1
   },
   "currentRunValidFrames": {
-    "BTC": 47066,
-    "ETH": 46033
+    "BTC": 47904,
+    "ETH": 46875
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {},
@@ -308,13 +308,13 @@
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798588800
+      "fundingNext": 1798617600
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798588800
+      "fundingNext": 1798617600
     }
   }
 }
