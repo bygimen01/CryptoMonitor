@@ -1,0 +1,22 @@
+# Paper trading comparison
+
+All balances are virtual USDT. No real orders.
+
+| Metric | Intraday Pulse 5m | Intraday Selective Sweep 5m |
+|---|---:|---:|
+| Snapshot UTC | 2026-12-30T08:25:44.643000+00:00 | 2026-12-30T08:26:10.409000+00:00 |
+| Equity (executable estimate) | n/a | 1000.00 |
+| Indicative equity (best bid, not executable) | 978.04 | 1000.00 |
+| Realized PnL since start | -19.86 | 0.00 |
+| Fees since start | 16.76 | 0.00 |
+| Closed trades | 19.00 | 0.00 |
+| Wins | 5.00 | 0.00 |
+| Free balance | 180.14 | 1000.00 |
+| Open positions | 4.00 | 0.00 |
+| Max drawdown % | 3.21 | 0.00 |
+
+## Matched-period comparison
+
+Waiting for first baseline snapshot after candidate start
+
+Indicative equity uses best bid without depth; not executable valuation. Actual equity remains null when full liquidation is not confirmed.
