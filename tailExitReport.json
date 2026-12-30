@@ -1,0 +1,2510 @@
+{
+  "schemaVersion": 1,
+  "mode": "researchOnly",
+  "strategy": "Tail Exit and Exposure Control",
+  "createdAt": "2026-12-30T17:48:49.339930+00:00",
+  "capital": 1000.0,
+  "feePerSide": 0.002,
+  "scenarios": {
+    "normal": {
+      "delayMinutes": 0,
+      "combinedSlippageAndHalfSpread": 0.001
+    },
+    "stress": {
+      "delayMinutes": 5,
+      "combinedSlippageAndHalfSpread": 0.003
+    }
+  },
+  "periods": {
+    "train": [
+      "2025-01-01",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective2026": [
+      "2026-01-01",
+      "2026-12-27"
+    ]
+  },
+  "assets": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ARB",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BNB",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "INJ",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "OP",
+    "PEPE",
+    "SOL",
+    "SUI",
+    "TRX",
+    "UNI",
+    "WIF",
+    "XRP"
+  ],
+  "configurations": 15,
+  "qualifiedCount": 1,
+  "selection": "Ranked only on the two 2025 halves, normal and stress; 2026 is reused and retrospective.",
+  "baseline": {
+    "parameters": {
+      "name": "baseline400",
+      "budget": 400.0,
+      "maxPositions": 2,
+      "target": 0.02,
+      "holdBars": 96,
+      "stop": 0.0,
+      "lowStop": false,
+      "stallBars": 0,
+      "trail": 0.0,
+      "depth": 12
+    },
+    "train": {
+      "normal": {
+        "endingEquity": 1021.380229,
+        "netPnl": 21.380229,
+        "returnPct": 2.138023,
+        "maxDrawdownPct": 27.859102,
+        "trades": 39,
+        "wins": 30,
+        "winRatePct": 76.9231,
+        "profitFactor": 1.103891,
+        "feesPaid": 62.443096,
+        "netWithoutBestEntryDay": -8.430218,
+        "bestEntryDayPnl": 29.810448,
+        "entryDays": 27,
+        "skipped": 204,
+        "reasons": {
+          "target": 29,
+          "timeout": 10
+        }
+      },
+      "stress": {
+        "endingEquity": 1003.575619,
+        "netPnl": 3.575619,
+        "returnPct": 0.357562,
+        "maxDrawdownPct": 23.531273,
+        "trades": 30,
+        "wins": 24,
+        "winRatePct": 80.0,
+        "profitFactor": 1.02582,
+        "feesPaid": 48.007358,
+        "netWithoutBestEntryDay": -17.372174,
+        "bestEntryDayPnl": 20.947794,
+        "entryDays": 19,
+        "skipped": 213,
+        "reasons": {
+          "target": 23,
+          "timeout": 7
+        }
+      }
+    },
+    "validation": {
+      "normal": {
+        "endingEquity": 1172.913947,
+        "netPnl": 172.913947,
+        "returnPct": 17.291395,
+        "maxDrawdownPct": 11.870419,
+        "trades": 27,
+        "wins": 22,
+        "winRatePct": 81.4815,
+        "profitFactor": 2.680191,
+        "feesPaid": 43.546694,
+        "netWithoutBestEntryDay": 50.033784,
+        "bestEntryDayPnl": 122.880163,
+        "entryDays": 13,
+        "skipped": 77,
+        "reasons": {
+          "target": 22,
+          "timeout": 5
+        }
+      },
+      "stress": {
+        "endingEquity": 1144.307741,
+        "netPnl": 144.307741,
+        "returnPct": 14.430774,
+        "maxDrawdownPct": 6.72635,
+        "trades": 24,
+        "wins": 19,
+        "winRatePct": 79.1667,
+        "profitFactor": 3.154163,
+        "feesPaid": 38.689347,
+        "netWithoutBestEntryDay": 32.355065,
+        "bestEntryDayPnl": 111.952676,
+        "entryDays": 11,
+        "skipped": 80,
+        "reasons": {
+          "target": 20,
+          "timeout": 4
+        }
+      }
+    },
+    "rank": {
+      "qualified": false,
+      "minimumTrades": 24,
+      "maximumDrawdownPct": 27.859102,
+      "weakestNet": 3.575619,
+      "weakestNetWithoutBestEntryDay": -17.372174,
+      "score": -45.231276
+    },
+    "retrospective2026": {
+      "normal": {
+        "endingEquity": 1165.453868,
+        "netPnl": 165.453868,
+        "returnPct": 16.545387,
+        "maxDrawdownPct": 13.149926,
+        "trades": 28,
+        "wins": 25,
+        "winRatePct": 89.2857,
+        "profitFactor": 5.154111,
+        "feesPaid": 45.13175,
+        "netWithoutBestEntryDay": 139.454409,
+        "bestEntryDayPnl": 25.999459,
+        "entryDays": 17,
+        "skipped": 133,
+        "reasons": {
+          "target": 25,
+          "timeout": 3
+        }
+      },
+      "stress": {
+        "endingEquity": 1076.259369,
+        "netPnl": 76.259369,
+        "returnPct": 7.625937,
+        "maxDrawdownPct": 13.316313,
+        "trades": 21,
+        "wins": 18,
+        "winRatePct": 85.7143,
+        "profitFactor": 2.960076,
+        "feesPaid": 33.752959,
+        "netWithoutBestEntryDay": 59.83405,
+        "bestEntryDayPnl": 16.425319,
+        "entryDays": 12,
+        "skipped": 140,
+        "reasons": {
+          "target": 18,
+          "timeout": 3
+        }
+      }
+    }
+  },
+  "selected": {
+    "parameters": {
+      "name": "deeper14",
+      "budget": 400.0,
+      "maxPositions": 2,
+      "target": 0.02,
+      "holdBars": 96,
+      "stop": 0.0,
+      "lowStop": false,
+      "stallBars": 0,
+      "trail": 0.0,
+      "depth": 14
+    },
+    "train": {
+      "normal": {
+        "endingEquity": 1217.842763,
+        "netPnl": 217.842763,
+        "returnPct": 21.784276,
+        "maxDrawdownPct": 17.322107,
+        "trades": 27,
+        "wins": 26,
+        "winRatePct": 96.2963,
+        "profitFactor": 113.107358,
+        "feesPaid": 43.636731,
+        "netWithoutBestEntryDay": 188.032315,
+        "bestEntryDayPnl": 29.810448,
+        "entryDays": 14,
+        "skipped": 112,
+        "reasons": {
+          "target": 26,
+          "timeout": 1
+        }
+      },
+      "stress": {
+        "endingEquity": 1107.969731,
+        "netPnl": 107.969731,
+        "returnPct": 10.796973,
+        "maxDrawdownPct": 14.703964,
+        "trades": 16,
+        "wins": 16,
+        "winRatePct": 100.0,
+        "profitFactor": null,
+        "feesPaid": 25.816475,
+        "netWithoutBestEntryDay": 88.676365,
+        "bestEntryDayPnl": 19.293366,
+        "entryDays": 11,
+        "skipped": 123,
+        "reasons": {
+          "target": 16
+        }
+      }
+    },
+    "validation": {
+      "normal": {
+        "endingEquity": 1136.466385,
+        "netPnl": 136.466385,
+        "returnPct": 13.646639,
+        "maxDrawdownPct": 11.704665,
+        "trades": 14,
+        "wins": 12,
+        "winRatePct": 85.7143,
+        "profitFactor": 3.209186,
+        "feesPaid": 22.673569,
+        "netWithoutBestEntryDay": 13.586222,
+        "bestEntryDayPnl": 122.880163,
+        "entryDays": 5,
+        "skipped": 64,
+        "reasons": {
+          "target": 12,
+          "timeout": 2
+        }
+      },
+      "stress": {
+        "endingEquity": 1147.11148,
+        "netPnl": 147.11148,
+        "returnPct": 14.711148,
+        "maxDrawdownPct": 6.605046,
+        "trades": 16,
+        "wins": 14,
+        "winRatePct": 87.5,
+        "profitFactor": 5.372689,
+        "feesPaid": 25.894915,
+        "netWithoutBestEntryDay": 35.158804,
+        "bestEntryDayPnl": 111.952676,
+        "entryDays": 6,
+        "skipped": 62,
+        "reasons": {
+          "target": 15,
+          "timeout": 1
+        }
+      }
+    },
+    "rank": {
+      "qualified": true,
+      "minimumTrades": 14,
+      "maximumDrawdownPct": 17.322107,
+      "weakestNet": 107.969731,
+      "weakestNetWithoutBestEntryDay": 13.586222,
+      "score": -3.735885
+    },
+    "retrospective2026": {
+      "normal": {
+        "endingEquity": 1109.611101,
+        "netPnl": 109.611101,
+        "returnPct": 10.96111,
+        "maxDrawdownPct": 9.485569,
+        "trades": 19,
+        "wins": 17,
+        "winRatePct": 89.4737,
+        "profitFactor": 6.10563,
+        "feesPaid": 30.619783,
+        "netWithoutBestEntryDay": 93.323556,
+        "bestEntryDayPnl": 16.287545,
+        "entryDays": 12,
+        "skipped": 82,
+        "reasons": {
+          "target": 17,
+          "timeout": 2
+        }
+      },
+      "stress": {
+        "endingEquity": 1078.79809,
+        "netPnl": 78.79809,
+        "returnPct": 7.879809,
+        "maxDrawdownPct": 7.199396,
+        "trades": 16,
+        "wins": 15,
+        "winRatePct": 93.75,
+        "profitFactor": 7.670381,
+        "feesPaid": 25.758014,
+        "netWithoutBestEntryDay": 63.159393,
+        "bestEntryDayPnl": 15.638697,
+        "entryDays": 10,
+        "skipped": 85,
+        "reasons": {
+          "target": 15,
+          "timeout": 1
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "parameters": {
+        "name": "deeper14",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 14
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1217.842763,
+          "netPnl": 217.842763,
+          "returnPct": 21.784276,
+          "maxDrawdownPct": 17.322107,
+          "trades": 27,
+          "wins": 26,
+          "winRatePct": 96.2963,
+          "profitFactor": 113.107358,
+          "feesPaid": 43.636731,
+          "netWithoutBestEntryDay": 188.032315,
+          "bestEntryDayPnl": 29.810448,
+          "entryDays": 14,
+          "skipped": 112,
+          "reasons": {
+            "target": 26,
+            "timeout": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1107.969731,
+          "netPnl": 107.969731,
+          "returnPct": 10.796973,
+          "maxDrawdownPct": 14.703964,
+          "trades": 16,
+          "wins": 16,
+          "winRatePct": 100.0,
+          "profitFactor": null,
+          "feesPaid": 25.816475,
+          "netWithoutBestEntryDay": 88.676365,
+          "bestEntryDayPnl": 19.293366,
+          "entryDays": 11,
+          "skipped": 123,
+          "reasons": {
+            "target": 16
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1136.466385,
+          "netPnl": 136.466385,
+          "returnPct": 13.646639,
+          "maxDrawdownPct": 11.704665,
+          "trades": 14,
+          "wins": 12,
+          "winRatePct": 85.7143,
+          "profitFactor": 3.209186,
+          "feesPaid": 22.673569,
+          "netWithoutBestEntryDay": 13.586222,
+          "bestEntryDayPnl": 122.880163,
+          "entryDays": 5,
+          "skipped": 64,
+          "reasons": {
+            "target": 12,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1147.11148,
+          "netPnl": 147.11148,
+          "returnPct": 14.711148,
+          "maxDrawdownPct": 6.605046,
+          "trades": 16,
+          "wins": 14,
+          "winRatePct": 87.5,
+          "profitFactor": 5.372689,
+          "feesPaid": 25.894915,
+          "netWithoutBestEntryDay": 35.158804,
+          "bestEntryDayPnl": 111.952676,
+          "entryDays": 6,
+          "skipped": 62,
+          "reasons": {
+            "target": 15,
+            "timeout": 1
+          }
+        }
+      },
+      "rank": {
+        "qualified": true,
+        "minimumTrades": 14,
+        "maximumDrawdownPct": 17.322107,
+        "weakestNet": 107.969731,
+        "weakestNetWithoutBestEntryDay": 13.586222,
+        "score": -3.735885
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1109.611101,
+          "netPnl": 109.611101,
+          "returnPct": 10.96111,
+          "maxDrawdownPct": 9.485569,
+          "trades": 19,
+          "wins": 17,
+          "winRatePct": 89.4737,
+          "profitFactor": 6.10563,
+          "feesPaid": 30.619783,
+          "netWithoutBestEntryDay": 93.323556,
+          "bestEntryDayPnl": 16.287545,
+          "entryDays": 12,
+          "skipped": 82,
+          "reasons": {
+            "target": 17,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1078.79809,
+          "netPnl": 78.79809,
+          "returnPct": 7.879809,
+          "maxDrawdownPct": 7.199396,
+          "trades": 16,
+          "wins": 15,
+          "winRatePct": 93.75,
+          "profitFactor": 7.670381,
+          "feesPaid": 25.758014,
+          "netWithoutBestEntryDay": 63.159393,
+          "bestEntryDayPnl": 15.638697,
+          "entryDays": 10,
+          "skipped": 85,
+          "reasons": {
+            "target": 15,
+            "timeout": 1
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "baseline300",
+        "budget": 300.0,
+        "maxPositions": 3,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1086.89468,
+          "netPnl": 86.89468,
+          "returnPct": 8.689468,
+          "maxDrawdownPct": 27.491996,
+          "trades": 52,
+          "wins": 43,
+          "winRatePct": 82.6923,
+          "profitFactor": 1.562988,
+          "feesPaid": 62.574387,
+          "netWithoutBestEntryDay": 60.355397,
+          "bestEntryDayPnl": 26.539283,
+          "entryDays": 27,
+          "skipped": 191,
+          "reasons": {
+            "target": 40,
+            "timeout": 12
+          }
+        },
+        "stress": {
+          "endingEquity": 1040.68705,
+          "netPnl": 40.68705,
+          "returnPct": 4.068705,
+          "maxDrawdownPct": 24.508593,
+          "trades": 42,
+          "wins": 35,
+          "winRatePct": 83.3333,
+          "profitFactor": 1.346561,
+          "feesPaid": 50.481739,
+          "netWithoutBestEntryDay": 13.929071,
+          "bestEntryDayPnl": 26.757979,
+          "entryDays": 19,
+          "skipped": 201,
+          "reasons": {
+            "target": 34,
+            "timeout": 8
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1217.906716,
+          "netPnl": 217.906716,
+          "returnPct": 21.790672,
+          "maxDrawdownPct": 9.735059,
+          "trades": 38,
+          "wins": 31,
+          "winRatePct": 81.5789,
+          "profitFactor": 3.308793,
+          "feesPaid": 46.036869,
+          "netWithoutBestEntryDay": 47.144673,
+          "bestEntryDayPnl": 170.762044,
+          "entryDays": 14,
+          "skipped": 66,
+          "reasons": {
+            "target": 31,
+            "timeout": 7
+          }
+        },
+        "stress": {
+          "endingEquity": 1081.165167,
+          "netPnl": 81.165167,
+          "returnPct": 8.116517,
+          "maxDrawdownPct": 8.236053,
+          "trades": 31,
+          "wins": 24,
+          "winRatePct": 77.4194,
+          "profitFactor": 1.825726,
+          "feesPaid": 37.362804,
+          "netWithoutBestEntryDay": 38.909968,
+          "bestEntryDayPnl": 42.255198,
+          "entryDays": 11,
+          "skipped": 73,
+          "reasons": {
+            "target": 26,
+            "timeout": 5
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 31,
+        "maximumDrawdownPct": 27.491996,
+        "weakestNet": 40.68705,
+        "weakestNetWithoutBestEntryDay": 13.929071,
+        "score": -13.562925
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1170.503243,
+          "netPnl": 170.503243,
+          "returnPct": 17.050324,
+          "maxDrawdownPct": 15.608635,
+          "trades": 39,
+          "wins": 35,
+          "winRatePct": 89.7436,
+          "profitFactor": 5.105482,
+          "feesPaid": 47.141877,
+          "netWithoutBestEntryDay": 144.990005,
+          "bestEntryDayPnl": 25.513238,
+          "entryDays": 18,
+          "skipped": 122,
+          "reasons": {
+            "target": 35,
+            "timeout": 4
+          }
+        },
+        "stress": {
+          "endingEquity": 1068.016535,
+          "netPnl": 68.016535,
+          "returnPct": 6.801653,
+          "maxDrawdownPct": 15.395145,
+          "trades": 27,
+          "wins": 23,
+          "winRatePct": 85.1852,
+          "profitFactor": 2.559498,
+          "feesPaid": 32.536435,
+          "netWithoutBestEntryDay": 52.340653,
+          "bestEntryDayPnl": 15.675881,
+          "entryDays": 12,
+          "skipped": 134,
+          "reasons": {
+            "target": 23,
+            "timeout": 4
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "limited200",
+        "budget": 200.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1010.690115,
+          "netPnl": 10.690115,
+          "returnPct": 1.069011,
+          "maxDrawdownPct": 14.362888,
+          "trades": 39,
+          "wins": 30,
+          "winRatePct": 76.9231,
+          "profitFactor": 1.103891,
+          "feesPaid": 31.221548,
+          "netWithoutBestEntryDay": -4.215109,
+          "bestEntryDayPnl": 14.905224,
+          "entryDays": 27,
+          "skipped": 204,
+          "reasons": {
+            "target": 29,
+            "timeout": 10
+          }
+        },
+        "stress": {
+          "endingEquity": 1001.78781,
+          "netPnl": 1.78781,
+          "returnPct": 0.178781,
+          "maxDrawdownPct": 12.036859,
+          "trades": 30,
+          "wins": 24,
+          "winRatePct": 80.0,
+          "profitFactor": 1.02582,
+          "feesPaid": 24.003679,
+          "netWithoutBestEntryDay": -8.686087,
+          "bestEntryDayPnl": 10.473897,
+          "entryDays": 19,
+          "skipped": 213,
+          "reasons": {
+            "target": 23,
+            "timeout": 7
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1086.456973,
+          "netPnl": 86.456973,
+          "returnPct": 8.645697,
+          "maxDrawdownPct": 6.505814,
+          "trades": 27,
+          "wins": 22,
+          "winRatePct": 81.4815,
+          "profitFactor": 2.680191,
+          "feesPaid": 21.773347,
+          "netWithoutBestEntryDay": 25.016892,
+          "bestEntryDayPnl": 61.440081,
+          "entryDays": 13,
+          "skipped": 77,
+          "reasons": {
+            "target": 22,
+            "timeout": 5
+          }
+        },
+        "stress": {
+          "endingEquity": 1072.153871,
+          "netPnl": 72.153871,
+          "returnPct": 7.215387,
+          "maxDrawdownPct": 3.545279,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.154163,
+          "feesPaid": 19.344674,
+          "netWithoutBestEntryDay": 16.177532,
+          "bestEntryDayPnl": 55.976338,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "timeout": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 14.362888,
+        "weakestNet": 1.78781,
+        "weakestNetWithoutBestEntryDay": -8.686087,
+        "score": -23.048975
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1082.726934,
+          "netPnl": 82.726934,
+          "returnPct": 8.272693,
+          "maxDrawdownPct": 6.711204,
+          "trades": 28,
+          "wins": 25,
+          "winRatePct": 89.2857,
+          "profitFactor": 5.154111,
+          "feesPaid": 22.565875,
+          "netWithoutBestEntryDay": 69.727205,
+          "bestEntryDayPnl": 12.999729,
+          "entryDays": 17,
+          "skipped": 133,
+          "reasons": {
+            "target": 25,
+            "timeout": 3
+          }
+        },
+        "stress": {
+          "endingEquity": 1038.129685,
+          "netPnl": 38.129685,
+          "returnPct": 3.812968,
+          "maxDrawdownPct": 6.740594,
+          "trades": 21,
+          "wins": 18,
+          "winRatePct": 85.7143,
+          "profitFactor": 2.960076,
+          "feesPaid": 16.876479,
+          "netWithoutBestEntryDay": 29.917025,
+          "bestEntryDayPnl": 8.21266,
+          "entryDays": 12,
+          "skipped": 140,
+          "reasons": {
+            "target": 18,
+            "timeout": 3
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "baseline400",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1021.380229,
+          "netPnl": 21.380229,
+          "returnPct": 2.138023,
+          "maxDrawdownPct": 27.859102,
+          "trades": 39,
+          "wins": 30,
+          "winRatePct": 76.9231,
+          "profitFactor": 1.103891,
+          "feesPaid": 62.443096,
+          "netWithoutBestEntryDay": -8.430218,
+          "bestEntryDayPnl": 29.810448,
+          "entryDays": 27,
+          "skipped": 204,
+          "reasons": {
+            "target": 29,
+            "timeout": 10
+          }
+        },
+        "stress": {
+          "endingEquity": 1003.575619,
+          "netPnl": 3.575619,
+          "returnPct": 0.357562,
+          "maxDrawdownPct": 23.531273,
+          "trades": 30,
+          "wins": 24,
+          "winRatePct": 80.0,
+          "profitFactor": 1.02582,
+          "feesPaid": 48.007358,
+          "netWithoutBestEntryDay": -17.372174,
+          "bestEntryDayPnl": 20.947794,
+          "entryDays": 19,
+          "skipped": 213,
+          "reasons": {
+            "target": 23,
+            "timeout": 7
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1172.913947,
+          "netPnl": 172.913947,
+          "returnPct": 17.291395,
+          "maxDrawdownPct": 11.870419,
+          "trades": 27,
+          "wins": 22,
+          "winRatePct": 81.4815,
+          "profitFactor": 2.680191,
+          "feesPaid": 43.546694,
+          "netWithoutBestEntryDay": 50.033784,
+          "bestEntryDayPnl": 122.880163,
+          "entryDays": 13,
+          "skipped": 77,
+          "reasons": {
+            "target": 22,
+            "timeout": 5
+          }
+        },
+        "stress": {
+          "endingEquity": 1144.307741,
+          "netPnl": 144.307741,
+          "returnPct": 14.430774,
+          "maxDrawdownPct": 6.72635,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.154163,
+          "feesPaid": 38.689347,
+          "netWithoutBestEntryDay": 32.355065,
+          "bestEntryDayPnl": 111.952676,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "timeout": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 27.859102,
+        "weakestNet": 3.575619,
+        "weakestNetWithoutBestEntryDay": -17.372174,
+        "score": -45.231276
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1165.453868,
+          "netPnl": 165.453868,
+          "returnPct": 16.545387,
+          "maxDrawdownPct": 13.149926,
+          "trades": 28,
+          "wins": 25,
+          "winRatePct": 89.2857,
+          "profitFactor": 5.154111,
+          "feesPaid": 45.13175,
+          "netWithoutBestEntryDay": 139.454409,
+          "bestEntryDayPnl": 25.999459,
+          "entryDays": 17,
+          "skipped": 133,
+          "reasons": {
+            "target": 25,
+            "timeout": 3
+          }
+        },
+        "stress": {
+          "endingEquity": 1076.259369,
+          "netPnl": 76.259369,
+          "returnPct": 7.625937,
+          "maxDrawdownPct": 13.316313,
+          "trades": 21,
+          "wins": 18,
+          "winRatePct": 85.7143,
+          "profitFactor": 2.960076,
+          "feesPaid": 33.752959,
+          "netWithoutBestEntryDay": 59.83405,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 12,
+          "skipped": 140,
+          "reasons": {
+            "target": 18,
+            "timeout": 3
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "target35",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.035,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1107.375388,
+          "netPnl": 107.375388,
+          "returnPct": 10.737539,
+          "maxDrawdownPct": 27.174449,
+          "trades": 38,
+          "wins": 26,
+          "winRatePct": 68.4211,
+          "profitFactor": 1.462649,
+          "feesPaid": 61.015424,
+          "netWithoutBestEntryDay": 67.941415,
+          "bestEntryDayPnl": 39.433974,
+          "entryDays": 26,
+          "skipped": 205,
+          "reasons": {
+            "target": 24,
+            "timeout": 14
+          }
+        },
+        "stress": {
+          "endingEquity": 1139.873259,
+          "netPnl": 139.873259,
+          "returnPct": 13.987326,
+          "maxDrawdownPct": 22.199968,
+          "trades": 30,
+          "wins": 23,
+          "winRatePct": 76.6667,
+          "profitFactor": 1.998316,
+          "feesPaid": 48.280499,
+          "netWithoutBestEntryDay": 100.535126,
+          "bestEntryDayPnl": 39.338133,
+          "entryDays": 19,
+          "skipped": 213,
+          "reasons": {
+            "target": 21,
+            "timeout": 9
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1084.348732,
+          "netPnl": 84.348732,
+          "returnPct": 8.434873,
+          "maxDrawdownPct": 13.982195,
+          "trades": 25,
+          "wins": 15,
+          "winRatePct": 60.0,
+          "profitFactor": 1.432029,
+          "feesPaid": 40.169196,
+          "netWithoutBestEntryDay": -20.795204,
+          "bestEntryDayPnl": 105.143936,
+          "entryDays": 13,
+          "skipped": 79,
+          "reasons": {
+            "timeout": 12,
+            "target": 13
+          }
+        },
+        "stress": {
+          "endingEquity": 1111.720109,
+          "netPnl": 111.720109,
+          "returnPct": 11.172011,
+          "maxDrawdownPct": 6.818769,
+          "trades": 23,
+          "wins": 14,
+          "winRatePct": 60.8696,
+          "profitFactor": 1.944267,
+          "feesPaid": 37.024035,
+          "netWithoutBestEntryDay": 7.122709,
+          "bestEntryDayPnl": 104.597401,
+          "entryDays": 11,
+          "skipped": 81,
+          "reasons": {
+            "timeout": 8,
+            "target": 15
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 23,
+        "maximumDrawdownPct": 27.174449,
+        "weakestNet": 84.348732,
+        "weakestNetWithoutBestEntryDay": -20.795204,
+        "score": -47.969653
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1018.698669,
+          "netPnl": 18.698669,
+          "returnPct": 1.869867,
+          "maxDrawdownPct": 14.669255,
+          "trades": 25,
+          "wins": 16,
+          "winRatePct": 64.0,
+          "profitFactor": 1.107217,
+          "feesPaid": 40.037632,
+          "netWithoutBestEntryDay": -9.454241,
+          "bestEntryDayPnl": 28.15291,
+          "entryDays": 17,
+          "skipped": 136,
+          "reasons": {
+            "target": 13,
+            "timeout": 12
+          }
+        },
+        "stress": {
+          "endingEquity": 1044.776636,
+          "netPnl": 44.776636,
+          "returnPct": 4.477664,
+          "maxDrawdownPct": 14.679461,
+          "trades": 19,
+          "wins": 12,
+          "winRatePct": 63.1579,
+          "profitFactor": 1.433118,
+          "feesPaid": 30.489854,
+          "netWithoutBestEntryDay": 21.305226,
+          "bestEntryDayPnl": 23.47141,
+          "entryDays": 11,
+          "skipped": 142,
+          "reasons": {
+            "target": 11,
+            "timeout": 8
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "trailAfter2",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.04,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.01,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1006.785596,
+          "netPnl": 6.785596,
+          "returnPct": 0.67856,
+          "maxDrawdownPct": 27.496639,
+          "trades": 39,
+          "wins": 29,
+          "winRatePct": 74.359,
+          "profitFactor": 1.032903,
+          "feesPaid": 62.413848,
+          "netWithoutBestEntryDay": -23.796322,
+          "bestEntryDayPnl": 30.581918,
+          "entryDays": 27,
+          "skipped": 204,
+          "reasons": {
+            "target": 9,
+            "trail": 20,
+            "timeout": 10
+          }
+        },
+        "stress": {
+          "endingEquity": 1005.916078,
+          "netPnl": 5.916078,
+          "returnPct": 0.591608,
+          "maxDrawdownPct": 23.050691,
+          "trades": 30,
+          "wins": 22,
+          "winRatePct": 73.3333,
+          "profitFactor": 1.042431,
+          "feesPaid": 48.012048,
+          "netWithoutBestEntryDay": -20.63024,
+          "bestEntryDayPnl": 26.546319,
+          "entryDays": 19,
+          "skipped": 213,
+          "reasons": {
+            "target": 6,
+            "trail": 16,
+            "timeout": 8
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1101.097643,
+          "netPnl": 101.097643,
+          "returnPct": 10.109764,
+          "maxDrawdownPct": 14.439096,
+          "trades": 29,
+          "wins": 21,
+          "winRatePct": 72.4138,
+          "profitFactor": 1.687385,
+          "feesPaid": 46.602786,
+          "netWithoutBestEntryDay": -15.37628,
+          "bestEntryDayPnl": 116.473923,
+          "entryDays": 14,
+          "skipped": 75,
+          "reasons": {
+            "trail": 17,
+            "timeout": 5,
+            "target": 7
+          }
+        },
+        "stress": {
+          "endingEquity": 1110.09755,
+          "netPnl": 110.09755,
+          "returnPct": 11.009755,
+          "maxDrawdownPct": 6.716399,
+          "trades": 23,
+          "wins": 15,
+          "winRatePct": 65.2174,
+          "profitFactor": 2.197935,
+          "feesPaid": 37.020784,
+          "netWithoutBestEntryDay": 18.563075,
+          "bestEntryDayPnl": 91.534475,
+          "entryDays": 11,
+          "skipped": 81,
+          "reasons": {
+            "trail": 10,
+            "timeout": 4,
+            "target": 9
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 23,
+        "maximumDrawdownPct": 27.496639,
+        "weakestNet": 5.916078,
+        "weakestNetWithoutBestEntryDay": -23.796322,
+        "score": -51.292961
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1097.695964,
+          "netPnl": 97.695964,
+          "returnPct": 9.769596,
+          "maxDrawdownPct": 13.693324,
+          "trades": 28,
+          "wins": 21,
+          "winRatePct": 75.0,
+          "profitFactor": 3.155721,
+          "feesPaid": 44.995963,
+          "netWithoutBestEntryDay": 78.317583,
+          "bestEntryDayPnl": 19.378381,
+          "entryDays": 18,
+          "skipped": 133,
+          "reasons": {
+            "trail": 19,
+            "target": 7,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1061.231834,
+          "netPnl": 61.231834,
+          "returnPct": 6.123183,
+          "maxDrawdownPct": 13.762043,
+          "trades": 21,
+          "wins": 13,
+          "winRatePct": 61.9048,
+          "profitFactor": 2.268439,
+          "feesPaid": 33.722843,
+          "netWithoutBestEntryDay": 34.2873,
+          "bestEntryDayPnl": 26.944534,
+          "entryDays": 12,
+          "skipped": 140,
+          "reasons": {
+            "trail": 12,
+            "target": 6,
+            "timeout": 3
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "single400",
+        "budget": 400.0,
+        "maxPositions": 1,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 961.216984,
+          "netPnl": -38.783016,
+          "returnPct": -3.878302,
+          "maxDrawdownPct": 18.134145,
+          "trades": 26,
+          "wins": 19,
+          "winRatePct": 73.0769,
+          "profitFactor": 0.788194,
+          "feesPaid": 41.522445,
+          "netWithoutBestEntryDay": -57.320145,
+          "bestEntryDayPnl": 18.537129,
+          "entryDays": 25,
+          "skipped": 217,
+          "reasons": {
+            "target": 18,
+            "timeout": 8
+          }
+        },
+        "stress": {
+          "endingEquity": 965.540623,
+          "netPnl": -34.459377,
+          "returnPct": -3.445938,
+          "maxDrawdownPct": 13.41801,
+          "trades": 20,
+          "wins": 15,
+          "winRatePct": 75.0,
+          "profitFactor": 0.721786,
+          "feesPaid": 31.931071,
+          "netWithoutBestEntryDay": -53.429738,
+          "bestEntryDayPnl": 18.97036,
+          "entryDays": 18,
+          "skipped": 223,
+          "reasons": {
+            "target": 15,
+            "timeout": 5
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1056.060924,
+          "netPnl": 56.060924,
+          "returnPct": 5.606092,
+          "maxDrawdownPct": 11.518525,
+          "trades": 18,
+          "wins": 14,
+          "winRatePct": 77.7778,
+          "profitFactor": 1.678251,
+          "feesPaid": 28.912462,
+          "netWithoutBestEntryDay": 41.68371,
+          "bestEntryDayPnl": 14.377214,
+          "entryDays": 13,
+          "skipped": 86,
+          "reasons": {
+            "target": 14,
+            "timeout": 4
+          }
+        },
+        "stress": {
+          "endingEquity": 1120.924477,
+          "netPnl": 120.924477,
+          "returnPct": 12.092448,
+          "maxDrawdownPct": 4.079204,
+          "trades": 15,
+          "wins": 13,
+          "winRatePct": 86.6667,
+          "profitFactor": 8.200121,
+          "feesPaid": 24.24243,
+          "netWithoutBestEntryDay": 25.369525,
+          "bestEntryDayPnl": 95.554952,
+          "entryDays": 11,
+          "skipped": 89,
+          "reasons": {
+            "target": 13,
+            "timeout": 2
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 15,
+        "maximumDrawdownPct": 18.134145,
+        "weakestNet": -38.783016,
+        "weakestNetWithoutBestEntryDay": -57.320145,
+        "score": -75.45429
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1088.957348,
+          "netPnl": 88.957348,
+          "returnPct": 8.895735,
+          "maxDrawdownPct": 7.898245,
+          "trades": 17,
+          "wins": 15,
+          "winRatePct": 88.2353,
+          "profitFactor": 3.327296,
+          "feesPaid": 27.37838,
+          "netWithoutBestEntryDay": 71.475357,
+          "bestEntryDayPnl": 17.481991,
+          "entryDays": 17,
+          "skipped": 144,
+          "reasons": {
+            "target": 15,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1075.069856,
+          "netPnl": 75.069856,
+          "returnPct": 7.506986,
+          "maxDrawdownPct": 5.778943,
+          "trades": 13,
+          "wins": 12,
+          "winRatePct": 92.3077,
+          "profitFactor": 7.578102,
+          "feesPaid": 20.950524,
+          "netWithoutBestEntryDay": 58.644536,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 12,
+          "skipped": 148,
+          "reasons": {
+            "target": 12,
+            "timeout": 1
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "singleProtected",
+        "budget": 400.0,
+        "maxPositions": 1,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": true,
+        "stallBars": 24,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 842.117757,
+          "netPnl": -157.882243,
+          "returnPct": -15.788224,
+          "maxDrawdownPct": 24.503338,
+          "trades": 51,
+          "wins": 27,
+          "winRatePct": 52.9412,
+          "profitFactor": 0.593218,
+          "feesPaid": 81.283929,
+          "netWithoutBestEntryDay": -171.826607,
+          "bestEntryDayPnl": 13.944364,
+          "entryDays": 30,
+          "skipped": 192,
+          "reasons": {
+            "target": 27,
+            "signalLow": 23,
+            "stall": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 892.442828,
+          "netPnl": -107.557172,
+          "returnPct": -10.755717,
+          "maxDrawdownPct": 14.568874,
+          "trades": 35,
+          "wins": 18,
+          "winRatePct": 51.4286,
+          "profitFactor": 0.56833,
+          "feesPaid": 55.784679,
+          "netWithoutBestEntryDay": -126.527532,
+          "bestEntryDayPnl": 18.97036,
+          "entryDays": 20,
+          "skipped": 208,
+          "reasons": {
+            "target": 18,
+            "signalLow": 16,
+            "timeout": 1
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1087.261016,
+          "netPnl": 87.261016,
+          "returnPct": 8.726102,
+          "maxDrawdownPct": 9.769775,
+          "trades": 19,
+          "wins": 15,
+          "winRatePct": 78.9474,
+          "profitFactor": 2.405241,
+          "feesPaid": 30.574993,
+          "netWithoutBestEntryDay": 49.211818,
+          "bestEntryDayPnl": 38.049198,
+          "entryDays": 14,
+          "skipped": 85,
+          "reasons": {
+            "target": 15,
+            "signalLow": 3,
+            "timeout": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1111.448804,
+          "netPnl": 111.448804,
+          "returnPct": 11.14488,
+          "maxDrawdownPct": 4.109819,
+          "trades": 15,
+          "wins": 13,
+          "winRatePct": 86.6667,
+          "profitFactor": 5.242363,
+          "feesPaid": 24.22344,
+          "netWithoutBestEntryDay": 15.893852,
+          "bestEntryDayPnl": 95.554952,
+          "entryDays": 11,
+          "skipped": 89,
+          "reasons": {
+            "target": 13,
+            "signalLow": 2
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 15,
+        "maximumDrawdownPct": 24.503338,
+        "weakestNet": -157.882243,
+        "weakestNetWithoutBestEntryDay": -171.826607,
+        "score": -196.329945
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1029.858065,
+          "netPnl": 29.858065,
+          "returnPct": 2.985807,
+          "maxDrawdownPct": 4.960112,
+          "trades": 25,
+          "wins": 18,
+          "winRatePct": 72.0,
+          "profitFactor": 1.21231,
+          "feesPaid": 40.059996,
+          "netWithoutBestEntryDay": 3.271015,
+          "bestEntryDayPnl": 26.58705,
+          "entryDays": 20,
+          "skipped": 136,
+          "reasons": {
+            "target": 18,
+            "signalLow": 7
+          }
+        },
+        "stress": {
+          "endingEquity": 996.246178,
+          "netPnl": -3.753822,
+          "returnPct": -0.375382,
+          "maxDrawdownPct": 5.816431,
+          "trades": 19,
+          "wins": 12,
+          "winRatePct": 63.1579,
+          "profitFactor": 0.964098,
+          "feesPaid": 30.392599,
+          "netWithoutBestEntryDay": -20.179142,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 13,
+          "skipped": 142,
+          "reasons": {
+            "target": 12,
+            "signalLow": 7
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "stop12",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.12,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 830.523571,
+          "netPnl": -169.476429,
+          "returnPct": -16.947643,
+          "maxDrawdownPct": 33.013329,
+          "trades": 39,
+          "wins": 28,
+          "winRatePct": 71.7949,
+          "profitFactor": 0.56549,
+          "feesPaid": 62.060617,
+          "netWithoutBestEntryDay": -199.286877,
+          "bestEntryDayPnl": 29.810448,
+          "entryDays": 27,
+          "skipped": 204,
+          "reasons": {
+            "target": 27,
+            "timeout": 7,
+            "stop": 5
+          }
+        },
+        "stress": {
+          "endingEquity": 869.212714,
+          "netPnl": -130.787286,
+          "returnPct": -13.078729,
+          "maxDrawdownPct": 24.154884,
+          "trades": 34,
+          "wins": 26,
+          "winRatePct": 76.4706,
+          "profitFactor": 0.571331,
+          "feesPaid": 54.138119,
+          "netWithoutBestEntryDay": -151.735079,
+          "bestEntryDayPnl": 20.947794,
+          "entryDays": 20,
+          "skipped": 209,
+          "reasons": {
+            "target": 26,
+            "timeout": 4,
+            "stop": 4
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1172.913947,
+          "netPnl": 172.913947,
+          "returnPct": 17.291395,
+          "maxDrawdownPct": 11.870419,
+          "trades": 27,
+          "wins": 22,
+          "winRatePct": 81.4815,
+          "profitFactor": 2.680191,
+          "feesPaid": 43.546694,
+          "netWithoutBestEntryDay": 50.033784,
+          "bestEntryDayPnl": 122.880163,
+          "entryDays": 13,
+          "skipped": 77,
+          "reasons": {
+            "target": 22,
+            "timeout": 4,
+            "stop": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1144.307741,
+          "netPnl": 144.307741,
+          "returnPct": 14.430774,
+          "maxDrawdownPct": 6.72635,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.154163,
+          "feesPaid": 38.689347,
+          "netWithoutBestEntryDay": 32.355065,
+          "bestEntryDayPnl": 111.952676,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "timeout": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 33.013329,
+        "weakestNet": -169.476429,
+        "weakestNetWithoutBestEntryDay": -199.286877,
+        "score": -232.300206
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1118.938252,
+          "netPnl": 118.938252,
+          "returnPct": 11.893825,
+          "maxDrawdownPct": 11.610386,
+          "trades": 30,
+          "wins": 26,
+          "winRatePct": 86.6667,
+          "profitFactor": 2.176902,
+          "feesPaid": 48.238545,
+          "netWithoutBestEntryDay": 92.351202,
+          "bestEntryDayPnl": 26.58705,
+          "entryDays": 18,
+          "skipped": 131,
+          "reasons": {
+            "target": 26,
+            "stop": 1,
+            "timeout": 3
+          }
+        },
+        "stress": {
+          "endingEquity": 1021.503139,
+          "netPnl": 21.503139,
+          "returnPct": 2.150314,
+          "maxDrawdownPct": 13.316313,
+          "trades": 22,
+          "wins": 19,
+          "winRatePct": 86.3636,
+          "profitFactor": 1.213238,
+          "feesPaid": 35.243233,
+          "netWithoutBestEntryDay": 5.077819,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 13,
+          "skipped": 139,
+          "reasons": {
+            "target": 19,
+            "stop": 1,
+            "timeout": 2
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "stall6h",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 24,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 809.81508,
+          "netPnl": -190.18492,
+          "returnPct": -19.018492,
+          "maxDrawdownPct": 32.104122,
+          "trades": 38,
+          "wins": 22,
+          "winRatePct": 57.8947,
+          "profitFactor": 0.490713,
+          "feesPaid": 60.419111,
+          "netWithoutBestEntryDay": -207.330278,
+          "bestEntryDayPnl": 17.145358,
+          "entryDays": 29,
+          "skipped": 205,
+          "reasons": {
+            "target": 22,
+            "stall": 12,
+            "timeout": 4
+          }
+        },
+        "stress": {
+          "endingEquity": 966.083504,
+          "netPnl": -33.916496,
+          "returnPct": -3.39165,
+          "maxDrawdownPct": 23.531273,
+          "trades": 30,
+          "wins": 22,
+          "winRatePct": 73.3333,
+          "profitFactor": 0.799159,
+          "feesPaid": 47.932223,
+          "netWithoutBestEntryDay": -54.86429,
+          "bestEntryDayPnl": 20.947794,
+          "entryDays": 19,
+          "skipped": 213,
+          "reasons": {
+            "target": 21,
+            "timeout": 6,
+            "stall": 3
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1168.67701,
+          "netPnl": 168.67701,
+          "returnPct": 16.867701,
+          "maxDrawdownPct": 11.846069,
+          "trades": 27,
+          "wins": 21,
+          "winRatePct": 77.7778,
+          "profitFactor": 2.71264,
+          "feesPaid": 43.538203,
+          "netWithoutBestEntryDay": 52.555437,
+          "bestEntryDayPnl": 116.121573,
+          "entryDays": 13,
+          "skipped": 77,
+          "reasons": {
+            "target": 21,
+            "stall": 4,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1144.307741,
+          "netPnl": 144.307741,
+          "returnPct": 14.430774,
+          "maxDrawdownPct": 6.72635,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.154163,
+          "feesPaid": 38.689347,
+          "netWithoutBestEntryDay": 32.355065,
+          "bestEntryDayPnl": 111.952676,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "timeout": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 32.104122,
+        "weakestNet": -190.18492,
+        "weakestNetWithoutBestEntryDay": -207.330278,
+        "score": -239.4344
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1102.205773,
+          "netPnl": 102.205773,
+          "returnPct": 10.220577,
+          "maxDrawdownPct": 11.186406,
+          "trades": 32,
+          "wins": 26,
+          "winRatePct": 81.25,
+          "profitFactor": 1.828488,
+          "feesPaid": 51.405026,
+          "netWithoutBestEntryDay": 73.134571,
+          "bestEntryDayPnl": 29.071202,
+          "entryDays": 18,
+          "skipped": 129,
+          "reasons": {
+            "target": 26,
+            "stall": 4,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 972.975004,
+          "netPnl": -27.024996,
+          "returnPct": -2.7025,
+          "maxDrawdownPct": 11.710033,
+          "trades": 22,
+          "wins": 16,
+          "winRatePct": 72.7273,
+          "profitFactor": 0.791329,
+          "feesPaid": 35.145982,
+          "netWithoutBestEntryDay": -43.450316,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 12,
+          "skipped": 139,
+          "reasons": {
+            "target": 16,
+            "stall": 3,
+            "timeout": 3
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "depth10",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 10
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 1060.788635,
+          "netPnl": 60.788635,
+          "returnPct": 6.078863,
+          "maxDrawdownPct": 28.05522,
+          "trades": 55,
+          "wins": 43,
+          "winRatePct": 78.1818,
+          "profitFactor": 1.223005,
+          "feesPaid": 88.122173,
+          "netWithoutBestEntryDay": 22.323529,
+          "bestEntryDayPnl": 38.465106,
+          "entryDays": 33,
+          "skipped": 336,
+          "reasons": {
+            "target": 42,
+            "timeout": 13
+          }
+        },
+        "stress": {
+          "endingEquity": 874.376539,
+          "netPnl": -125.623461,
+          "returnPct": -12.562346,
+          "maxDrawdownPct": 28.980156,
+          "trades": 37,
+          "wins": 26,
+          "winRatePct": 70.2703,
+          "profitFactor": 0.555602,
+          "feesPaid": 58.948486,
+          "netWithoutBestEntryDay": -149.831645,
+          "bestEntryDayPnl": 24.208185,
+          "entryDays": 23,
+          "skipped": 354,
+          "reasons": {
+            "target": 25,
+            "timeout": 12
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 799.786737,
+          "netPnl": -200.213263,
+          "returnPct": -20.021326,
+          "maxDrawdownPct": 44.957334,
+          "trades": 32,
+          "wins": 19,
+          "winRatePct": 59.375,
+          "profitFactor": 0.419419,
+          "feesPaid": 50.798976,
+          "netWithoutBestEntryDay": -216.212916,
+          "bestEntryDayPnl": 15.999653,
+          "entryDays": 22,
+          "skipped": 159,
+          "reasons": {
+            "target": 19,
+            "timeout": 13
+          }
+        },
+        "stress": {
+          "endingEquity": 923.473802,
+          "netPnl": -76.526198,
+          "returnPct": -7.65262,
+          "maxDrawdownPct": 28.969831,
+          "trades": 31,
+          "wins": 21,
+          "winRatePct": 67.7419,
+          "profitFactor": 0.700834,
+          "feesPaid": 49.446839,
+          "netWithoutBestEntryDay": -89.961546,
+          "bestEntryDayPnl": 13.435348,
+          "entryDays": 17,
+          "skipped": 160,
+          "reasons": {
+            "target": 20,
+            "timeout": 11
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 31,
+        "maximumDrawdownPct": 44.957334,
+        "weakestNet": -200.213263,
+        "weakestNetWithoutBestEntryDay": -216.212916,
+        "score": -261.17025
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1015.687948,
+          "netPnl": 15.687948,
+          "returnPct": 1.568795,
+          "maxDrawdownPct": 14.500837,
+          "trades": 49,
+          "wins": 34,
+          "winRatePct": 69.3878,
+          "profitFactor": 1.057568,
+          "feesPaid": 78.431752,
+          "netWithoutBestEntryDay": -2.68448,
+          "bestEntryDayPnl": 18.372428,
+          "entryDays": 30,
+          "skipped": 213,
+          "reasons": {
+            "target": 34,
+            "timeout": 15
+          }
+        },
+        "stress": {
+          "endingEquity": 1002.048197,
+          "netPnl": 2.048197,
+          "returnPct": 0.20482,
+          "maxDrawdownPct": 13.308379,
+          "trades": 38,
+          "wins": 28,
+          "winRatePct": 73.6842,
+          "profitFactor": 1.011413,
+          "feesPaid": 60.804348,
+          "netWithoutBestEntryDay": -24.266505,
+          "bestEntryDayPnl": 26.314702,
+          "entryDays": 23,
+          "skipped": 224,
+          "reasons": {
+            "target": 28,
+            "timeout": 10
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "halfDay",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 48,
+        "stop": 0.0,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 787.421121,
+          "netPnl": -212.578879,
+          "returnPct": -21.257888,
+          "maxDrawdownPct": 30.337188,
+          "trades": 33,
+          "wins": 19,
+          "winRatePct": 57.5758,
+          "profitFactor": 0.428463,
+          "feesPaid": 52.374201,
+          "netWithoutBestEntryDay": -242.389326,
+          "bestEntryDayPnl": 29.810448,
+          "entryDays": 27,
+          "skipped": 210,
+          "reasons": {
+            "target": 19,
+            "timeout": 14
+          }
+        },
+        "stress": {
+          "endingEquity": 748.898725,
+          "netPnl": -251.101275,
+          "returnPct": -25.110128,
+          "maxDrawdownPct": 29.041187,
+          "trades": 28,
+          "wins": 16,
+          "winRatePct": 57.1429,
+          "profitFactor": 0.28717,
+          "feesPaid": 44.29697,
+          "netWithoutBestEntryDay": -272.049069,
+          "bestEntryDayPnl": 20.947794,
+          "entryDays": 19,
+          "skipped": 215,
+          "reasons": {
+            "target": 16,
+            "timeout": 12
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1204.621842,
+          "netPnl": 204.621842,
+          "returnPct": 20.462184,
+          "maxDrawdownPct": 11.835486,
+          "trades": 27,
+          "wins": 22,
+          "winRatePct": 81.4815,
+          "profitFactor": 3.873686,
+          "feesPaid": 43.610237,
+          "netWithoutBestEntryDay": 54.436865,
+          "bestEntryDayPnl": 150.184977,
+          "entryDays": 13,
+          "skipped": 77,
+          "reasons": {
+            "target": 22,
+            "timeout": 5
+          }
+        },
+        "stress": {
+          "endingEquity": 1149.483525,
+          "netPnl": 149.483525,
+          "returnPct": 14.948353,
+          "maxDrawdownPct": 6.695345,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.418264,
+          "feesPaid": 38.69972,
+          "netWithoutBestEntryDay": 23.333338,
+          "bestEntryDayPnl": 126.150187,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "timeout": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 30.337188,
+        "weakestNet": -251.101275,
+        "weakestNetWithoutBestEntryDay": -272.049069,
+        "score": -302.386257
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1092.581858,
+          "netPnl": 92.581858,
+          "returnPct": 9.258186,
+          "maxDrawdownPct": 13.395677,
+          "trades": 30,
+          "wins": 23,
+          "winRatePct": 76.6667,
+          "profitFactor": 1.962746,
+          "feesPaid": 48.185727,
+          "netWithoutBestEntryDay": 67.596143,
+          "bestEntryDayPnl": 24.985715,
+          "entryDays": 18,
+          "skipped": 131,
+          "reasons": {
+            "target": 22,
+            "timeout": 8
+          }
+        },
+        "stress": {
+          "endingEquity": 1027.078296,
+          "netPnl": 27.078296,
+          "returnPct": 2.70783,
+          "maxDrawdownPct": 13.421866,
+          "trades": 22,
+          "wins": 16,
+          "winRatePct": 72.7273,
+          "profitFactor": 1.326998,
+          "feesPaid": 35.254406,
+          "netWithoutBestEntryDay": 10.652976,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 12,
+          "skipped": 139,
+          "reasons": {
+            "target": 16,
+            "timeout": 6
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "stop8",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.08,
+        "lowStop": false,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 730.771651,
+          "netPnl": -269.228349,
+          "returnPct": -26.922835,
+          "maxDrawdownPct": 37.82014,
+          "trades": 38,
+          "wins": 25,
+          "winRatePct": 65.7895,
+          "profitFactor": 0.435899,
+          "feesPaid": 60.260707,
+          "netWithoutBestEntryDay": -296.507733,
+          "bestEntryDayPnl": 27.279384,
+          "entryDays": 28,
+          "skipped": 205,
+          "reasons": {
+            "target": 25,
+            "stop": 11,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 766.201691,
+          "netPnl": -233.798309,
+          "returnPct": -23.379831,
+          "maxDrawdownPct": 30.683357,
+          "trades": 31,
+          "wins": 21,
+          "winRatePct": 67.7419,
+          "profitFactor": 0.382362,
+          "feesPaid": 49.131665,
+          "netWithoutBestEntryDay": -253.207803,
+          "bestEntryDayPnl": 19.409494,
+          "entryDays": 20,
+          "skipped": 212,
+          "reasons": {
+            "target": 21,
+            "stop": 8,
+            "timeout": 2
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1198.128542,
+          "netPnl": 198.128542,
+          "returnPct": 19.812854,
+          "maxDrawdownPct": 11.870419,
+          "trades": 28,
+          "wins": 23,
+          "winRatePct": 82.1429,
+          "profitFactor": 3.242784,
+          "feesPaid": 45.19723,
+          "netWithoutBestEntryDay": 60.675586,
+          "bestEntryDayPnl": 137.452957,
+          "entryDays": 14,
+          "skipped": 76,
+          "reasons": {
+            "target": 23,
+            "timeout": 4,
+            "stop": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1137.722513,
+          "netPnl": 137.722513,
+          "returnPct": 13.772251,
+          "maxDrawdownPct": 6.72635,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 2.871855,
+          "feesPaid": 38.676151,
+          "netWithoutBestEntryDay": 32.355065,
+          "bestEntryDayPnl": 105.367448,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "timeout": 3,
+            "stop": 1
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 37.82014,
+        "weakestNet": -269.228349,
+        "weakestNetWithoutBestEntryDay": -296.507733,
+        "score": -334.327873
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1086.781577,
+          "netPnl": 86.781577,
+          "returnPct": 8.678158,
+          "maxDrawdownPct": 9.925446,
+          "trades": 33,
+          "wins": 28,
+          "winRatePct": 84.8485,
+          "profitFactor": 1.522491,
+          "feesPaid": 52.974122,
+          "netWithoutBestEntryDay": 37.865654,
+          "bestEntryDayPnl": 48.915923,
+          "entryDays": 19,
+          "skipped": 128,
+          "reasons": {
+            "target": 28,
+            "stop": 3,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 948.511825,
+          "netPnl": -51.488175,
+          "returnPct": -5.148818,
+          "maxDrawdownPct": 11.465871,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 0.719236,
+          "feesPaid": 38.296971,
+          "netWithoutBestEntryDay": -67.913495,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 13,
+          "skipped": 137,
+          "reasons": {
+            "target": 19,
+            "stop": 3,
+            "timeout": 2
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "protected",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": true,
+        "stallBars": 24,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 712.467629,
+          "netPnl": -287.532371,
+          "returnPct": -28.753237,
+          "maxDrawdownPct": 37.638898,
+          "trades": 64,
+          "wins": 31,
+          "winRatePct": 48.4375,
+          "profitFactor": 0.478092,
+          "feesPaid": 101.824192,
+          "netWithoutBestEntryDay": -304.677729,
+          "bestEntryDayPnl": 17.145358,
+          "entryDays": 30,
+          "skipped": 179,
+          "reasons": {
+            "target": 31,
+            "signalLow": 32,
+            "stall": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 775.173518,
+          "netPnl": -224.826482,
+          "returnPct": -22.482648,
+          "maxDrawdownPct": 26.702748,
+          "trades": 44,
+          "wins": 20,
+          "winRatePct": 45.4545,
+          "profitFactor": 0.410023,
+          "feesPaid": 69.949728,
+          "netWithoutBestEntryDay": -244.235976,
+          "bestEntryDayPnl": 19.409494,
+          "entryDays": 20,
+          "skipped": 199,
+          "reasons": {
+            "target": 20,
+            "signalLow": 23,
+            "timeout": 1
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1190.043425,
+          "netPnl": 190.043425,
+          "returnPct": 19.004343,
+          "maxDrawdownPct": 11.905244,
+          "trades": 29,
+          "wins": 23,
+          "winRatePct": 79.3103,
+          "profitFactor": 2.922539,
+          "feesPaid": 46.781034,
+          "netWithoutBestEntryDay": 68.242301,
+          "bestEntryDayPnl": 121.801125,
+          "entryDays": 14,
+          "skipped": 75,
+          "reasons": {
+            "target": 23,
+            "signalLow": 5,
+            "timeout": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1146.175692,
+          "netPnl": 146.175692,
+          "returnPct": 14.617569,
+          "maxDrawdownPct": 6.752685,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.244636,
+          "feesPaid": 38.693091,
+          "netWithoutBestEntryDay": 26.65101,
+          "bestEntryDayPnl": 119.524682,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "signalLow": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 37.638898,
+        "weakestNet": -287.532371,
+        "weakestNetWithoutBestEntryDay": -304.677729,
+        "score": -342.316627
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1008.403516,
+          "netPnl": 8.403516,
+          "returnPct": 0.840352,
+          "maxDrawdownPct": 10.118814,
+          "trades": 40,
+          "wins": 28,
+          "winRatePct": 70.0,
+          "profitFactor": 1.033497,
+          "feesPaid": 64.017097,
+          "netWithoutBestEntryDay": -40.512407,
+          "bestEntryDayPnl": 48.915923,
+          "entryDays": 20,
+          "skipped": 121,
+          "reasons": {
+            "target": 28,
+            "signalLow": 12
+          }
+        },
+        "stress": {
+          "endingEquity": 982.215767,
+          "netPnl": -17.784233,
+          "returnPct": -1.778423,
+          "maxDrawdownPct": 8.739018,
+          "trades": 30,
+          "wins": 20,
+          "winRatePct": 66.6667,
+          "profitFactor": 0.887983,
+          "feesPaid": 47.964552,
+          "netWithoutBestEntryDay": -34.209552,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 13,
+          "skipped": 131,
+          "reasons": {
+            "target": 20,
+            "signalLow": 10
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "name": "signalLowStop",
+        "budget": 400.0,
+        "maxPositions": 2,
+        "target": 0.02,
+        "holdBars": 96,
+        "stop": 0.0,
+        "lowStop": true,
+        "stallBars": 0,
+        "trail": 0.0,
+        "depth": 12
+      },
+      "train": {
+        "normal": {
+          "endingEquity": 704.653022,
+          "netPnl": -295.346978,
+          "returnPct": -29.534698,
+          "maxDrawdownPct": 38.395982,
+          "trades": 64,
+          "wins": 31,
+          "winRatePct": 48.4375,
+          "profitFactor": 0.471405,
+          "feesPaid": 101.808532,
+          "netWithoutBestEntryDay": -312.492336,
+          "bestEntryDayPnl": 17.145358,
+          "entryDays": 30,
+          "skipped": 179,
+          "reasons": {
+            "target": 31,
+            "signalLow": 32,
+            "timeout": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 775.173518,
+          "netPnl": -224.826482,
+          "returnPct": -22.482648,
+          "maxDrawdownPct": 26.702748,
+          "trades": 44,
+          "wins": 20,
+          "winRatePct": 45.4545,
+          "profitFactor": 0.410023,
+          "feesPaid": 69.949728,
+          "netWithoutBestEntryDay": -244.235976,
+          "bestEntryDayPnl": 19.409494,
+          "entryDays": 20,
+          "skipped": 199,
+          "reasons": {
+            "target": 20,
+            "signalLow": 23,
+            "timeout": 1
+          }
+        }
+      },
+      "validation": {
+        "normal": {
+          "endingEquity": 1190.043425,
+          "netPnl": 190.043425,
+          "returnPct": 19.004343,
+          "maxDrawdownPct": 11.905244,
+          "trades": 29,
+          "wins": 23,
+          "winRatePct": 79.3103,
+          "profitFactor": 2.922539,
+          "feesPaid": 46.781034,
+          "netWithoutBestEntryDay": 68.242301,
+          "bestEntryDayPnl": 121.801125,
+          "entryDays": 14,
+          "skipped": 75,
+          "reasons": {
+            "target": 23,
+            "signalLow": 5,
+            "timeout": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1146.175692,
+          "netPnl": 146.175692,
+          "returnPct": 14.617569,
+          "maxDrawdownPct": 6.752685,
+          "trades": 24,
+          "wins": 19,
+          "winRatePct": 79.1667,
+          "profitFactor": 3.244636,
+          "feesPaid": 38.693091,
+          "netWithoutBestEntryDay": 26.65101,
+          "bestEntryDayPnl": 119.524682,
+          "entryDays": 11,
+          "skipped": 80,
+          "reasons": {
+            "target": 20,
+            "signalLow": 4
+          }
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "minimumTrades": 24,
+        "maximumDrawdownPct": 38.395982,
+        "weakestNet": -295.346978,
+        "weakestNetWithoutBestEntryDay": -312.492336,
+        "score": -350.888318
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 1008.403516,
+          "netPnl": 8.403516,
+          "returnPct": 0.840352,
+          "maxDrawdownPct": 10.118814,
+          "trades": 40,
+          "wins": 28,
+          "winRatePct": 70.0,
+          "profitFactor": 1.033497,
+          "feesPaid": 64.017097,
+          "netWithoutBestEntryDay": -40.512407,
+          "bestEntryDayPnl": 48.915923,
+          "entryDays": 20,
+          "skipped": 121,
+          "reasons": {
+            "target": 28,
+            "signalLow": 12
+          }
+        },
+        "stress": {
+          "endingEquity": 982.215767,
+          "netPnl": -17.784233,
+          "returnPct": -1.778423,
+          "maxDrawdownPct": 8.739018,
+          "trades": 30,
+          "wins": 20,
+          "winRatePct": 66.6667,
+          "profitFactor": 0.887983,
+          "feesPaid": 47.964552,
+          "netWithoutBestEntryDay": -34.209552,
+          "bestEntryDayPnl": 16.425319,
+          "entryDays": 13,
+          "skipped": 131,
+          "reasons": {
+            "target": 20,
+            "signalLow": 10
+          }
+        }
+      }
+    }
+  ],
+  "limitations": "Five-minute historical OHLC, closed 15-minute decisions, modeled next-open fills, no order depth or queue and no intra-bar stop fills. Net without best entry day is arithmetic exclusion, not a resimulation. No real orders."
+}
