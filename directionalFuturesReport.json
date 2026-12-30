@@ -1,0 +1,3734 @@
+{
+  "schemaVersion": 1,
+  "mode": "researchOnly",
+  "strategy": "Directional Futures Trend",
+  "createdAt": "2026-12-30T16:32:03.576428+00:00",
+  "assets": [
+    "BNB",
+    "BTC",
+    "DOGE",
+    "ETH",
+    "SOL",
+    "XRP"
+  ],
+  "initialCapital": 1000.0,
+  "positionBudget": 200.0,
+  "maxPositions": 3,
+  "feePerSide": 0.0005,
+  "slippagePerSide": 0.0005,
+  "normalHalfSpread": 0.0005,
+  "stressHalfSpread": 0.002,
+  "stressDelayMinutes": 5,
+  "noIntentionalLeverage": true,
+  "configurations": 36,
+  "qualifiedCount": 0,
+  "selected": {
+    "parameters": {
+      "family": "breakout",
+      "window": 48,
+      "regime": "btc",
+      "holdHours": 72,
+      "target": 0.05,
+      "stop": 0.035
+    },
+    "train": {
+      "endingEquity": 1119.750851,
+      "netPnl": 119.750851,
+      "returnPct": 11.975085,
+      "maxDrawdownPct": 8.104521,
+      "trades": 180,
+      "wins": 84,
+      "profitFactor": 1.179431,
+      "grossProfit": 787.143868,
+      "grossLoss": 667.393017,
+      "feesPaid": 35.917084,
+      "funding": -2.208212,
+      "tradesPerDay": 0.994475,
+      "longTrades": 89,
+      "shortTrades": 91,
+      "marginStress": 0,
+      "signalsSkipped": 279,
+      "reasons": {
+        "target": 72,
+        "stop": 78,
+        "timeout": 28,
+        "periodEnd": 2
+      }
+    },
+    "validation": {
+      "endingEquity": 1043.907936,
+      "netPnl": 43.907936,
+      "returnPct": 4.390794,
+      "maxDrawdownPct": 14.038677,
+      "trades": 167,
+      "wins": 76,
+      "profitFactor": 1.069521,
+      "grossProfit": 675.487456,
+      "grossLoss": 631.57952,
+      "feesPaid": 33.418451,
+      "funding": -3.663624,
+      "tradesPerDay": 0.907609,
+      "longTrades": 79,
+      "shortTrades": 88,
+      "marginStress": 0,
+      "signalsSkipped": 343,
+      "reasons": {
+        "stop": 71,
+        "timeout": 34,
+        "target": 60,
+        "periodEnd": 2
+      }
+    },
+    "validationStress": {
+      "endingEquity": 951.696152,
+      "netPnl": -48.303848,
+      "returnPct": -4.830385,
+      "maxDrawdownPct": 13.969642,
+      "trades": 161,
+      "wins": 68,
+      "profitFactor": 0.924112,
+      "grossProfit": 588.207206,
+      "grossLoss": 636.511054,
+      "feesPaid": 32.22485,
+      "funding": -3.195502,
+      "tradesPerDay": 0.875,
+      "longTrades": 78,
+      "shortTrades": 83,
+      "marginStress": 0,
+      "signalsSkipped": 310,
+      "reasons": {
+        "stop": 70,
+        "timeout": 36,
+        "target": 53,
+        "periodEnd": 2
+      }
+    },
+    "rank": {
+      "qualified": false,
+      "active": true,
+      "score": -7.888439,
+      "minimumTrades": 161,
+      "maximumDrawdownPct": 14.038677,
+      "weakestReturnPct": -4.830385
+    },
+    "retrospective2026": {
+      "normal": {
+        "endingEquity": 974.105918,
+        "netPnl": -25.894082,
+        "returnPct": -2.589408,
+        "maxDrawdownPct": 24.170174,
+        "trades": 285,
+        "wins": 123,
+        "profitFactor": 0.975181,
+        "grossProfit": 1017.434936,
+        "grossLoss": 1043.329018,
+        "feesPaid": 56.966693,
+        "funding": -2.677116,
+        "tradesPerDay": 0.853293,
+        "longTrades": 116,
+        "shortTrades": 169,
+        "marginStress": 0,
+        "signalsSkipped": 511,
+        "reasons": {
+          "target": 89,
+          "timeout": 80,
+          "stop": 115,
+          "periodEnd": 1
+        }
+      },
+      "stress": {
+        "endingEquity": 765.856497,
+        "netPnl": -234.143503,
+        "returnPct": -23.41435,
+        "maxDrawdownPct": 39.923355,
+        "trades": 273,
+        "wins": 110,
+        "profitFactor": 0.783565,
+        "grossProfit": 847.675762,
+        "grossLoss": 1081.819265,
+        "feesPaid": 54.522064,
+        "funding": -2.085686,
+        "tradesPerDay": 0.817365,
+        "longTrades": 114,
+        "shortTrades": 159,
+        "marginStress": 0,
+        "signalsSkipped": 468,
+        "reasons": {
+          "target": 75,
+          "timeout": 83,
+          "stop": 114,
+          "periodEnd": 1
+        }
+      }
+    },
+    "full2026": {
+      "normal": {
+        "endingEquity": 927.242991,
+        "netPnl": -72.757009,
+        "returnPct": -7.275701,
+        "maxDrawdownPct": 25.0818,
+        "trades": 312,
+        "wins": 132,
+        "profitFactor": 0.938007,
+        "grossProfit": 1100.867299,
+        "grossLoss": 1173.624309,
+        "feesPaid": 62.353574,
+        "funding": -2.567971,
+        "tradesPerDay": 0.866667,
+        "longTrades": 121,
+        "shortTrades": 191,
+        "marginStress": 0,
+        "signalsSkipped": 557,
+        "reasons": {
+          "target": 97,
+          "timeout": 82,
+          "stop": 131,
+          "periodEnd": 2
+        }
+      },
+      "stress": {
+        "endingEquity": 725.419814,
+        "netPnl": -274.580186,
+        "returnPct": -27.458019,
+        "maxDrawdownPct": 39.923355,
+        "trades": 295,
+        "wins": 117,
+        "profitFactor": 0.769487,
+        "grossProfit": 916.589819,
+        "grossLoss": 1191.170005,
+        "feesPaid": 58.922628,
+        "funding": -1.97554,
+        "tradesPerDay": 0.819444,
+        "longTrades": 117,
+        "shortTrades": 178,
+        "marginStress": 0,
+        "signalsSkipped": 504,
+        "reasons": {
+          "target": 81,
+          "timeout": 85,
+          "stop": 127,
+          "periodEnd": 2
+        }
+      }
+    }
+  },
+  "riskFirst": {
+    "parameters": {
+      "family": "breakout",
+      "window": 48,
+      "regime": "btc",
+      "holdHours": 72,
+      "target": 0.05,
+      "stop": 0.035
+    },
+    "train": {
+      "endingEquity": 1119.750851,
+      "netPnl": 119.750851,
+      "returnPct": 11.975085,
+      "maxDrawdownPct": 8.104521,
+      "trades": 180,
+      "wins": 84,
+      "profitFactor": 1.179431,
+      "grossProfit": 787.143868,
+      "grossLoss": 667.393017,
+      "feesPaid": 35.917084,
+      "funding": -2.208212,
+      "tradesPerDay": 0.994475,
+      "longTrades": 89,
+      "shortTrades": 91,
+      "marginStress": 0,
+      "signalsSkipped": 279,
+      "reasons": {
+        "target": 72,
+        "stop": 78,
+        "timeout": 28,
+        "periodEnd": 2
+      }
+    },
+    "validation": {
+      "endingEquity": 1043.907936,
+      "netPnl": 43.907936,
+      "returnPct": 4.390794,
+      "maxDrawdownPct": 14.038677,
+      "trades": 167,
+      "wins": 76,
+      "profitFactor": 1.069521,
+      "grossProfit": 675.487456,
+      "grossLoss": 631.57952,
+      "feesPaid": 33.418451,
+      "funding": -3.663624,
+      "tradesPerDay": 0.907609,
+      "longTrades": 79,
+      "shortTrades": 88,
+      "marginStress": 0,
+      "signalsSkipped": 343,
+      "reasons": {
+        "stop": 71,
+        "timeout": 34,
+        "target": 60,
+        "periodEnd": 2
+      }
+    },
+    "validationStress": {
+      "endingEquity": 951.696152,
+      "netPnl": -48.303848,
+      "returnPct": -4.830385,
+      "maxDrawdownPct": 13.969642,
+      "trades": 161,
+      "wins": 68,
+      "profitFactor": 0.924112,
+      "grossProfit": 588.207206,
+      "grossLoss": 636.511054,
+      "feesPaid": 32.22485,
+      "funding": -3.195502,
+      "tradesPerDay": 0.875,
+      "longTrades": 78,
+      "shortTrades": 83,
+      "marginStress": 0,
+      "signalsSkipped": 310,
+      "reasons": {
+        "stop": 70,
+        "timeout": 36,
+        "target": 53,
+        "periodEnd": 2
+      }
+    },
+    "rank": {
+      "qualified": false,
+      "active": true,
+      "score": -7.888439,
+      "minimumTrades": 161,
+      "maximumDrawdownPct": 14.038677,
+      "weakestReturnPct": -4.830385
+    },
+    "retrospective2026": {
+      "normal": {
+        "endingEquity": 974.105918,
+        "netPnl": -25.894082,
+        "returnPct": -2.589408,
+        "maxDrawdownPct": 24.170174,
+        "trades": 285,
+        "wins": 123,
+        "profitFactor": 0.975181,
+        "grossProfit": 1017.434936,
+        "grossLoss": 1043.329018,
+        "feesPaid": 56.966693,
+        "funding": -2.677116,
+        "tradesPerDay": 0.853293,
+        "longTrades": 116,
+        "shortTrades": 169,
+        "marginStress": 0,
+        "signalsSkipped": 511,
+        "reasons": {
+          "target": 89,
+          "timeout": 80,
+          "stop": 115,
+          "periodEnd": 1
+        }
+      },
+      "stress": {
+        "endingEquity": 765.856497,
+        "netPnl": -234.143503,
+        "returnPct": -23.41435,
+        "maxDrawdownPct": 39.923355,
+        "trades": 273,
+        "wins": 110,
+        "profitFactor": 0.783565,
+        "grossProfit": 847.675762,
+        "grossLoss": 1081.819265,
+        "feesPaid": 54.522064,
+        "funding": -2.085686,
+        "tradesPerDay": 0.817365,
+        "longTrades": 114,
+        "shortTrades": 159,
+        "marginStress": 0,
+        "signalsSkipped": 468,
+        "reasons": {
+          "target": 75,
+          "timeout": 83,
+          "stop": 114,
+          "periodEnd": 1
+        }
+      }
+    },
+    "full2026": {
+      "normal": {
+        "endingEquity": 927.242991,
+        "netPnl": -72.757009,
+        "returnPct": -7.275701,
+        "maxDrawdownPct": 25.0818,
+        "trades": 312,
+        "wins": 132,
+        "profitFactor": 0.938007,
+        "grossProfit": 1100.867299,
+        "grossLoss": 1173.624309,
+        "feesPaid": 62.353574,
+        "funding": -2.567971,
+        "tradesPerDay": 0.866667,
+        "longTrades": 121,
+        "shortTrades": 191,
+        "marginStress": 0,
+        "signalsSkipped": 557,
+        "reasons": {
+          "target": 97,
+          "timeout": 82,
+          "stop": 131,
+          "periodEnd": 2
+        }
+      },
+      "stress": {
+        "endingEquity": 725.419814,
+        "netPnl": -274.580186,
+        "returnPct": -27.458019,
+        "maxDrawdownPct": 39.923355,
+        "trades": 295,
+        "wins": 117,
+        "profitFactor": 0.769487,
+        "grossProfit": 916.589819,
+        "grossLoss": 1191.170005,
+        "feesPaid": 58.922628,
+        "funding": -1.97554,
+        "tradesPerDay": 0.819444,
+        "longTrades": 117,
+        "shortTrades": 178,
+        "marginStress": 0,
+        "signalsSkipped": 504,
+        "reasons": {
+          "target": 81,
+          "timeout": 85,
+          "stop": 127,
+          "periodEnd": 2
+        }
+      }
+    }
+  },
+  "rows": [
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 48,
+        "regime": "btc",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 1119.750851,
+        "netPnl": 119.750851,
+        "returnPct": 11.975085,
+        "maxDrawdownPct": 8.104521,
+        "trades": 180,
+        "wins": 84,
+        "profitFactor": 1.179431,
+        "grossProfit": 787.143868,
+        "grossLoss": 667.393017,
+        "feesPaid": 35.917084,
+        "funding": -2.208212,
+        "tradesPerDay": 0.994475,
+        "longTrades": 89,
+        "shortTrades": 91,
+        "marginStress": 0,
+        "signalsSkipped": 279,
+        "reasons": {
+          "target": 72,
+          "stop": 78,
+          "timeout": 28,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 1043.907936,
+        "netPnl": 43.907936,
+        "returnPct": 4.390794,
+        "maxDrawdownPct": 14.038677,
+        "trades": 167,
+        "wins": 76,
+        "profitFactor": 1.069521,
+        "grossProfit": 675.487456,
+        "grossLoss": 631.57952,
+        "feesPaid": 33.418451,
+        "funding": -3.663624,
+        "tradesPerDay": 0.907609,
+        "longTrades": 79,
+        "shortTrades": 88,
+        "marginStress": 0,
+        "signalsSkipped": 343,
+        "reasons": {
+          "stop": 71,
+          "timeout": 34,
+          "target": 60,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 951.696152,
+        "netPnl": -48.303848,
+        "returnPct": -4.830385,
+        "maxDrawdownPct": 13.969642,
+        "trades": 161,
+        "wins": 68,
+        "profitFactor": 0.924112,
+        "grossProfit": 588.207206,
+        "grossLoss": 636.511054,
+        "feesPaid": 32.22485,
+        "funding": -3.195502,
+        "tradesPerDay": 0.875,
+        "longTrades": 78,
+        "shortTrades": 83,
+        "marginStress": 0,
+        "signalsSkipped": 310,
+        "reasons": {
+          "stop": 70,
+          "timeout": 36,
+          "target": 53,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -7.888439,
+        "minimumTrades": 161,
+        "maximumDrawdownPct": 14.038677,
+        "weakestReturnPct": -4.830385
+      },
+      "retrospective2026": {
+        "normal": {
+          "endingEquity": 974.105918,
+          "netPnl": -25.894082,
+          "returnPct": -2.589408,
+          "maxDrawdownPct": 24.170174,
+          "trades": 285,
+          "wins": 123,
+          "profitFactor": 0.975181,
+          "grossProfit": 1017.434936,
+          "grossLoss": 1043.329018,
+          "feesPaid": 56.966693,
+          "funding": -2.677116,
+          "tradesPerDay": 0.853293,
+          "longTrades": 116,
+          "shortTrades": 169,
+          "marginStress": 0,
+          "signalsSkipped": 511,
+          "reasons": {
+            "target": 89,
+            "timeout": 80,
+            "stop": 115,
+            "periodEnd": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 765.856497,
+          "netPnl": -234.143503,
+          "returnPct": -23.41435,
+          "maxDrawdownPct": 39.923355,
+          "trades": 273,
+          "wins": 110,
+          "profitFactor": 0.783565,
+          "grossProfit": 847.675762,
+          "grossLoss": 1081.819265,
+          "feesPaid": 54.522064,
+          "funding": -2.085686,
+          "tradesPerDay": 0.817365,
+          "longTrades": 114,
+          "shortTrades": 159,
+          "marginStress": 0,
+          "signalsSkipped": 468,
+          "reasons": {
+            "target": 75,
+            "timeout": 83,
+            "stop": 114,
+            "periodEnd": 1
+          }
+        }
+      },
+      "full2026": {
+        "normal": {
+          "endingEquity": 927.242991,
+          "netPnl": -72.757009,
+          "returnPct": -7.275701,
+          "maxDrawdownPct": 25.0818,
+          "trades": 312,
+          "wins": 132,
+          "profitFactor": 0.938007,
+          "grossProfit": 1100.867299,
+          "grossLoss": 1173.624309,
+          "feesPaid": 62.353574,
+          "funding": -2.567971,
+          "tradesPerDay": 0.866667,
+          "longTrades": 121,
+          "shortTrades": 191,
+          "marginStress": 0,
+          "signalsSkipped": 557,
+          "reasons": {
+            "target": 97,
+            "timeout": 82,
+            "stop": 131,
+            "periodEnd": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 725.419814,
+          "netPnl": -274.580186,
+          "returnPct": -27.458019,
+          "maxDrawdownPct": 39.923355,
+          "trades": 295,
+          "wins": 117,
+          "profitFactor": 0.769487,
+          "grossProfit": 916.589819,
+          "grossLoss": 1191.170005,
+          "feesPaid": 58.922628,
+          "funding": -1.97554,
+          "tradesPerDay": 0.819444,
+          "longTrades": 117,
+          "shortTrades": 178,
+          "marginStress": 0,
+          "signalsSkipped": 504,
+          "reasons": {
+            "target": 81,
+            "timeout": 85,
+            "stop": 127,
+            "periodEnd": 2
+          }
+        }
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 24,
+        "regime": "btc",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 947.28773,
+        "netPnl": -52.71227,
+        "returnPct": -5.271227,
+        "maxDrawdownPct": 18.544017,
+        "trades": 230,
+        "wins": 100,
+        "profitFactor": 0.94379,
+        "grossProfit": 885.063666,
+        "grossLoss": 937.775937,
+        "feesPaid": 45.936314,
+        "funding": -2.916292,
+        "tradesPerDay": 1.270718,
+        "longTrades": 119,
+        "shortTrades": 111,
+        "marginStress": 0,
+        "signalsSkipped": 419,
+        "reasons": {
+          "target": 81,
+          "timeout": 35,
+          "stop": 111,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 1193.721925,
+        "netPnl": 193.721925,
+        "returnPct": 19.372193,
+        "maxDrawdownPct": 9.416344,
+        "trades": 193,
+        "wins": 95,
+        "profitFactor": 1.298056,
+        "grossProfit": 843.673295,
+        "grossLoss": 649.95137,
+        "feesPaid": 38.63338,
+        "funding": -3.240368,
+        "tradesPerDay": 1.048913,
+        "longTrades": 88,
+        "shortTrades": 105,
+        "marginStress": 0,
+        "signalsSkipped": 467,
+        "reasons": {
+          "stop": 76,
+          "timeout": 42,
+          "target": 73,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 1025.798629,
+        "netPnl": 25.798629,
+        "returnPct": 2.579863,
+        "maxDrawdownPct": 15.907772,
+        "trades": 189,
+        "wins": 83,
+        "profitFactor": 1.035896,
+        "grossProfit": 744.504554,
+        "grossLoss": 718.705925,
+        "feesPaid": 37.806277,
+        "funding": -3.013822,
+        "tradesPerDay": 1.027174,
+        "longTrades": 89,
+        "shortTrades": 100,
+        "marginStress": 0,
+        "signalsSkipped": 425,
+        "reasons": {
+          "stop": 79,
+          "timeout": 45,
+          "target": 63,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -9.166349,
+        "minimumTrades": 189,
+        "maximumDrawdownPct": 18.544017,
+        "weakestReturnPct": -5.271227
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 12,
+        "regime": "btc",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 1097.263134,
+        "netPnl": 97.263134,
+        "returnPct": 9.726313,
+        "maxDrawdownPct": 13.128285,
+        "trades": 254,
+        "wins": 114,
+        "profitFactor": 1.101909,
+        "grossProfit": 1051.671468,
+        "grossLoss": 954.408334,
+        "feesPaid": 50.698008,
+        "funding": -2.50088,
+        "tradesPerDay": 1.403315,
+        "longTrades": 127,
+        "shortTrades": 127,
+        "marginStress": 0,
+        "signalsSkipped": 593,
+        "reasons": {
+          "target": 98,
+          "timeout": 41,
+          "stop": 112,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 1114.7497,
+        "netPnl": 114.7497,
+        "returnPct": 11.47497,
+        "maxDrawdownPct": 13.480332,
+        "trades": 211,
+        "wins": 97,
+        "profitFactor": 1.147994,
+        "grossProfit": 890.119233,
+        "grossLoss": 775.369533,
+        "feesPaid": 42.183996,
+        "funding": -3.495851,
+        "tradesPerDay": 1.146739,
+        "longTrades": 102,
+        "shortTrades": 109,
+        "marginStress": 0,
+        "signalsSkipped": 592,
+        "reasons": {
+          "stop": 88,
+          "timeout": 44,
+          "target": 76,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 939.682411,
+        "netPnl": -60.317589,
+        "returnPct": -6.031759,
+        "maxDrawdownPct": 17.03997,
+        "trades": 204,
+        "wins": 85,
+        "profitFactor": 0.928372,
+        "grossProfit": 781.77695,
+        "grossLoss": 842.094538,
+        "feesPaid": 40.765854,
+        "funding": -3.219262,
+        "tradesPerDay": 1.108696,
+        "longTrades": 98,
+        "shortTrades": 106,
+        "marginStress": 0,
+        "signalsSkipped": 554,
+        "reasons": {
+          "stop": 91,
+          "timeout": 44,
+          "target": 66,
+          "periodEnd": 3
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -9.626798,
+        "minimumTrades": 204,
+        "maximumDrawdownPct": 17.03997,
+        "weakestReturnPct": -6.031759
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 48,
+        "regime": "coin",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 963.732875,
+        "netPnl": -36.267125,
+        "returnPct": -3.626713,
+        "maxDrawdownPct": 13.089072,
+        "trades": 208,
+        "wins": 90,
+        "profitFactor": 0.956949,
+        "grossProfit": 806.147953,
+        "grossLoss": 842.415078,
+        "feesPaid": 41.528135,
+        "funding": -2.458584,
+        "tradesPerDay": 1.149171,
+        "longTrades": 94,
+        "shortTrades": 114,
+        "marginStress": 0,
+        "signalsSkipped": 333,
+        "reasons": {
+          "target": 73,
+          "timeout": 36,
+          "stop": 97,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 1054.050004,
+        "netPnl": 54.050004,
+        "returnPct": 5.405,
+        "maxDrawdownPct": 14.546862,
+        "trades": 201,
+        "wins": 91,
+        "profitFactor": 1.072847,
+        "grossProfit": 796.020748,
+        "grossLoss": 741.970744,
+        "feesPaid": 40.234411,
+        "funding": -5.051998,
+        "tradesPerDay": 1.092391,
+        "longTrades": 99,
+        "shortTrades": 102,
+        "marginStress": 0,
+        "signalsSkipped": 400,
+        "reasons": {
+          "stop": 82,
+          "timeout": 45,
+          "target": 71,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 929.264797,
+        "netPnl": -70.735203,
+        "returnPct": -7.07352,
+        "maxDrawdownPct": 16.458514,
+        "trades": 191,
+        "wins": 79,
+        "profitFactor": 0.907243,
+        "grossProfit": 691.849242,
+        "grossLoss": 762.584444,
+        "feesPaid": 38.198672,
+        "funding": -4.269071,
+        "tradesPerDay": 1.038043,
+        "longTrades": 96,
+        "shortTrades": 95,
+        "marginStress": 0,
+        "signalsSkipped": 367,
+        "reasons": {
+          "stop": 83,
+          "timeout": 43,
+          "target": 62,
+          "periodEnd": 3
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -12.540597,
+        "minimumTrades": 191,
+        "maximumDrawdownPct": 16.458514,
+        "weakestReturnPct": -7.07352
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 12,
+        "regime": "coin",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 846.755647,
+        "netPnl": -153.244353,
+        "returnPct": -15.324435,
+        "maxDrawdownPct": 27.240502,
+        "trades": 334,
+        "wins": 137,
+        "profitFactor": 0.888468,
+        "grossProfit": 1220.752407,
+        "grossLoss": 1373.996761,
+        "feesPaid": 66.716075,
+        "funding": -3.635454,
+        "tradesPerDay": 1.845304,
+        "longTrades": 164,
+        "shortTrades": 170,
+        "marginStress": 0,
+        "signalsSkipped": 944,
+        "reasons": {
+          "target": 112,
+          "timeout": 60,
+          "stop": 159,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 1021.605973,
+        "netPnl": 21.605973,
+        "returnPct": 2.160597,
+        "maxDrawdownPct": 13.500996,
+        "trades": 303,
+        "wins": 137,
+        "profitFactor": 1.018397,
+        "grossProfit": 1196.038136,
+        "grossLoss": 1174.432163,
+        "feesPaid": 60.596912,
+        "funding": -3.678417,
+        "tradesPerDay": 1.646739,
+        "longTrades": 149,
+        "shortTrades": 154,
+        "marginStress": 0,
+        "signalsSkipped": 931,
+        "reasons": {
+          "stop": 140,
+          "timeout": 54,
+          "target": 106,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 926.233577,
+        "netPnl": -73.766423,
+        "returnPct": -7.376642,
+        "maxDrawdownPct": 16.612642,
+        "trades": 281,
+        "wins": 121,
+        "profitFactor": 0.935266,
+        "grossProfit": 1065.758972,
+        "grossLoss": 1139.525396,
+        "feesPaid": 56.177433,
+        "funding": -4.085152,
+        "tradesPerDay": 1.527174,
+        "longTrades": 140,
+        "shortTrades": 141,
+        "marginStress": 0,
+        "signalsSkipped": 886,
+        "reasons": {
+          "stop": 128,
+          "target": 92,
+          "timeout": 59,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -25.550634,
+        "minimumTrades": 281,
+        "maximumDrawdownPct": 27.240502,
+        "weakestReturnPct": -15.324435
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 24,
+        "regime": "coin",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 819.570414,
+        "netPnl": -180.429586,
+        "returnPct": -18.042959,
+        "maxDrawdownPct": 26.04606,
+        "trades": 278,
+        "wins": 111,
+        "profitFactor": 0.843009,
+        "grossProfit": 968.87172,
+        "grossLoss": 1149.301306,
+        "feesPaid": 55.541708,
+        "funding": -3.16961,
+        "tradesPerDay": 1.535912,
+        "longTrades": 139,
+        "shortTrades": 139,
+        "marginStress": 0,
+        "signalsSkipped": 558,
+        "reasons": {
+          "target": 89,
+          "timeout": 55,
+          "stop": 131,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 1093.480597,
+        "netPnl": 93.480597,
+        "returnPct": 9.34806,
+        "maxDrawdownPct": 13.656054,
+        "trades": 252,
+        "wins": 116,
+        "profitFactor": 1.099872,
+        "grossProfit": 1029.488993,
+        "grossLoss": 936.008396,
+        "feesPaid": 50.431461,
+        "funding": -4.226273,
+        "tradesPerDay": 1.369565,
+        "longTrades": 120,
+        "shortTrades": 132,
+        "marginStress": 0,
+        "signalsSkipped": 588,
+        "reasons": {
+          "stop": 111,
+          "timeout": 48,
+          "target": 90,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 885.913776,
+        "netPnl": -114.086224,
+        "returnPct": -11.408622,
+        "maxDrawdownPct": 21.603316,
+        "trades": 252,
+        "wins": 103,
+        "profitFactor": 0.892555,
+        "grossProfit": 947.726589,
+        "grossLoss": 1061.812813,
+        "feesPaid": 50.394736,
+        "funding": -4.059597,
+        "tradesPerDay": 1.369565,
+        "longTrades": 122,
+        "shortTrades": 130,
+        "marginStress": 0,
+        "signalsSkipped": 533,
+        "reasons": {
+          "stop": 121,
+          "timeout": 47,
+          "target": 81,
+          "periodEnd": 3
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -27.867129,
+        "minimumTrades": 252,
+        "maximumDrawdownPct": 26.04606,
+        "weakestReturnPct": -18.042959
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 24,
+        "regime": "btc",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 920.942831,
+        "netPnl": -79.057169,
+        "returnPct": -7.905717,
+        "maxDrawdownPct": 15.832012,
+        "trades": 304,
+        "wins": 131,
+        "profitFactor": 0.902067,
+        "grossProfit": 728.201124,
+        "grossLoss": 807.258293,
+        "feesPaid": 60.703515,
+        "funding": -2.868104,
+        "tradesPerDay": 1.679558,
+        "longTrades": 159,
+        "shortTrades": 145,
+        "marginStress": 0,
+        "signalsSkipped": 345,
+        "reasons": {
+          "stop": 161,
+          "target": 112,
+          "timeout": 29,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 964.242522,
+        "netPnl": -35.757478,
+        "returnPct": -3.575748,
+        "maxDrawdownPct": 12.53361,
+        "trades": 283,
+        "wins": 123,
+        "profitFactor": 0.952371,
+        "grossProfit": 714.996973,
+        "grossLoss": 750.754451,
+        "feesPaid": 56.59735,
+        "funding": -3.012803,
+        "tradesPerDay": 1.538043,
+        "longTrades": 132,
+        "shortTrades": 151,
+        "marginStress": 0,
+        "signalsSkipped": 377,
+        "reasons": {
+          "stop": 152,
+          "timeout": 21,
+          "target": 109,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 812.380678,
+        "netPnl": -187.619322,
+        "returnPct": -18.761932,
+        "maxDrawdownPct": 24.893863,
+        "trades": 275,
+        "wins": 106,
+        "profitFactor": 0.774442,
+        "grossProfit": 644.18234,
+        "grossLoss": 831.801661,
+        "feesPaid": 55.004949,
+        "funding": -2.863494,
+        "tradesPerDay": 1.494565,
+        "longTrades": 129,
+        "shortTrades": 146,
+        "marginStress": 0,
+        "signalsSkipped": 339,
+        "reasons": {
+          "stop": 160,
+          "timeout": 17,
+          "target": 97,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -29.254431,
+        "minimumTrades": 275,
+        "maximumDrawdownPct": 24.893863,
+        "weakestReturnPct": -18.761932
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 12,
+        "regime": "btc",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 921.47073,
+        "netPnl": -78.52927,
+        "returnPct": -7.852927,
+        "maxDrawdownPct": 15.626923,
+        "trades": 369,
+        "wins": 158,
+        "profitFactor": 0.919673,
+        "grossProfit": 899.089559,
+        "grossLoss": 977.618829,
+        "feesPaid": 73.635103,
+        "funding": -2.090073,
+        "tradesPerDay": 2.038674,
+        "longTrades": 189,
+        "shortTrades": 180,
+        "marginStress": 0,
+        "signalsSkipped": 478,
+        "reasons": {
+          "stop": 199,
+          "target": 142,
+          "timeout": 25,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 891.324174,
+        "netPnl": -108.675826,
+        "returnPct": -10.867583,
+        "maxDrawdownPct": 17.152506,
+        "trades": 333,
+        "wins": 137,
+        "profitFactor": 0.880945,
+        "grossProfit": 804.141135,
+        "grossLoss": 912.816961,
+        "feesPaid": 66.511657,
+        "funding": -3.148827,
+        "tradesPerDay": 1.809783,
+        "longTrades": 159,
+        "shortTrades": 174,
+        "marginStress": 0,
+        "signalsSkipped": 470,
+        "reasons": {
+          "stop": 184,
+          "timeout": 22,
+          "target": 124,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 754.32072,
+        "netPnl": -245.67928,
+        "returnPct": -24.567928,
+        "maxDrawdownPct": 29.348473,
+        "trades": 323,
+        "wins": 123,
+        "profitFactor": 0.75124,
+        "grossProfit": 741.938118,
+        "grossLoss": 987.617398,
+        "feesPaid": 64.539449,
+        "funding": -2.970465,
+        "tradesPerDay": 1.755435,
+        "longTrades": 155,
+        "shortTrades": 168,
+        "marginStress": 0,
+        "signalsSkipped": 435,
+        "reasons": {
+          "stop": 185,
+          "timeout": 19,
+          "target": 116,
+          "periodEnd": 3
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -37.701314,
+        "minimumTrades": 323,
+        "maximumDrawdownPct": 29.348473,
+        "weakestReturnPct": -24.567928
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 48,
+        "regime": "btc",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 951.902258,
+        "netPnl": -48.097742,
+        "returnPct": -4.809774,
+        "maxDrawdownPct": 9.732792,
+        "trades": 305,
+        "wins": 131,
+        "profitFactor": 0.910969,
+        "grossProfit": 492.1393,
+        "grossLoss": 540.237042,
+        "feesPaid": 60.930735,
+        "funding": -0.815693,
+        "tradesPerDay": 1.685083,
+        "longTrades": 155,
+        "shortTrades": 150,
+        "marginStress": 0,
+        "signalsSkipped": 154,
+        "reasons": {
+          "stop": 163,
+          "target": 127,
+          "timeout": 14,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 905.711202,
+        "netPnl": -94.288798,
+        "returnPct": -9.42888,
+        "maxDrawdownPct": 14.859003,
+        "trades": 316,
+        "wins": 130,
+        "profitFactor": 0.837848,
+        "grossProfit": 487.195506,
+        "grossLoss": 581.484304,
+        "feesPaid": 63.194588,
+        "funding": -2.257566,
+        "tradesPerDay": 1.717391,
+        "longTrades": 159,
+        "shortTrades": 157,
+        "marginStress": 0,
+        "signalsSkipped": 194,
+        "reasons": {
+          "target": 123,
+          "stop": 179,
+          "timeout": 13,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 728.585579,
+        "netPnl": -271.414421,
+        "returnPct": -27.141442,
+        "maxDrawdownPct": 28.918222,
+        "trades": 292,
+        "wins": 106,
+        "profitFactor": 0.56858,
+        "grossProfit": 357.704915,
+        "grossLoss": 629.119336,
+        "feesPaid": 58.390796,
+        "funding": -1.652789,
+        "tradesPerDay": 1.586957,
+        "longTrades": 149,
+        "shortTrades": 143,
+        "marginStress": 0,
+        "signalsSkipped": 179,
+        "reasons": {
+          "target": 102,
+          "timeout": 11,
+          "stop": 178,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -39.954918,
+        "minimumTrades": 292,
+        "maximumDrawdownPct": 28.918222,
+        "weakestReturnPct": -27.141442
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 24,
+        "regime": "btc",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 819.712629,
+        "netPnl": -180.287371,
+        "returnPct": -18.028737,
+        "maxDrawdownPct": 20.38153,
+        "trades": 406,
+        "wins": 158,
+        "profitFactor": 0.762842,
+        "grossProfit": 579.911507,
+        "grossLoss": 760.198878,
+        "feesPaid": 81.084986,
+        "funding": -1.559831,
+        "tradesPerDay": 2.243094,
+        "longTrades": 215,
+        "shortTrades": 191,
+        "marginStress": 0,
+        "signalsSkipped": 243,
+        "reasons": {
+          "stop": 235,
+          "target": 152,
+          "timeout": 18,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 892.417246,
+        "netPnl": -107.582754,
+        "returnPct": -10.758275,
+        "maxDrawdownPct": 14.769396,
+        "trades": 379,
+        "wins": 156,
+        "profitFactor": 0.844004,
+        "grossProfit": 582.069583,
+        "grossLoss": 689.652337,
+        "feesPaid": 75.748309,
+        "funding": -2.461562,
+        "tradesPerDay": 2.059783,
+        "longTrades": 187,
+        "shortTrades": 192,
+        "marginStress": 0,
+        "signalsSkipped": 281,
+        "reasons": {
+          "target": 147,
+          "stop": 212,
+          "timeout": 19,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 734.218484,
+        "netPnl": -265.781516,
+        "returnPct": -26.578152,
+        "maxDrawdownPct": 28.524271,
+        "trades": 354,
+        "wins": 129,
+        "profitFactor": 0.649354,
+        "grossProfit": 492.194387,
+        "grossLoss": 757.975903,
+        "feesPaid": 70.745453,
+        "funding": -1.806574,
+        "tradesPerDay": 1.923913,
+        "longTrades": 173,
+        "shortTrades": 181,
+        "marginStress": 0,
+        "signalsSkipped": 260,
+        "reasons": {
+          "stop": 214,
+          "target": 125,
+          "timeout": 14,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -40.67195,
+        "minimumTrades": 354,
+        "maximumDrawdownPct": 28.524271,
+        "weakestReturnPct": -26.578152
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 48,
+        "regime": "btc",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 1045.545465,
+        "netPnl": 45.545465,
+        "returnPct": 4.554546,
+        "maxDrawdownPct": 7.778442,
+        "trades": 237,
+        "wins": 109,
+        "profitFactor": 1.077592,
+        "grossProfit": 632.533417,
+        "grossLoss": 586.987952,
+        "feesPaid": 47.323539,
+        "funding": -1.761721,
+        "tradesPerDay": 1.309392,
+        "longTrades": 117,
+        "shortTrades": 120,
+        "marginStress": 0,
+        "signalsSkipped": 222,
+        "reasons": {
+          "stop": 116,
+          "target": 99,
+          "timeout": 20,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 895.920836,
+        "netPnl": -104.079164,
+        "returnPct": -10.407916,
+        "maxDrawdownPct": 15.90771,
+        "trades": 232,
+        "wins": 93,
+        "profitFactor": 0.839544,
+        "grossProfit": 544.567795,
+        "grossLoss": 648.646959,
+        "feesPaid": 46.422698,
+        "funding": -3.196648,
+        "tradesPerDay": 1.26087,
+        "longTrades": 112,
+        "shortTrades": 120,
+        "marginStress": 0,
+        "signalsSkipped": 278,
+        "reasons": {
+          "stop": 131,
+          "timeout": 17,
+          "target": 83,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 707.718652,
+        "netPnl": -292.281348,
+        "returnPct": -29.228135,
+        "maxDrawdownPct": 32.559519,
+        "trades": 230,
+        "wins": 79,
+        "profitFactor": 0.605269,
+        "grossProfit": 448.176156,
+        "grossLoss": 740.457504,
+        "feesPaid": 46.027631,
+        "funding": -2.830138,
+        "tradesPerDay": 1.25,
+        "longTrades": 113,
+        "shortTrades": 117,
+        "marginStress": 0,
+        "signalsSkipped": 241,
+        "reasons": {
+          "stop": 143,
+          "timeout": 13,
+          "target": 73,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -42.504141,
+        "minimumTrades": 230,
+        "maximumDrawdownPct": 32.559519,
+        "weakestReturnPct": -29.228135
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 48,
+        "regime": "btc",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 682.350595,
+        "netPnl": -317.649405,
+        "returnPct": -31.764941,
+        "maxDrawdownPct": 33.786976,
+        "trades": 181,
+        "wins": 66,
+        "profitFactor": 0.615841,
+        "grossProfit": 509.219724,
+        "grossLoss": 826.869129,
+        "feesPaid": 36.197642,
+        "funding": 0.067795,
+        "tradesPerDay": 1.0,
+        "longTrades": 93,
+        "shortTrades": 88,
+        "marginStress": 0,
+        "signalsSkipped": 373,
+        "reasons": {
+          "stop": 95,
+          "timeout": 39,
+          "target": 44,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 986.220516,
+        "netPnl": -13.779484,
+        "returnPct": -1.377948,
+        "maxDrawdownPct": 13.815096,
+        "trades": 152,
+        "wins": 69,
+        "profitFactor": 0.975855,
+        "grossProfit": 556.90793,
+        "grossLoss": 570.687414,
+        "feesPaid": 30.334074,
+        "funding": -0.722243,
+        "tradesPerDay": 0.826087,
+        "longTrades": 67,
+        "shortTrades": 85,
+        "marginStress": 0,
+        "signalsSkipped": 293,
+        "reasons": {
+          "timeout": 35,
+          "stop": 68,
+          "target": 48,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 954.863191,
+        "netPnl": -45.136809,
+        "returnPct": -4.513681,
+        "maxDrawdownPct": 14.089758,
+        "trades": 146,
+        "wins": 65,
+        "profitFactor": 0.920637,
+        "grossProfit": 523.601984,
+        "grossLoss": 568.738793,
+        "feesPaid": 29.135497,
+        "funding": -0.683275,
+        "tradesPerDay": 0.793478,
+        "longTrades": 65,
+        "shortTrades": 81,
+        "marginStress": 0,
+        "signalsSkipped": 286,
+        "reasons": {
+          "timeout": 34,
+          "stop": 64,
+          "target": 47,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -45.666691,
+        "minimumTrades": 146,
+        "maximumDrawdownPct": 33.786976,
+        "weakestReturnPct": -31.764941
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 48,
+        "regime": "coin",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 809.975831,
+        "netPnl": -190.024169,
+        "returnPct": -19.002417,
+        "maxDrawdownPct": 24.8543,
+        "trades": 222,
+        "wins": 92,
+        "profitFactor": 0.794458,
+        "grossProfit": 734.479339,
+        "grossLoss": 924.503508,
+        "feesPaid": 44.362552,
+        "funding": 0.580172,
+        "tradesPerDay": 1.226519,
+        "longTrades": 93,
+        "shortTrades": 129,
+        "marginStress": 0,
+        "signalsSkipped": 542,
+        "reasons": {
+          "stop": 107,
+          "timeout": 46,
+          "target": 66,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 802.817256,
+        "netPnl": -197.182744,
+        "returnPct": -19.718274,
+        "maxDrawdownPct": 27.64459,
+        "trades": 206,
+        "wins": 85,
+        "profitFactor": 0.766714,
+        "grossProfit": 648.05887,
+        "grossLoss": 845.241614,
+        "feesPaid": 41.104671,
+        "funding": -1.011967,
+        "tradesPerDay": 1.119565,
+        "longTrades": 97,
+        "shortTrades": 109,
+        "marginStress": 0,
+        "signalsSkipped": 463,
+        "reasons": {
+          "target": 54,
+          "timeout": 48,
+          "stop": 101,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 714.974679,
+        "netPnl": -285.025321,
+        "returnPct": -28.502532,
+        "maxDrawdownPct": 36.291025,
+        "trades": 205,
+        "wins": 80,
+        "profitFactor": 0.68461,
+        "grossProfit": 618.698473,
+        "grossLoss": 903.723794,
+        "feesPaid": 40.928723,
+        "funding": -1.12863,
+        "tradesPerDay": 1.11413,
+        "longTrades": 99,
+        "shortTrades": 106,
+        "marginStress": 0,
+        "signalsSkipped": 447,
+        "reasons": {
+          "target": 54,
+          "timeout": 45,
+          "stop": 103,
+          "periodEnd": 3
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -46.112162,
+        "minimumTrades": 205,
+        "maximumDrawdownPct": 36.291025,
+        "weakestReturnPct": -28.502532
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 48,
+        "regime": "btc",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 666.697812,
+        "netPnl": -333.302188,
+        "returnPct": -33.330219,
+        "maxDrawdownPct": 35.347925,
+        "trades": 259,
+        "wins": 82,
+        "profitFactor": 0.58447,
+        "grossProfit": 468.811847,
+        "grossLoss": 802.114035,
+        "feesPaid": 51.779368,
+        "funding": -0.210489,
+        "tradesPerDay": 1.430939,
+        "longTrades": 137,
+        "shortTrades": 122,
+        "marginStress": 0,
+        "signalsSkipped": 295,
+        "reasons": {
+          "stop": 158,
+          "timeout": 27,
+          "target": 72,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 933.043826,
+        "netPnl": -66.956174,
+        "returnPct": -6.695617,
+        "maxDrawdownPct": 12.081357,
+        "trades": 218,
+        "wins": 92,
+        "profitFactor": 0.88196,
+        "grossProfit": 500.278875,
+        "grossLoss": 567.235049,
+        "feesPaid": 43.553862,
+        "funding": -0.426216,
+        "tradesPerDay": 1.184783,
+        "longTrades": 92,
+        "shortTrades": 126,
+        "marginStress": 0,
+        "signalsSkipped": 227,
+        "reasons": {
+          "timeout": 25,
+          "stop": 114,
+          "target": 79
+        }
+      },
+      "validationStress": {
+        "endingEquity": 781.061379,
+        "netPnl": -218.938621,
+        "returnPct": -21.893862,
+        "maxDrawdownPct": 24.44492,
+        "trades": 213,
+        "wins": 82,
+        "profitFactor": 0.658566,
+        "grossProfit": 422.29351,
+        "grossLoss": 641.232131,
+        "feesPaid": 42.540094,
+        "funding": -0.39157,
+        "tradesPerDay": 1.157609,
+        "longTrades": 93,
+        "shortTrades": 120,
+        "marginStress": 0,
+        "signalsSkipped": 219,
+        "reasons": {
+          "timeout": 24,
+          "stop": 118,
+          "target": 71
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -50.126566,
+        "minimumTrades": 213,
+        "maximumDrawdownPct": 35.347925,
+        "weakestReturnPct": -33.330219
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 24,
+        "regime": "coin",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 828.419543,
+        "netPnl": -171.580457,
+        "returnPct": -17.158046,
+        "maxDrawdownPct": 22.927924,
+        "trades": 396,
+        "wins": 162,
+        "profitFactor": 0.84288,
+        "grossProfit": 920.456046,
+        "grossLoss": 1092.036502,
+        "feesPaid": 79.15572,
+        "funding": -3.450208,
+        "tradesPerDay": 2.187845,
+        "longTrades": 187,
+        "shortTrades": 209,
+        "marginStress": 0,
+        "signalsSkipped": 440,
+        "reasons": {
+          "stop": 217,
+          "target": 142,
+          "timeout": 35,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 858.350077,
+        "netPnl": -141.649923,
+        "returnPct": -14.164992,
+        "maxDrawdownPct": 20.382851,
+        "trades": 371,
+        "wins": 154,
+        "profitFactor": 0.86003,
+        "grossProfit": 870.354323,
+        "grossLoss": 1012.004246,
+        "feesPaid": 74.234635,
+        "funding": -4.088023,
+        "tradesPerDay": 2.016304,
+        "longTrades": 177,
+        "shortTrades": 194,
+        "marginStress": 0,
+        "signalsSkipped": 469,
+        "reasons": {
+          "stop": 204,
+          "timeout": 31,
+          "target": 134,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 659.613676,
+        "netPnl": -340.386324,
+        "returnPct": -34.038632,
+        "maxDrawdownPct": 38.239508,
+        "trades": 358,
+        "wins": 130,
+        "profitFactor": 0.693924,
+        "grossProfit": 771.71085,
+        "grossLoss": 1112.097174,
+        "feesPaid": 71.613996,
+        "funding": -3.84286,
+        "tradesPerDay": 1.945652,
+        "longTrades": 173,
+        "shortTrades": 185,
+        "marginStress": 0,
+        "signalsSkipped": 427,
+        "reasons": {
+          "stop": 215,
+          "timeout": 24,
+          "target": 117,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -52.046651,
+        "minimumTrades": 358,
+        "maximumDrawdownPct": 38.239508,
+        "weakestReturnPct": -34.038632
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 48,
+        "regime": "coin",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 858.448983,
+        "netPnl": -141.551017,
+        "returnPct": -14.155102,
+        "maxDrawdownPct": 15.584408,
+        "trades": 358,
+        "wins": 142,
+        "profitFactor": 0.789583,
+        "grossProfit": 531.166747,
+        "grossLoss": 672.717764,
+        "feesPaid": 71.550545,
+        "funding": -1.083582,
+        "tradesPerDay": 1.977901,
+        "longTrades": 167,
+        "shortTrades": 191,
+        "marginStress": 0,
+        "signalsSkipped": 183,
+        "reasons": {
+          "stop": 205,
+          "target": 138,
+          "timeout": 14,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 870.245586,
+        "netPnl": -129.754414,
+        "returnPct": -12.975441,
+        "maxDrawdownPct": 17.524569,
+        "trades": 375,
+        "wins": 150,
+        "profitFactor": 0.811137,
+        "grossProfit": 557.275831,
+        "grossLoss": 687.030245,
+        "feesPaid": 74.996791,
+        "funding": -2.75462,
+        "tradesPerDay": 2.038043,
+        "longTrades": 190,
+        "shortTrades": 185,
+        "marginStress": 0,
+        "signalsSkipped": 226,
+        "reasons": {
+          "stop": 211,
+          "target": 143,
+          "timeout": 19,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 641.16313,
+        "netPnl": -358.83687,
+        "returnPct": -35.883687,
+        "maxDrawdownPct": 36.62893,
+        "trades": 350,
+        "wins": 123,
+        "profitFactor": 0.526395,
+        "grossProfit": 398.834698,
+        "grossLoss": 757.671568,
+        "feesPaid": 70.001961,
+        "funding": -2.044045,
+        "tradesPerDay": 1.902174,
+        "longTrades": 180,
+        "shortTrades": 170,
+        "marginStress": 0,
+        "signalsSkipped": 208,
+        "reasons": {
+          "stop": 214,
+          "target": 119,
+          "timeout": 15,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -53.173789,
+        "minimumTrades": 350,
+        "maximumDrawdownPct": 36.62893,
+        "weakestReturnPct": -35.883687
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 48,
+        "regime": "btc",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 749.838389,
+        "netPnl": -250.161611,
+        "returnPct": -25.016161,
+        "maxDrawdownPct": 27.197705,
+        "trades": 339,
+        "wins": 121,
+        "profitFactor": 0.622023,
+        "grossProfit": 411.682187,
+        "grossLoss": 661.843798,
+        "feesPaid": 67.784091,
+        "funding": -0.295132,
+        "tradesPerDay": 1.872928,
+        "longTrades": 183,
+        "shortTrades": 156,
+        "marginStress": 0,
+        "signalsSkipped": 215,
+        "reasons": {
+          "stop": 198,
+          "target": 110,
+          "timeout": 31
+        }
+      },
+      "validation": {
+        "endingEquity": 869.945553,
+        "netPnl": -130.054447,
+        "returnPct": -13.005445,
+        "maxDrawdownPct": 15.36856,
+        "trades": 277,
+        "wins": 115,
+        "profitFactor": 0.742166,
+        "grossProfit": 374.35716,
+        "grossLoss": 504.411607,
+        "feesPaid": 55.354137,
+        "funding": -0.278382,
+        "tradesPerDay": 1.505435,
+        "longTrades": 113,
+        "shortTrades": 164,
+        "marginStress": 0,
+        "signalsSkipped": 168,
+        "reasons": {
+          "stop": 153,
+          "timeout": 27,
+          "target": 97
+        }
+      },
+      "validationStress": {
+        "endingEquity": 644.569662,
+        "netPnl": -355.430338,
+        "returnPct": -35.543034,
+        "maxDrawdownPct": 36.313368,
+        "trades": 276,
+        "wins": 91,
+        "profitFactor": 0.434105,
+        "grossProfit": 272.655096,
+        "grossLoss": 628.085434,
+        "feesPaid": 55.143021,
+        "funding": -0.139058,
+        "tradesPerDay": 1.5,
+        "longTrades": 115,
+        "shortTrades": 161,
+        "marginStress": 0,
+        "signalsSkipped": 156,
+        "reasons": {
+          "stop": 175,
+          "timeout": 22,
+          "target": 79
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -53.793508,
+        "minimumTrades": 276,
+        "maximumDrawdownPct": 36.313368,
+        "weakestReturnPct": -35.543034
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 24,
+        "regime": "btc",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 697.977292,
+        "netPnl": -302.022708,
+        "returnPct": -30.202271,
+        "maxDrawdownPct": 34.716845,
+        "trades": 327,
+        "wins": 115,
+        "profitFactor": 0.681914,
+        "grossProfit": 647.477048,
+        "grossLoss": 949.499756,
+        "feesPaid": 65.358626,
+        "funding": -0.879044,
+        "tradesPerDay": 1.80663,
+        "longTrades": 160,
+        "shortTrades": 167,
+        "marginStress": 0,
+        "signalsSkipped": 400,
+        "reasons": {
+          "stop": 193,
+          "target": 104,
+          "timeout": 27,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 813.297225,
+        "netPnl": -186.702775,
+        "returnPct": -18.670277,
+        "maxDrawdownPct": 20.31836,
+        "trades": 259,
+        "wins": 99,
+        "profitFactor": 0.743,
+        "grossProfit": 539.766924,
+        "grossLoss": 726.469699,
+        "feesPaid": 51.791574,
+        "funding": -1.171295,
+        "tradesPerDay": 1.407609,
+        "longTrades": 121,
+        "shortTrades": 138,
+        "marginStress": 0,
+        "signalsSkipped": 368,
+        "reasons": {
+          "stop": 145,
+          "timeout": 27,
+          "target": 87
+        }
+      },
+      "validationStress": {
+        "endingEquity": 644.206537,
+        "netPnl": -355.793463,
+        "returnPct": -35.579346,
+        "maxDrawdownPct": 36.104185,
+        "trades": 257,
+        "wins": 88,
+        "profitFactor": 0.566988,
+        "grossProfit": 465.876927,
+        "grossLoss": 821.67039,
+        "feesPaid": 51.392377,
+        "funding": -0.899253,
+        "tradesPerDay": 1.396739,
+        "longTrades": 120,
+        "shortTrades": 137,
+        "marginStress": 0,
+        "signalsSkipped": 357,
+        "reasons": {
+          "stop": 154,
+          "timeout": 25,
+          "target": 78
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -54.855791,
+        "minimumTrades": 257,
+        "maximumDrawdownPct": 36.104185,
+        "weakestReturnPct": -35.579346
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 48,
+        "regime": "coin",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 988.067504,
+        "netPnl": -11.932496,
+        "returnPct": -1.19325,
+        "maxDrawdownPct": 9.159857,
+        "trades": 279,
+        "wins": 121,
+        "profitFactor": 0.983463,
+        "grossProfit": 709.610366,
+        "grossLoss": 721.542862,
+        "feesPaid": 55.748331,
+        "funding": -2.063899,
+        "tradesPerDay": 1.541436,
+        "longTrades": 127,
+        "shortTrades": 152,
+        "marginStress": 0,
+        "signalsSkipped": 262,
+        "reasons": {
+          "target": 112,
+          "stop": 144,
+          "timeout": 21,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 843.185818,
+        "netPnl": -156.814182,
+        "returnPct": -15.681418,
+        "maxDrawdownPct": 21.141749,
+        "trades": 280,
+        "wins": 114,
+        "profitFactor": 0.800584,
+        "grossProfit": 629.553624,
+        "grossLoss": 786.367806,
+        "feesPaid": 56.011988,
+        "funding": -3.913457,
+        "tradesPerDay": 1.521739,
+        "longTrades": 139,
+        "shortTrades": 141,
+        "marginStress": 0,
+        "signalsSkipped": 321,
+        "reasons": {
+          "stop": 158,
+          "timeout": 22,
+          "target": 98,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 624.125197,
+        "netPnl": -375.874803,
+        "returnPct": -37.58748,
+        "maxDrawdownPct": 40.74676,
+        "trades": 280,
+        "wins": 96,
+        "profitFactor": 0.585204,
+        "grossProfit": 530.292969,
+        "grossLoss": 906.167772,
+        "feesPaid": 55.995771,
+        "funding": -3.508878,
+        "tradesPerDay": 1.521739,
+        "longTrades": 140,
+        "shortTrades": 140,
+        "marginStress": 0,
+        "signalsSkipped": 278,
+        "reasons": {
+          "stop": 173,
+          "timeout": 18,
+          "target": 87,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -55.257723,
+        "minimumTrades": 279,
+        "maximumDrawdownPct": 40.74676,
+        "weakestReturnPct": -37.58748
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 24,
+        "regime": "btc",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 670.256571,
+        "netPnl": -329.743429,
+        "returnPct": -32.974343,
+        "maxDrawdownPct": 35.382256,
+        "trades": 429,
+        "wins": 148,
+        "profitFactor": 0.605254,
+        "grossProfit": 505.588178,
+        "grossLoss": 835.331607,
+        "feesPaid": 85.773306,
+        "funding": -0.694856,
+        "tradesPerDay": 2.370166,
+        "longTrades": 210,
+        "shortTrades": 219,
+        "marginStress": 0,
+        "signalsSkipped": 298,
+        "reasons": {
+          "stop": 255,
+          "target": 134,
+          "timeout": 37,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 795.904593,
+        "netPnl": -204.095407,
+        "returnPct": -20.409541,
+        "maxDrawdownPct": 23.191072,
+        "trades": 361,
+        "wins": 140,
+        "profitFactor": 0.699872,
+        "grossProfit": 475.93318,
+        "grossLoss": 680.028586,
+        "feesPaid": 72.138551,
+        "funding": -0.959224,
+        "tradesPerDay": 1.961957,
+        "longTrades": 170,
+        "shortTrades": 191,
+        "marginStress": 0,
+        "signalsSkipped": 266,
+        "reasons": {
+          "stop": 207,
+          "timeout": 28,
+          "target": 126
+        }
+      },
+      "validationStress": {
+        "endingEquity": 624.989627,
+        "netPnl": -375.010373,
+        "returnPct": -37.501037,
+        "maxDrawdownPct": 38.487545,
+        "trades": 354,
+        "wins": 120,
+        "profitFactor": 0.513286,
+        "grossProfit": 395.484435,
+        "grossLoss": 770.494808,
+        "feesPaid": 70.734419,
+        "funding": -0.619219,
+        "tradesPerDay": 1.923913,
+        "longTrades": 166,
+        "shortTrades": 188,
+        "marginStress": 0,
+        "signalsSkipped": 260,
+        "reasons": {
+          "stop": 218,
+          "timeout": 25,
+          "target": 111
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -58.135793,
+        "minimumTrades": 354,
+        "maximumDrawdownPct": 38.487545,
+        "weakestReturnPct": -37.501037
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 12,
+        "regime": "btc",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 697.621839,
+        "netPnl": -302.378161,
+        "returnPct": -30.237816,
+        "maxDrawdownPct": 35.828556,
+        "trades": 347,
+        "wins": 125,
+        "profitFactor": 0.705335,
+        "grossProfit": 723.798804,
+        "grossLoss": 1026.176965,
+        "feesPaid": 69.315484,
+        "funding": -1.453481,
+        "tradesPerDay": 1.917127,
+        "longTrades": 180,
+        "shortTrades": 167,
+        "marginStress": 0,
+        "signalsSkipped": 403,
+        "reasons": {
+          "stop": 202,
+          "target": 115,
+          "timeout": 27,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 820.497517,
+        "netPnl": -179.502483,
+        "returnPct": -17.950248,
+        "maxDrawdownPct": 23.927787,
+        "trades": 298,
+        "wins": 120,
+        "profitFactor": 0.781377,
+        "grossProfit": 641.555612,
+        "grossLoss": 821.058096,
+        "feesPaid": 59.632956,
+        "funding": -1.656095,
+        "tradesPerDay": 1.619565,
+        "longTrades": 140,
+        "shortTrades": 158,
+        "marginStress": 0,
+        "signalsSkipped": 432,
+        "reasons": {
+          "stop": 165,
+          "timeout": 32,
+          "target": 100,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 624.224145,
+        "netPnl": -375.775855,
+        "returnPct": -37.577585,
+        "maxDrawdownPct": 40.504878,
+        "trades": 294,
+        "wins": 106,
+        "profitFactor": 0.593496,
+        "grossProfit": 548.633528,
+        "grossLoss": 924.409383,
+        "feesPaid": 58.823377,
+        "funding": -1.38248,
+        "tradesPerDay": 1.597826,
+        "longTrades": 136,
+        "shortTrades": 158,
+        "marginStress": 0,
+        "signalsSkipped": 425,
+        "reasons": {
+          "stop": 171,
+          "timeout": 32,
+          "target": 90,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -58.305613,
+        "minimumTrades": 294,
+        "maximumDrawdownPct": 40.504878,
+        "weakestReturnPct": -37.577585
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 12,
+        "regime": "btc",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 814.769961,
+        "netPnl": -185.230039,
+        "returnPct": -18.523004,
+        "maxDrawdownPct": 19.112485,
+        "trades": 511,
+        "wins": 206,
+        "profitFactor": 0.802268,
+        "grossProfit": 751.541616,
+        "grossLoss": 936.771655,
+        "feesPaid": 102.073541,
+        "funding": -1.79176,
+        "tradesPerDay": 2.823204,
+        "longTrades": 266,
+        "shortTrades": 245,
+        "marginStress": 0,
+        "signalsSkipped": 336,
+        "reasons": {
+          "stop": 289,
+          "target": 198,
+          "timeout": 23,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 786.203152,
+        "netPnl": -213.796848,
+        "returnPct": -21.379685,
+        "maxDrawdownPct": 23.897718,
+        "trades": 460,
+        "wins": 179,
+        "profitFactor": 0.753933,
+        "grossProfit": 655.060605,
+        "grossLoss": 868.857453,
+        "feesPaid": 91.923329,
+        "funding": -2.500836,
+        "tradesPerDay": 2.5,
+        "longTrades": 227,
+        "shortTrades": 233,
+        "marginStress": 0,
+        "signalsSkipped": 343,
+        "reasons": {
+          "target": 169,
+          "stop": 270,
+          "timeout": 20,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 605.322126,
+        "netPnl": -394.677874,
+        "returnPct": -39.467787,
+        "maxDrawdownPct": 40.633033,
+        "trades": 444,
+        "wins": 159,
+        "profitFactor": 0.595681,
+        "grossProfit": 581.47708,
+        "grossLoss": 976.154954,
+        "feesPaid": 88.713299,
+        "funding": -1.855421,
+        "tradesPerDay": 2.413043,
+        "longTrades": 217,
+        "shortTrades": 227,
+        "marginStress": 0,
+        "signalsSkipped": 314,
+        "reasons": {
+          "target": 150,
+          "timeout": 16,
+          "stop": 277,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -59.594744,
+        "minimumTrades": 444,
+        "maximumDrawdownPct": 40.633033,
+        "weakestReturnPct": -39.467787
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 24,
+        "regime": "btc",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 600.507853,
+        "netPnl": -399.492147,
+        "returnPct": -39.949215,
+        "maxDrawdownPct": 43.279883,
+        "trades": 211,
+        "wins": 72,
+        "profitFactor": 0.600981,
+        "grossProfit": 601.694519,
+        "grossLoss": 1001.186666,
+        "feesPaid": 42.127265,
+        "funding": -0.470368,
+        "tradesPerDay": 1.165746,
+        "longTrades": 109,
+        "shortTrades": 102,
+        "marginStress": 0,
+        "signalsSkipped": 516,
+        "reasons": {
+          "stop": 117,
+          "target": 56,
+          "timeout": 37,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 901.517984,
+        "netPnl": -98.482016,
+        "returnPct": -9.848202,
+        "maxDrawdownPct": 16.785178,
+        "trades": 178,
+        "wins": 77,
+        "profitFactor": 0.863239,
+        "grossProfit": 621.623099,
+        "grossLoss": 720.105115,
+        "feesPaid": 35.574788,
+        "funding": -1.653892,
+        "tradesPerDay": 0.967391,
+        "longTrades": 84,
+        "shortTrades": 94,
+        "marginStress": 0,
+        "signalsSkipped": 449,
+        "reasons": {
+          "stop": 85,
+          "timeout": 40,
+          "target": 53
+        }
+      },
+      "validationStress": {
+        "endingEquity": 816.793233,
+        "netPnl": -183.206767,
+        "returnPct": -18.320677,
+        "maxDrawdownPct": 23.222309,
+        "trades": 179,
+        "wins": 74,
+        "profitFactor": 0.756728,
+        "grossProfit": 569.887712,
+        "grossLoss": 753.094479,
+        "feesPaid": 35.776447,
+        "funding": -1.583148,
+        "tradesPerDay": 0.972826,
+        "longTrades": 85,
+        "shortTrades": 94,
+        "marginStress": 0,
+        "signalsSkipped": 435,
+        "reasons": {
+          "stop": 86,
+          "timeout": 39,
+          "target": 54
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -59.744989,
+        "minimumTrades": 178,
+        "maximumDrawdownPct": 43.279883,
+        "weakestReturnPct": -39.949215
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 24,
+        "regime": "coin",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 696.64041,
+        "netPnl": -303.35959,
+        "returnPct": -30.335959,
+        "maxDrawdownPct": 32.10953,
+        "trades": 529,
+        "wins": 195,
+        "profitFactor": 0.701755,
+        "grossProfit": 713.788412,
+        "grossLoss": 1017.148002,
+        "feesPaid": 105.694335,
+        "funding": -2.388241,
+        "tradesPerDay": 2.922652,
+        "longTrades": 253,
+        "shortTrades": 276,
+        "marginStress": 0,
+        "signalsSkipped": 307,
+        "reasons": {
+          "stop": 317,
+          "target": 187,
+          "timeout": 24,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 836.220845,
+        "netPnl": -163.779155,
+        "returnPct": -16.377916,
+        "maxDrawdownPct": 19.499389,
+        "trades": 481,
+        "wins": 200,
+        "profitFactor": 0.811934,
+        "grossProfit": 707.08293,
+        "grossLoss": 870.862085,
+        "feesPaid": 96.189594,
+        "funding": -3.09689,
+        "tradesPerDay": 2.61413,
+        "longTrades": 238,
+        "shortTrades": 243,
+        "marginStress": 0,
+        "signalsSkipped": 359,
+        "reasons": {
+          "stop": 267,
+          "target": 181,
+          "timeout": 32,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 591.297291,
+        "netPnl": -408.702709,
+        "returnPct": -40.870271,
+        "maxDrawdownPct": 41.923359,
+        "trades": 459,
+        "wins": 163,
+        "profitFactor": 0.588239,
+        "grossProfit": 583.870374,
+        "grossLoss": 992.573083,
+        "feesPaid": 91.770086,
+        "funding": -2.362944,
+        "tradesPerDay": 2.494565,
+        "longTrades": 229,
+        "shortTrades": 230,
+        "marginStress": 0,
+        "signalsSkipped": 326,
+        "reasons": {
+          "stop": 283,
+          "target": 155,
+          "timeout": 21
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -62.205693,
+        "minimumTrades": 459,
+        "maximumDrawdownPct": 41.923359,
+        "weakestReturnPct": -40.870271
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 24,
+        "regime": "coin",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 574.162533,
+        "netPnl": -425.837467,
+        "returnPct": -42.583747,
+        "maxDrawdownPct": 47.117339,
+        "trades": 250,
+        "wins": 86,
+        "profitFactor": 0.632298,
+        "grossProfit": 732.268314,
+        "grossLoss": 1158.10578,
+        "feesPaid": 49.945527,
+        "funding": -0.085439,
+        "tradesPerDay": 1.381215,
+        "longTrades": 121,
+        "shortTrades": 129,
+        "marginStress": 0,
+        "signalsSkipped": 684,
+        "reasons": {
+          "stop": 138,
+          "target": 68,
+          "timeout": 43,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 895.354864,
+        "netPnl": -104.645136,
+        "returnPct": -10.464514,
+        "maxDrawdownPct": 16.569805,
+        "trades": 230,
+        "wins": 100,
+        "profitFactor": 0.8856,
+        "grossProfit": 810.087871,
+        "grossLoss": 914.733007,
+        "feesPaid": 45.915508,
+        "funding": -1.758044,
+        "tradesPerDay": 1.25,
+        "longTrades": 110,
+        "shortTrades": 120,
+        "marginStress": 0,
+        "signalsSkipped": 623,
+        "reasons": {
+          "stop": 107,
+          "timeout": 51,
+          "target": 70,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 789.447874,
+        "netPnl": -210.552126,
+        "returnPct": -21.055213,
+        "maxDrawdownPct": 24.027988,
+        "trades": 235,
+        "wins": 98,
+        "profitFactor": 0.786535,
+        "grossProfit": 775.801902,
+        "grossLoss": 986.354027,
+        "feesPaid": 46.916267,
+        "funding": -1.600205,
+        "tradesPerDay": 1.277174,
+        "longTrades": 112,
+        "shortTrades": 123,
+        "marginStress": 0,
+        "signalsSkipped": 596,
+        "reasons": {
+          "stop": 112,
+          "timeout": 48,
+          "target": 73,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -64.129296,
+        "minimumTrades": 230,
+        "maximumDrawdownPct": 47.117339,
+        "weakestReturnPct": -42.583747
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 48,
+        "regime": "coin",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 620.631415,
+        "netPnl": -379.368585,
+        "returnPct": -37.936858,
+        "maxDrawdownPct": 38.840177,
+        "trades": 342,
+        "wins": 116,
+        "profitFactor": 0.632165,
+        "grossProfit": 651.986579,
+        "grossLoss": 1031.355163,
+        "feesPaid": 68.372792,
+        "funding": 0.012223,
+        "tradesPerDay": 1.889503,
+        "longTrades": 146,
+        "shortTrades": 196,
+        "marginStress": 0,
+        "signalsSkipped": 422,
+        "reasons": {
+          "stop": 205,
+          "timeout": 34,
+          "target": 101,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 798.693798,
+        "netPnl": -201.306202,
+        "returnPct": -20.13062,
+        "maxDrawdownPct": 26.846027,
+        "trades": 304,
+        "wins": 119,
+        "profitFactor": 0.760083,
+        "grossProfit": 637.758573,
+        "grossLoss": 839.064775,
+        "feesPaid": 60.752017,
+        "funding": -0.992233,
+        "tradesPerDay": 1.652174,
+        "longTrades": 139,
+        "shortTrades": 165,
+        "marginStress": 0,
+        "signalsSkipped": 365,
+        "reasons": {
+          "target": 100,
+          "timeout": 33,
+          "stop": 169,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 588.53305,
+        "netPnl": -411.46695,
+        "returnPct": -41.146695,
+        "maxDrawdownPct": 44.246543,
+        "trades": 298,
+        "wins": 104,
+        "profitFactor": 0.563819,
+        "grossProfit": 531.872279,
+        "grossLoss": 943.339228,
+        "feesPaid": 59.56034,
+        "funding": -0.900812,
+        "tradesPerDay": 1.619565,
+        "longTrades": 140,
+        "shortTrades": 158,
+        "marginStress": 0,
+        "signalsSkipped": 354,
+        "reasons": {
+          "target": 91,
+          "timeout": 31,
+          "stop": 175,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -64.342075,
+        "minimumTrades": 298,
+        "maximumDrawdownPct": 44.246543,
+        "weakestReturnPct": -41.146695
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 12,
+        "regime": "btc",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 730.511371,
+        "netPnl": -269.488629,
+        "returnPct": -26.948863,
+        "maxDrawdownPct": 30.654183,
+        "trades": 448,
+        "wins": 168,
+        "profitFactor": 0.688537,
+        "grossProfit": 595.746395,
+        "grossLoss": 865.235024,
+        "feesPaid": 89.532497,
+        "funding": -1.052328,
+        "tradesPerDay": 2.475138,
+        "longTrades": 237,
+        "shortTrades": 211,
+        "marginStress": 0,
+        "signalsSkipped": 302,
+        "reasons": {
+          "stop": 260,
+          "target": 157,
+          "timeout": 29,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 786.908294,
+        "netPnl": -213.091706,
+        "returnPct": -21.309171,
+        "maxDrawdownPct": 23.042603,
+        "trades": 408,
+        "wins": 155,
+        "profitFactor": 0.718134,
+        "grossProfit": 542.910598,
+        "grossLoss": 756.002304,
+        "feesPaid": 81.63053,
+        "funding": -1.386969,
+        "tradesPerDay": 2.217391,
+        "longTrades": 193,
+        "shortTrades": 215,
+        "marginStress": 0,
+        "signalsSkipped": 322,
+        "reasons": {
+          "stop": 233,
+          "timeout": 29,
+          "target": 145,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 571.849373,
+        "netPnl": -428.150627,
+        "returnPct": -42.815063,
+        "maxDrawdownPct": 43.200662,
+        "trades": 407,
+        "wins": 141,
+        "profitFactor": 0.519487,
+        "grossProfit": 462.877142,
+        "grossLoss": 891.027768,
+        "feesPaid": 81.429206,
+        "funding": -0.969184,
+        "tradesPerDay": 2.211957,
+        "longTrades": 195,
+        "shortTrades": 212,
+        "marginStress": 0,
+        "signalsSkipped": 312,
+        "reasons": {
+          "stop": 245,
+          "timeout": 26,
+          "target": 135,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -64.882571,
+        "minimumTrades": 407,
+        "maximumDrawdownPct": 43.200662,
+        "weakestReturnPct": -42.815063
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 24,
+        "regime": "coin",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 616.751902,
+        "netPnl": -383.248098,
+        "returnPct": -38.32481,
+        "maxDrawdownPct": 42.129522,
+        "trades": 413,
+        "wins": 145,
+        "profitFactor": 0.683358,
+        "grossProfit": 827.101983,
+        "grossLoss": 1210.350081,
+        "feesPaid": 82.591222,
+        "funding": -0.324013,
+        "tradesPerDay": 2.281768,
+        "longTrades": 184,
+        "shortTrades": 229,
+        "marginStress": 0,
+        "signalsSkipped": 521,
+        "reasons": {
+          "stop": 245,
+          "target": 132,
+          "timeout": 33,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 816.613035,
+        "netPnl": -183.386965,
+        "returnPct": -18.338696,
+        "maxDrawdownPct": 21.002881,
+        "trades": 364,
+        "wins": 145,
+        "profitFactor": 0.814982,
+        "grossProfit": 807.797128,
+        "grossLoss": 991.184093,
+        "feesPaid": 72.75624,
+        "funding": -1.421192,
+        "tradesPerDay": 1.978261,
+        "longTrades": 181,
+        "shortTrades": 183,
+        "marginStress": 0,
+        "signalsSkipped": 489,
+        "reasons": {
+          "stop": 198,
+          "timeout": 34,
+          "target": 130,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 577.697459,
+        "netPnl": -422.302541,
+        "returnPct": -42.230254,
+        "maxDrawdownPct": 43.196681,
+        "trades": 354,
+        "wins": 126,
+        "profitFactor": 0.616153,
+        "grossProfit": 677.880667,
+        "grossLoss": 1100.183208,
+        "feesPaid": 70.734319,
+        "funding": -1.206215,
+        "tradesPerDay": 1.923913,
+        "longTrades": 179,
+        "shortTrades": 175,
+        "marginStress": 0,
+        "signalsSkipped": 477,
+        "reasons": {
+          "stop": 208,
+          "timeout": 29,
+          "target": 115,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -65.078634,
+        "minimumTrades": 354,
+        "maximumDrawdownPct": 43.196681,
+        "weakestReturnPct": -42.230254
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 12,
+        "regime": "btc",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 550.865738,
+        "netPnl": -449.134262,
+        "returnPct": -44.913426,
+        "maxDrawdownPct": 48.430388,
+        "trades": 219,
+        "wins": 72,
+        "profitFactor": 0.581809,
+        "grossProfit": 624.858394,
+        "grossLoss": 1073.992656,
+        "feesPaid": 43.709874,
+        "funding": -0.835139,
+        "tradesPerDay": 1.209945,
+        "longTrades": 111,
+        "shortTrades": 108,
+        "marginStress": 0,
+        "signalsSkipped": 531,
+        "reasons": {
+          "stop": 128,
+          "target": 57,
+          "timeout": 33,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 900.773442,
+        "netPnl": -99.226558,
+        "returnPct": -9.922656,
+        "maxDrawdownPct": 22.343206,
+        "trades": 199,
+        "wins": 88,
+        "profitFactor": 0.872337,
+        "grossProfit": 678.029739,
+        "grossLoss": 777.256297,
+        "feesPaid": 39.860939,
+        "funding": -1.298426,
+        "tradesPerDay": 1.081522,
+        "longTrades": 88,
+        "shortTrades": 111,
+        "marginStress": 0,
+        "signalsSkipped": 531,
+        "reasons": {
+          "stop": 91,
+          "timeout": 47,
+          "target": 59,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 807.06808,
+        "netPnl": -192.93192,
+        "returnPct": -19.293192,
+        "maxDrawdownPct": 29.093591,
+        "trades": 202,
+        "wins": 82,
+        "profitFactor": 0.769218,
+        "grossProfit": 643.061574,
+        "grossLoss": 835.993494,
+        "feesPaid": 40.460524,
+        "funding": -1.396706,
+        "tradesPerDay": 1.097826,
+        "longTrades": 89,
+        "shortTrades": 113,
+        "marginStress": 0,
+        "signalsSkipped": 517,
+        "reasons": {
+          "stop": 97,
+          "timeout": 43,
+          "target": 60,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -66.85547,
+        "minimumTrades": 199,
+        "maximumDrawdownPct": 48.430388,
+        "weakestReturnPct": -44.913426
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 12,
+        "regime": "coin",
+        "holdHours": 72,
+        "target": 0.05,
+        "stop": 0.035
+      },
+      "train": {
+        "endingEquity": 524.969627,
+        "netPnl": -475.030373,
+        "returnPct": -47.503037,
+        "maxDrawdownPct": 50.981125,
+        "trades": 279,
+        "wins": 96,
+        "profitFactor": 0.638353,
+        "grossProfit": 838.487449,
+        "grossLoss": 1313.517822,
+        "feesPaid": 55.749284,
+        "funding": -0.935383,
+        "tradesPerDay": 1.541436,
+        "longTrades": 133,
+        "shortTrades": 146,
+        "marginStress": 0,
+        "signalsSkipped": 752,
+        "reasons": {
+          "target": 76,
+          "stop": 155,
+          "timeout": 47,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 857.840909,
+        "netPnl": -142.159091,
+        "returnPct": -14.215909,
+        "maxDrawdownPct": 24.27788,
+        "trades": 262,
+        "wins": 115,
+        "profitFactor": 0.865812,
+        "grossProfit": 917.244341,
+        "grossLoss": 1059.403432,
+        "feesPaid": 52.38983,
+        "funding": -1.870576,
+        "tradesPerDay": 1.423913,
+        "longTrades": 123,
+        "shortTrades": 139,
+        "marginStress": 0,
+        "signalsSkipped": 849,
+        "reasons": {
+          "stop": 127,
+          "timeout": 55,
+          "target": 78,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 697.332172,
+        "netPnl": -302.667828,
+        "returnPct": -30.266783,
+        "maxDrawdownPct": 36.671449,
+        "trades": 265,
+        "wins": 107,
+        "profitFactor": 0.736894,
+        "grossProfit": 847.694965,
+        "grossLoss": 1150.362793,
+        "feesPaid": 52.958779,
+        "funding": -1.421502,
+        "tradesPerDay": 1.440217,
+        "longTrades": 126,
+        "shortTrades": 139,
+        "marginStress": 0,
+        "signalsSkipped": 817,
+        "reasons": {
+          "stop": 134,
+          "timeout": 53,
+          "target": 76,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -71.995947,
+        "minimumTrades": 262,
+        "maximumDrawdownPct": 50.981125,
+        "weakestReturnPct": -47.503037
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 12,
+        "regime": "coin",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 679.623088,
+        "netPnl": -320.376912,
+        "returnPct": -32.037691,
+        "maxDrawdownPct": 37.244255,
+        "trades": 544,
+        "wins": 214,
+        "profitFactor": 0.793415,
+        "grossProfit": 1230.446258,
+        "grossLoss": 1550.82317,
+        "feesPaid": 108.687356,
+        "funding": -3.167026,
+        "tradesPerDay": 3.005525,
+        "longTrades": 256,
+        "shortTrades": 288,
+        "marginStress": 0,
+        "signalsSkipped": 734,
+        "reasons": {
+          "stop": 314,
+          "target": 192,
+          "timeout": 35,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 750.220201,
+        "netPnl": -249.779799,
+        "returnPct": -24.97798,
+        "maxDrawdownPct": 30.29807,
+        "trades": 501,
+        "wins": 201,
+        "profitFactor": 0.819829,
+        "grossProfit": 1136.570589,
+        "grossLoss": 1386.350388,
+        "feesPaid": 100.123499,
+        "funding": -4.795079,
+        "tradesPerDay": 2.722826,
+        "longTrades": 245,
+        "shortTrades": 256,
+        "marginStress": 0,
+        "signalsSkipped": 733,
+        "reasons": {
+          "stop": 282,
+          "timeout": 41,
+          "target": 175,
+          "periodEnd": 3
+        }
+      },
+      "validationStress": {
+        "endingEquity": 483.928469,
+        "netPnl": -516.071531,
+        "returnPct": -51.607153,
+        "maxDrawdownPct": 53.206689,
+        "trades": 473,
+        "wins": 172,
+        "profitFactor": 0.646035,
+        "grossProfit": 941.902298,
+        "grossLoss": 1457.973829,
+        "feesPaid": 94.550924,
+        "funding": -3.880839,
+        "tradesPerDay": 2.570652,
+        "longTrades": 233,
+        "shortTrades": 240,
+        "marginStress": 0,
+        "signalsSkipped": 694,
+        "reasons": {
+          "stop": 280,
+          "timeout": 38,
+          "target": 153,
+          "periodEnd": 2
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -78.431442,
+        "minimumTrades": 473,
+        "maximumDrawdownPct": 53.206689,
+        "weakestReturnPct": -51.607153
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 12,
+        "regime": "coin",
+        "holdHours": 48,
+        "target": 0.03,
+        "stop": 0.02
+      },
+      "train": {
+        "endingEquity": 620.931165,
+        "netPnl": -379.068835,
+        "returnPct": -37.906883,
+        "maxDrawdownPct": 43.384347,
+        "trades": 470,
+        "wins": 172,
+        "profitFactor": 0.723769,
+        "grossProfit": 993.221541,
+        "grossLoss": 1372.290376,
+        "feesPaid": 93.961887,
+        "funding": -1.619005,
+        "tradesPerDay": 2.596685,
+        "longTrades": 223,
+        "shortTrades": 247,
+        "marginStress": 0,
+        "signalsSkipped": 561,
+        "reasons": {
+          "target": 157,
+          "stop": 271,
+          "timeout": 39,
+          "periodEnd": 3
+        }
+      },
+      "validation": {
+        "endingEquity": 793.263853,
+        "netPnl": -206.736147,
+        "returnPct": -20.673615,
+        "maxDrawdownPct": 24.807629,
+        "trades": 430,
+        "wins": 176,
+        "profitFactor": 0.823147,
+        "grossProfit": 962.234694,
+        "grossLoss": 1168.97084,
+        "feesPaid": 86.008783,
+        "funding": -2.344302,
+        "tradesPerDay": 2.336957,
+        "longTrades": 215,
+        "shortTrades": 215,
+        "marginStress": 0,
+        "signalsSkipped": 681,
+        "reasons": {
+          "stop": 237,
+          "timeout": 40,
+          "target": 151,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 474.636122,
+        "netPnl": -525.363878,
+        "returnPct": -52.536388,
+        "maxDrawdownPct": 53.43085,
+        "trades": 420,
+        "wins": 151,
+        "profitFactor": 0.603396,
+        "grossProfit": 799.291888,
+        "grossLoss": 1324.655766,
+        "feesPaid": 83.93316,
+        "funding": -1.945418,
+        "tradesPerDay": 2.282609,
+        "longTrades": 212,
+        "shortTrades": 208,
+        "marginStress": 0,
+        "signalsSkipped": 662,
+        "reasons": {
+          "stop": 248,
+          "timeout": 38,
+          "target": 133,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -79.677332,
+        "minimumTrades": 420,
+        "maximumDrawdownPct": 53.43085,
+        "weakestReturnPct": -52.536388
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 24,
+        "regime": "coin",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 587.691969,
+        "netPnl": -412.308031,
+        "returnPct": -41.230803,
+        "maxDrawdownPct": 43.468911,
+        "trades": 543,
+        "wins": 187,
+        "profitFactor": 0.610404,
+        "grossProfit": 645.9878,
+        "grossLoss": 1058.295831,
+        "feesPaid": 108.594117,
+        "funding": -0.593137,
+        "tradesPerDay": 3.0,
+        "longTrades": 240,
+        "shortTrades": 303,
+        "marginStress": 0,
+        "signalsSkipped": 391,
+        "reasons": {
+          "stop": 323,
+          "target": 172,
+          "timeout": 46,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 736.467258,
+        "netPnl": -263.532742,
+        "returnPct": -26.353274,
+        "maxDrawdownPct": 28.615758,
+        "trades": 508,
+        "wins": 200,
+        "profitFactor": 0.721113,
+        "grossProfit": 681.41118,
+        "grossLoss": 944.943921,
+        "feesPaid": 101.527363,
+        "funding": -1.331464,
+        "tradesPerDay": 2.76087,
+        "longTrades": 251,
+        "shortTrades": 257,
+        "marginStress": 0,
+        "signalsSkipped": 345,
+        "reasons": {
+          "stop": 290,
+          "target": 181,
+          "timeout": 36,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 460.359415,
+        "netPnl": -539.640585,
+        "returnPct": -53.964058,
+        "maxDrawdownPct": 54.193065,
+        "trades": 469,
+        "wins": 156,
+        "profitFactor": 0.479793,
+        "grossProfit": 497.716789,
+        "grossLoss": 1037.357374,
+        "feesPaid": 93.717454,
+        "funding": -1.064186,
+        "tradesPerDay": 2.548913,
+        "longTrades": 239,
+        "shortTrades": 230,
+        "marginStress": 0,
+        "signalsSkipped": 362,
+        "reasons": {
+          "stop": 294,
+          "timeout": 30,
+          "target": 144,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -82.376791,
+        "minimumTrades": 469,
+        "maximumDrawdownPct": 54.193065,
+        "weakestReturnPct": -53.964058
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 48,
+        "regime": "coin",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 673.428146,
+        "netPnl": -326.571854,
+        "returnPct": -32.657185,
+        "maxDrawdownPct": 33.841653,
+        "trades": 472,
+        "wins": 173,
+        "profitFactor": 0.638784,
+        "grossProfit": 577.518429,
+        "grossLoss": 904.090282,
+        "feesPaid": 94.358384,
+        "funding": -0.068345,
+        "tradesPerDay": 2.607735,
+        "longTrades": 209,
+        "shortTrades": 263,
+        "marginStress": 0,
+        "signalsSkipped": 292,
+        "reasons": {
+          "stop": 272,
+          "timeout": 45,
+          "target": 155
+        }
+      },
+      "validation": {
+        "endingEquity": 776.132888,
+        "netPnl": -223.867112,
+        "returnPct": -22.386711,
+        "maxDrawdownPct": 24.243964,
+        "trades": 402,
+        "wins": 158,
+        "profitFactor": 0.698115,
+        "grossProfit": 517.697501,
+        "grossLoss": 741.564613,
+        "feesPaid": 80.338749,
+        "funding": -0.444345,
+        "tradesPerDay": 2.184783,
+        "longTrades": 178,
+        "shortTrades": 224,
+        "marginStress": 0,
+        "signalsSkipped": 267,
+        "reasons": {
+          "stop": 228,
+          "target": 136,
+          "timeout": 37,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 440.581612,
+        "netPnl": -559.418388,
+        "returnPct": -55.941839,
+        "maxDrawdownPct": 56.361543,
+        "trades": 386,
+        "wins": 115,
+        "profitFactor": 0.381256,
+        "grossProfit": 344.700674,
+        "grossLoss": 904.119062,
+        "feesPaid": 77.130745,
+        "funding": -0.347749,
+        "tradesPerDay": 2.097826,
+        "longTrades": 182,
+        "shortTrades": 204,
+        "marginStress": 0,
+        "signalsSkipped": 266,
+        "reasons": {
+          "stop": 254,
+          "target": 100,
+          "timeout": 31,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -83.948875,
+        "minimumTrades": 386,
+        "maximumDrawdownPct": 56.361543,
+        "weakestReturnPct": -55.941839
+      }
+    },
+    {
+      "parameters": {
+        "family": "pullback",
+        "window": 12,
+        "regime": "coin",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 594.808242,
+        "netPnl": -405.191758,
+        "returnPct": -40.519176,
+        "maxDrawdownPct": 43.751799,
+        "trades": 615,
+        "wins": 226,
+        "profitFactor": 0.659407,
+        "grossProfit": 784.473616,
+        "grossLoss": 1189.665374,
+        "feesPaid": 122.976597,
+        "funding": -1.279712,
+        "tradesPerDay": 3.39779,
+        "longTrades": 301,
+        "shortTrades": 314,
+        "marginStress": 0,
+        "signalsSkipped": 416,
+        "reasons": {
+          "target": 209,
+          "stop": 363,
+          "timeout": 41,
+          "periodEnd": 2
+        }
+      },
+      "validation": {
+        "endingEquity": 700.621405,
+        "netPnl": -299.378595,
+        "returnPct": -29.937859,
+        "maxDrawdownPct": 30.829023,
+        "trades": 621,
+        "wins": 237,
+        "profitFactor": 0.736813,
+        "grossProfit": 838.133338,
+        "grossLoss": 1137.511932,
+        "feesPaid": 124.189374,
+        "funding": -2.094806,
+        "tradesPerDay": 3.375,
+        "longTrades": 315,
+        "shortTrades": 306,
+        "marginStress": 0,
+        "signalsSkipped": 490,
+        "reasons": {
+          "stop": 353,
+          "timeout": 45,
+          "target": 222,
+          "periodEnd": 1
+        }
+      },
+      "validationStress": {
+        "endingEquity": 386.051568,
+        "netPnl": -613.948432,
+        "returnPct": -61.394843,
+        "maxDrawdownPct": 62.05511,
+        "trades": 569,
+        "wins": 195,
+        "profitFactor": 0.508393,
+        "grossProfit": 634.912471,
+        "grossLoss": 1248.860903,
+        "feesPaid": 113.757261,
+        "funding": -1.550438,
+        "tradesPerDay": 3.092391,
+        "longTrades": 303,
+        "shortTrades": 266,
+        "marginStress": 0,
+        "signalsSkipped": 513,
+        "reasons": {
+          "stop": 350,
+          "timeout": 36,
+          "target": 183
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -93.196564,
+        "minimumTrades": 569,
+        "maximumDrawdownPct": 62.05511,
+        "weakestReturnPct": -61.394843
+      }
+    },
+    {
+      "parameters": {
+        "family": "breakout",
+        "window": 12,
+        "regime": "coin",
+        "holdHours": 24,
+        "target": 0.018,
+        "stop": 0.012
+      },
+      "train": {
+        "endingEquity": 597.709466,
+        "netPnl": -402.290534,
+        "returnPct": -40.229053,
+        "maxDrawdownPct": 41.271944,
+        "trades": 751,
+        "wins": 282,
+        "profitFactor": 0.716891,
+        "grossProfit": 1018.681081,
+        "grossLoss": 1420.971614,
+        "feesPaid": 150.075513,
+        "funding": -2.873517,
+        "tradesPerDay": 4.149171,
+        "longTrades": 364,
+        "shortTrades": 387,
+        "marginStress": 0,
+        "signalsSkipped": 527,
+        "reasons": {
+          "stop": 444,
+          "target": 270,
+          "timeout": 36,
+          "periodEnd": 1
+        }
+      },
+      "validation": {
+        "endingEquity": 583.79741,
+        "netPnl": -416.20259,
+        "returnPct": -41.620259,
+        "maxDrawdownPct": 43.078251,
+        "trades": 713,
+        "wins": 267,
+        "profitFactor": 0.695111,
+        "grossProfit": 948.890847,
+        "grossLoss": 1365.093437,
+        "feesPaid": 142.511172,
+        "funding": -3.588675,
+        "tradesPerDay": 3.875,
+        "longTrades": 363,
+        "shortTrades": 350,
+        "marginStress": 0,
+        "signalsSkipped": 521,
+        "reasons": {
+          "target": 243,
+          "stop": 429,
+          "timeout": 39,
+          "periodEnd": 2
+        }
+      },
+      "validationStress": {
+        "endingEquity": 318.839839,
+        "netPnl": -681.160161,
+        "returnPct": -68.116016,
+        "maxDrawdownPct": 68.668412,
+        "trades": 600,
+        "wins": 204,
+        "profitFactor": 0.488079,
+        "grossProfit": 649.435422,
+        "grossLoss": 1330.595583,
+        "feesPaid": 119.920015,
+        "funding": -2.535782,
+        "tradesPerDay": 3.26087,
+        "longTrades": 317,
+        "shortTrades": 283,
+        "marginStress": 0,
+        "signalsSkipped": 567,
+        "reasons": {
+          "target": 186,
+          "stop": 381,
+          "timeout": 32,
+          "periodEnd": 1
+        }
+      },
+      "rank": {
+        "qualified": false,
+        "active": true,
+        "score": -103.713072,
+        "minimumTrades": 600,
+        "maximumDrawdownPct": 68.668412,
+        "weakestReturnPct": -68.116016
+      }
+    }
+  ],
+  "limitations": "Selection uses 2025 only; 2026 reused retrospective data through 2026-12-26 UTC. One-hour closed-bar signals, five-minute close exit rules, modeled next-open fills, one-bar stress delay, actual historical mark funding. Notional is at most allocated collateral, liquidation proxy is conservative adverse-candle maintenance check, not an exchange liquidation engine. No real orders."
+}
