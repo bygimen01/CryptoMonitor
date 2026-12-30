@@ -1,2 +1,3 @@
-# CryptoMonitor
-Public market data collection and paper trading. No real orders or API keys.
+# Directional futures limit research
+
+Historical paper simulation. No real orders.
