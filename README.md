@@ -1,2 +1,3 @@
-# CryptoMonitor
-Public market data collection and paper trading. No real orders or API keys.
+# Tail Frequency Recovery research
+
+Historical paper trading research only.
