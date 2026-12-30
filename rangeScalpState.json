@@ -2,8 +2,8 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 370.4103113859482,
-  "equity": 922.2909565241982,
+  "cash": 646.9017382950583,
+  "equity": 923.3678187037583,
   "positions": {
     "SOL": {
       "quantity": 4.655,
@@ -15,36 +15,22 @@
       "targetPrice": 59.55560291999999,
       "stopPrice": 58.378614719999995,
       "maxSeconds": 7200,
-      "lastQuote": 275.95586862221006,
-      "lastExitPrice": 59.40040524060151,
-      "lastQuoteAt": "2026-12-30T21:46:44.935315+00:00"
-    },
-    "INJ": {
-      "quantity": 55.18,
-      "entryPrice": 4.956977975262776,
-      "entryTotal": 274.07309676435,
-      "feeRate": 0.002,
-      "openedAt": 1798660843.057036,
-      "signalCandle": 1798659900,
-      "targetPrice": 5.016461710965929,
-      "stopPrice": 4.917322151460674,
-      "maxSeconds": 7200,
-      "lastQuote": 275.92477651603997,
-      "lastExitPrice": 5.010469952519029,
-      "lastQuoteAt": "2026-12-30T21:46:45.583931+00:00"
+      "lastQuote": 276.4660804087,
+      "lastExitPrice": 59.51023,
+      "lastQuoteAt": "2026-12-30T21:49:49.378981+00:00"
     }
   },
-  "closedTrades": 38,
-  "wins": 5,
-  "realizedPnl": -81.02470029260178,
-  "totalFees": 44.25332915627671,
+  "closedTrades": 39,
+  "wins": 6,
+  "realizedPnl": -78.60637014784174,
+  "totalFees": 44.80742019216672,
   "peakEquity": 1000.0,
   "maxDrawdown": 0.08936068308163181,
   "scans": 2438,
   "signals": 227,
   "skipped": 152,
   "observationGaps": 6,
-  "lastObservation": "2026-12-30T21:46:45.584003+00:00",
+  "lastObservation": "2026-12-30T21:49:50.138613+00:00",
   "lastSignalCandles": {
     "ETH": 1798660800,
     "PEPE": 1798659000,
@@ -72,9 +58,9 @@
       "pnl": -0.9523022019699283
     },
     "INJ": {
-      "trades": 4,
-      "wins": 0,
-      "pnl": -8.156700441149894
+      "trades": 5,
+      "wins": 1,
+      "pnl": -5.73837029638986
     },
     "PEPE": {
       "trades": 2,
@@ -511,15 +497,15 @@
   },
   "lastSuccessfulScan": "2026-12-30T21:45:44.221495+00:00",
   "currentRun": {
-    "seconds": 6735.2,
-    "quotes": 298,
+    "seconds": 6919.7,
+    "quotes": 304,
     "scans": 143,
     "entries": 3,
-    "exits": 1
+    "exits": 2
   },
   "lastExitCandles": {
     "NEAR": 1798418700,
-    "INJ": 1798549200,
+    "INJ": 1798666200,
     "PEPE": 1798454700,
     "LTC": 1798595100,
     "ADA": 1798538400,
