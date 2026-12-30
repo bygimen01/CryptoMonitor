@@ -4,7 +4,7 @@ All balances are virtual USDT. No real orders.
 
 | Metric | Intraday Pulse 5m | Intraday Selective Sweep 5m |
 |---|---:|---:|
-| Snapshot UTC | 2026-12-30T14:00:16.406000+00:00 | 2026-12-30T14:01:36.179000+00:00 |
+| Snapshot UTC | 2026-12-30T14:05:15.876000+00:00 | 2026-12-30T14:06:36.106000+00:00 |
 | Equity (executable estimate) | 973.30 | 1000.00 |
 | Indicative equity (best bid, not executable) | 973.30 | 1000.00 |
 | Realized PnL since start | -25.89 | 0.00 |
