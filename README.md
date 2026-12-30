@@ -1,2 +1,3 @@
-# CryptoMonitor
-Public market data collection and paper trading. No real orders or API keys.
+# Coin Adaptive Recovery research
+
+Chronological research on historical candles, no real orders.
