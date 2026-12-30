@@ -108,8 +108,8 @@ def replay(history,events,startIndex,endIndex,halfSpread,startingCapital=rules.c
     return dict(endingEquity=round(float(cash),6),netPnl=round(float(cash-startingCapital),6),
                 returnPct=round(float((cash/startingCapital-1)*100),6),
                 maxDrawdownPct=round(float(np.max(1-equity/peak)*100),6),trades=count,
-                wins=sum(profit>0 for profit in profits),profitFactor=round(grossProfit/grossLoss,6) if grossLoss else None,
-                grossProfit=round(grossProfit,6),grossLoss=round(grossLoss,6),
+                wins=int(sum(profit>0 for profit in profits)),profitFactor=round(float(grossProfit/grossLoss),6) if grossLoss else None,
+                grossProfit=round(float(grossProfit),6),grossLoss=round(float(grossLoss),6),
                 feesPaid=round(float(fees),6),tradesPerDay=round(count/((endIndex-startIndex)/288),6),
                 meanHoldMinutes=round(totalHoldBars*5/count,2) if count else None,
                 eligibleSignals=len(events),signalsSkipped=skipped,reasons=reasons)

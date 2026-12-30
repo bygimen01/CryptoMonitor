@@ -1,3 +1,4 @@
+import json
 import unittest
 
 import numpy as np
@@ -54,6 +55,7 @@ class CoinAdaptiveTests(unittest.TestCase):
         self.assertEqual(result['profitFactor'],0.)
         self.assertGreater(result['feesPaid'],0.)
         self.assertEqual(result['reasons'],{'timeout':1})
+        json.dumps(result,allow_nan=False)
         expected=rules.positionBudget*((1-.0005)*(1-rules.slippage)*(1-rules.fee)/((1+rules.slippage)*(1+rules.fee))-1)
         self.assertAlmostEqual(result['netPnl'],expected,places=5)
 
