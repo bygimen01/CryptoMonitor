@@ -2,18 +2,45 @@
   "version": 1,
   "mode": "paperIsolatedMargin",
   "initialCapital": 1000.0,
-  "lastObservation": "2026-12-31T07:55:07.382160+00:00",
+  "lastObservation": "2026-12-31T08:10:17.015677+00:00",
   "observationGaps": 11,
   "portfolios": {
     "50": {
       "leverage": 50,
-      "cash": 987.6380379022966,
-      "equity": 987.6380379022966,
-      "positions": {},
+      "cash": 977.8921609022966,
+      "equity": 941.3188769022988,
+      "positions": {
+        "LINK": {
+          "side": -1,
+          "contracts": 1280.0,
+          "contractSize": 1.0,
+          "entryPrice": 7.710495312500001,
+          "entryFee": 4.934717000000001,
+          "margin": 197.38868000000002,
+          "openedAt": 1798704614263,
+          "markCursor": 1798704600000,
+          "fundingCursor": 1798704614263,
+          "nextFunding": 1798732800000,
+          "funding": 0.0
+        },
+        "AVAX": {
+          "side": -1,
+          "contracts": 1685.0,
+          "contractSize": 1.0,
+          "entryPrice": 5.710575667655786,
+          "entryFee": 4.81116,
+          "margin": 192.44639999999998,
+          "openedAt": 1798704614607,
+          "markCursor": 1798704600000,
+          "fundingCursor": 1798704614607,
+          "nextFunding": 1798732800000,
+          "funding": 0.0
+        }
+      },
       "blocked": {
         "ETH": 1798359900000
       },
-      "fees": 12.850260200000001,
+      "fees": 22.5961372,
       "funding": 0.29475090229600004,
       "realizedPnl": -12.361962097703355,
       "closedTrades": 2,
@@ -21,20 +48,81 @@
       "liquidations": 1,
       "peakEquity": 1000.1474057204674,
       "maxDrawdown": 0.28773125386065934,
-      "grossExposure": 0.0,
-      "lockedMargin": 0.0,
-      "signalRiskLimits": {},
-      "positionValuation": {}
+      "grossExposure": 19518.568,
+      "lockedMargin": 389.83508,
+      "signalRiskLimits": {
+        "LINK": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 50,
+          "maxNotionalAtRequestedLeverage": 200000.0,
+          "eligible": true
+        },
+        "AVAX": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 50,
+          "maxNotionalAtRequestedLeverage": 150000.0,
+          "eligible": true
+        },
+        "ETC": {
+          "maxLeverage": 60.0,
+          "requestedLeverage": 50,
+          "maxNotionalAtRequestedLeverage": 100000.0,
+          "eligible": true
+        }
+      },
+      "positionValuation": {
+        "LINK": {
+          "exitQuote": 7.72226484375,
+          "estimatedExitFee": 4.9422495,
+          "unrealizedPnl": -15.064999999998463,
+          "notional": 9884.499,
+          "isolatedCollateral": 197.38868000000002
+        },
+        "AVAX": {
+          "exitQuote": 5.717548367952522,
+          "estimatedExitFee": 4.8170345,
+          "unrealizedPnl": -11.748999999999263,
+          "notional": 9634.069,
+          "isolatedCollateral": 192.44639999999998
+        }
+      }
     },
     "75": {
       "leverage": 75,
-      "cash": 682.9323102993126,
-      "equity": 682.9323102993126,
-      "positions": {},
+      "cash": 672.8871932993126,
+      "equity": 635.0701972993122,
+      "positions": {
+        "LINK": {
+          "side": -1,
+          "contracts": 1328.0,
+          "contractSize": 1.0,
+          "entryPrice": 7.710477409638553,
+          "entryFee": 5.119757,
+          "margin": 136.52685333333332,
+          "openedAt": 1798704614263,
+          "markCursor": 1798704600000,
+          "fundingCursor": 1798704614263,
+          "nextFunding": 1798732800000,
+          "funding": 0.0
+        },
+        "AVAX": {
+          "side": -1,
+          "contracts": 1725.0,
+          "contractSize": 1.0,
+          "entryPrice": 5.71056231884058,
+          "entryFee": 4.92536,
+          "margin": 131.34293333333335,
+          "openedAt": 1798704614607,
+          "markCursor": 1798704600000,
+          "fundingCursor": 1798704614607,
+          "nextFunding": 1798732800000,
+          "funding": 0.0
+        }
+      },
       "blocked": {
         "ETH": 1798394280000
       },
-      "fees": 25.52938805,
+      "fees": 35.57450505,
       "funding": 0.469942266576,
       "realizedPnl": -317.0676897006873,
       "closedTrades": 4,
@@ -42,10 +130,44 @@
       "liquidations": 3,
       "peakEquity": 1000.0,
       "maxDrawdown": 0.5094880013903925,
-      "grossExposure": 0.0,
-      "lockedMargin": 0.0,
-      "signalRiskLimits": {},
-      "positionValuation": {}
+      "grossExposure": 20117.992,
+      "lockedMargin": 267.86978666666664,
+      "signalRiskLimits": {
+        "LINK": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 75,
+          "maxNotionalAtRequestedLeverage": 20000.0,
+          "eligible": true
+        },
+        "AVAX": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 75,
+          "maxNotionalAtRequestedLeverage": 50000.0,
+          "eligible": true
+        },
+        "ETC": {
+          "maxLeverage": 60.0,
+          "requestedLeverage": 75,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        }
+      },
+      "positionValuation": {
+        "LINK": {
+          "exitQuote": 7.72229141566265,
+          "estimatedExitFee": 5.1276015,
+          "unrealizedPnl": -15.689000000000803,
+          "notional": 10255.203,
+          "isolatedCollateral": 136.52685333333332
+        },
+        "AVAX": {
+          "exitQuote": 5.71755884057971,
+          "estimatedExitFee": 4.931394500000001,
+          "unrealizedPnl": -12.068999999999463,
+          "notional": 9862.789,
+          "isolatedCollateral": 131.34293333333335
+        }
+      }
     },
     "100": {
       "leverage": 100,
@@ -65,7 +187,26 @@
       "maxDrawdown": 0.6982415731523441,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {},
+      "signalRiskLimits": {
+        "LINK": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 100,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        },
+        "AVAX": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 100,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        },
+        "ETC": {
+          "maxLeverage": 60.0,
+          "requestedLeverage": 100,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        }
+      },
       "positionValuation": {}
     },
     "150": {
@@ -86,7 +227,26 @@
       "maxDrawdown": 0.8601365503216666,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {},
+      "signalRiskLimits": {
+        "LINK": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 150,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        },
+        "AVAX": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 150,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        },
+        "ETC": {
+          "maxLeverage": 60.0,
+          "requestedLeverage": 150,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        }
+      },
       "positionValuation": {}
     },
     "200": {
@@ -107,7 +267,26 @@
       "maxDrawdown": 0.8684853410949992,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {},
+      "signalRiskLimits": {
+        "LINK": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 200,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        },
+        "AVAX": {
+          "maxLeverage": 75.0,
+          "requestedLeverage": 200,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        },
+        "ETC": {
+          "maxLeverage": 60.0,
+          "requestedLeverage": 200,
+          "maxNotionalAtRequestedLeverage": 0.0,
+          "eligible": false
+        }
+      },
       "positionValuation": {}
     }
   }
