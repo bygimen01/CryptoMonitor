@@ -2,186 +2,126 @@
   "version": 1,
   "mode": "paperIsolatedMargin",
   "initialCapital": 1000.0,
-  "lastObservation": "2026-12-31T19:52:51.636203+00:00",
+  "lastObservation": "2026-12-31T20:08:04.197561+00:00",
   "observationGaps": 12,
   "portfolios": {
     "5": {
       "leverage": 5,
-      "cash": 1009.6142012802679,
-      "equity": 1082.2759362802678,
+      "cash": 1086.6948510802677,
+      "equity": 1085.1298754302677,
       "positions": {
-        "LINK": {
+        "ETC": {
           "side": -1,
-          "contracts": 130.0,
-          "contractSize": 1.0,
-          "entryPrice": 7.716515384615384,
-          "entryFee": 0.5015735,
-          "margin": 200.62939999999998,
-          "openedAt": 1798704686678,
-          "markCursor": 1798746720000,
-          "fundingCursor": 1798732800000,
+          "contracts": 2347.0,
+          "contractSize": 0.1,
+          "entryPrice": 4.632,
+          "entryFee": 0.5435652,
+          "margin": 217.42608,
+          "openedAt": 1798747683320,
+          "markCursor": 1798747680000,
+          "fundingCursor": 1798747683320,
           "nextFunding": 1798761600000,
-          "funding": 0.01602744
-        },
-        "AVAX": {
-          "side": -1,
-          "contracts": 176.0,
-          "contractSize": 1.0,
-          "entryPrice": 5.710295454545454,
-          "entryFee": 0.502506,
-          "margin": 201.0024,
-          "openedAt": 1798704687097,
-          "markCursor": 1798746720000,
-          "fundingCursor": 1798732800000,
-          "nextFunding": 1798761600000,
-          "funding": -0.05088468
+          "funding": 0.0
         }
       },
       "blocked": {},
-      "fees": 1.9976959399999998,
+      "fees": 3.5060461399999996,
       "funding": -0.0014627797319999997,
-      "realizedPnl": 10.653138020267994,
-      "closedTrades": 1,
-      "wins": 1,
+      "realizedPnl": 87.23841628026776,
+      "closedTrades": 3,
+      "wins": 3,
       "liquidations": 0,
-      "peakEquity": 1082.2759362802678,
+      "peakEquity": 1085.1298754302677,
       "maxDrawdown": 0.025034691766560813,
-      "grossExposure": 1934.53,
-      "lockedMargin": 401.58091532,
+      "grossExposure": 1088.1513,
+      "lockedMargin": 217.42608,
       "positionValuation": {
-        "LINK": {
-          "exitQuote": 7.424953846153845,
-          "estimatedExitFee": 0.48262199999999994,
-          "unrealizedPnl": 37.903000000000084,
-          "notional": 965.2439999999999,
-          "isolatedCollateral": 200.62939999999998
-        },
-        "AVAX": {
-          "exitQuote": 5.507306818181818,
-          "estimatedExitFee": 0.48464300000000005,
-          "unrealizedPnl": 35.72599999999993,
-          "notional": 969.2860000000001,
-          "isolatedCollateral": 200.95151532
+        "ETC": {
+          "exitQuote": 4.636349808265871,
+          "estimatedExitFee": 0.54407565,
+          "unrealizedPnl": -1.0209000000000417,
+          "notional": 1088.1513,
+          "isolatedCollateral": 217.42608
         }
       }
     },
     "10": {
       "leverage": 10,
-      "cash": 1019.2010852425361,
-      "equity": 1165.9466252425354,
+      "cash": 1174.3560452425359,
+      "equity": 1169.859415442536,
       "positions": {
-        "LINK": {
+        "ETC": {
           "side": -1,
-          "contracts": 264.0,
-          "contractSize": 1.0,
-          "entryPrice": 7.715204545454545,
-          "entryFee": 1.0184069999999998,
-          "margin": 203.6814,
-          "openedAt": 1798704686678,
-          "markCursor": 1798746720000,
-          "fundingCursor": 1798732800000,
+          "contracts": 5075.0,
+          "contractSize": 0.1,
+          "entryPrice": 4.632,
+          "entryFee": 1.17537,
+          "margin": 235.07399999999998,
+          "openedAt": 1798747683320,
+          "markCursor": 1798747680000,
+          "fundingCursor": 1798747683320,
           "nextFunding": 1798761600000,
-          "funding": 0.032548032000000005
-        },
-        "AVAX": {
-          "side": -1,
-          "contracts": 356.0,
-          "contractSize": 1.0,
-          "entryPrice": 5.71014606741573,
-          "entryFee": 1.016406,
-          "margin": 203.28119999999998,
-          "openedAt": 1798704687097,
-          "markCursor": 1798746720000,
-          "fundingCursor": 1798732800000,
-          "nextFunding": 1798761600000,
-          "funding": -0.10292583
+          "funding": 0.0
         }
       },
       "blocked": {},
-      "fees": 4.02204588,
+      "fees": 7.15308588,
       "funding": -0.0035888774639999815,
-      "realizedPnl": 21.306276040535987,
-      "closedTrades": 1,
-      "wins": 1,
+      "realizedPnl": 175.53141524253573,
+      "closedTrades": 3,
+      "wins": 3,
       "liquidations": 0,
-      "peakEquity": 1165.9466252425354,
+      "peakEquity": 1169.859415442536,
       "maxDrawdown": 0.05006672483993102,
-      "grossExposure": 3920.92,
-      "lockedMargin": 406.85967416999995,
+      "grossExposure": 2354.0596,
+      "lockedMargin": 235.07399999999998,
       "positionValuation": {
-        "LINK": {
-          "exitQuote": 7.424977272727273,
-          "estimatedExitFee": 0.980097,
-          "unrealizedPnl": 76.61999999999972,
-          "notional": 1960.194,
-          "isolatedCollateral": 203.6814
-        },
-        "AVAX": {
-          "exitQuote": 5.507657303370787,
-          "estimatedExitFee": 0.9803630000000001,
-          "unrealizedPnl": 72.08599999999959,
-          "notional": 1960.726,
-          "isolatedCollateral": 203.17827416999998
+        "ETC": {
+          "exitQuote": 4.638541083743842,
+          "estimatedExitFee": 1.1770298000000001,
+          "unrealizedPnl": -3.319600000000036,
+          "notional": 2354.0596,
+          "isolatedCollateral": 235.07399999999998
         }
       }
     },
     "20": {
       "leverage": 20,
-      "cash": 1038.3368952480855,
-      "equity": 1335.3087192480853,
+      "cash": 1352.405549298086,
+      "equity": 1335.680476848086,
       "positions": {
-        "LINK": {
+        "ETC": {
           "side": -1,
-          "contracts": 540.0,
-          "contractSize": 1.0,
-          "entryPrice": 7.713411111111111,
-          "entryFee": 2.082621,
-          "margin": 208.2621,
-          "openedAt": 1798704686678,
-          "markCursor": 1798746720000,
-          "fundingCursor": 1798732800000,
+          "contracts": 11709.0,
+          "contractSize": 0.1,
+          "entryPrice": 4.629034844991033,
+          "entryFee": 2.71006845,
+          "margin": 271.006845,
+          "openedAt": 1798747683320,
+          "markCursor": 1798747680000,
+          "fundingCursor": 1798747683320,
           "nextFunding": 1798761600000,
-          "funding": 0.06657552000000001
-        },
-        "AVAX": {
-          "side": -1,
-          "contracts": 724.0,
-          "contractSize": 1.0,
-          "entryPrice": 5.710056629834254,
-          "entryFee": 2.0670405,
-          "margin": 206.70405,
-          "openedAt": 1798704687097,
-          "markCursor": 1798746720000,
-          "fundingCursor": 1798732800000,
-          "nextFunding": 1798761600000,
-          "funding": -0.20932107
+          "funding": 0.0
         }
       },
       "blocked": {},
-      "fees": 8.12568955,
+      "fees": 14.825035499999998,
       "funding": -0.009115201914999982,
-      "realizedPnl": 42.62930229808555,
-      "closedTrades": 1,
-      "wins": 1,
+      "realizedPnl": 355.11561774808627,
+      "closedTrades": 3,
+      "wins": 3,
       "liquidations": 0,
-      "peakEquity": 1335.3087192480853,
+      "peakEquity": 1335.680476848086,
       "maxDrawdown": 0.10016216469237693,
-      "grossExposure": 7998.352000000001,
-      "lockedMargin": 414.75682893,
+      "grossExposure": 5434.1449,
+      "lockedMargin": 271.006845,
       "positionValuation": {
-        "LINK": {
-          "exitQuote": 7.427079629629629,
-          "estimatedExitFee": 2.0053115,
-          "unrealizedPnl": 154.61900000000023,
-          "notional": 4010.623,
-          "isolatedCollateral": 208.2621
-        },
-        "AVAX": {
-          "exitQuote": 5.507912983425415,
-          "estimatedExitFee": 1.9938645000000002,
-          "unrealizedPnl": 146.35199999999935,
-          "notional": 3987.7290000000003,
-          "isolatedCollateral": 206.49472893
+        "ETC": {
+          "exitQuote": 4.640998291912204,
+          "estimatedExitFee": 2.7170724500000003,
+          "unrealizedPnl": -14.008000000000054,
+          "notional": 5434.1449,
+          "isolatedCollateral": 271.006845
         }
       }
     }
