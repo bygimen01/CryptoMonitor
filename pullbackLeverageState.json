@@ -2,41 +2,28 @@
   "version": 1,
   "mode": "paperIsolatedMargin",
   "initialCapital": 1000.0,
-  "lastObservation": "2026-12-31T21:23:41.715798+00:00",
+  "lastObservation": "2026-12-31T21:38:52.072238+00:00",
   "observationGaps": 12,
   "portfolios": {
     "50": {
       "leverage": 50,
-      "cash": 1714.6592967047989,
-      "equity": 1525.8734835547998,
-      "positions": {
-        "ETC": {
-          "side": -1,
-          "contracts": 37271.0,
-          "contractSize": 0.1,
-          "entryPrice": 4.62352679026589,
-          "entryFee": 8.61617335,
-          "margin": 344.64693400000004,
-          "openedAt": 1798747668270,
-          "markCursor": 1798752180000,
-          "fundingCursor": 1798747668270,
-          "nextFunding": 1798761600000,
-          "funding": 0.0
-        }
-      },
+      "cash": 1370.0123627047988,
+      "equity": 1370.0123627047988,
+      "positions": {},
       "blocked": {
-        "ETH": 1798359900000
+        "ETH": 1798359900000,
+        "ETC": 1798752600000
       },
       "fees": 40.580647049999996,
       "funding": -0.034603445203999994,
-      "realizedPnl": 723.2754700547989,
-      "closedTrades": 4,
+      "realizedPnl": 370.0123627047989,
+      "closedTrades": 5,
       "wins": 3,
-      "liquidations": 1,
+      "liquidations": 2,
       "peakEquity": 1668.9212717047992,
       "maxDrawdown": 0.28773125386065934,
-      "grossExposure": 17412.4263,
-      "lockedMargin": 344.64693400000004,
+      "grossExposure": 0.0,
+      "lockedMargin": 0.0,
       "signalRiskLimits": {
         "ETC": {
           "maxLeverage": 60.0,
@@ -45,15 +32,7 @@
           "eligible": true
         }
       },
-      "positionValuation": {
-        "ETC": {
-          "exitQuote": 4.671843068337313,
-          "estimatedExitFee": 8.70621315,
-          "unrealizedPnl": -180.07959999999912,
-          "notional": 17412.4263,
-          "isolatedCollateral": 344.64693400000004
-        }
-      }
+      "positionValuation": {}
     },
     "75": {
       "leverage": 75,
