@@ -1,0 +1,51 @@
+name: Regime Pulse Historical Research
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - liveStrategies/regimePulseResearch.py
+      - liveStrategies/testRegimePulse.py
+      - .github/workflows/regimePulseResearch.yml
+permissions:
+  contents: write
+concurrency:
+  group: regime-pulse-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: market-data-cache
+          path: pulseHistory
+          sparse-checkout: cachedMarketData/spot/5m
+      - uses: actions/checkout@v4
+        with:
+          ref: regime-pulse-research
+          path: pulseResearchResults
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3
+      - run: python liveStrategies/testRegimePulse.py
+      - name: Evaluate causal market regime and relative strength signals
+        run: |
+          python -u liveStrategies/regimePulseResearch.py --history pulseHistory/cachedMarketData --output pulseResearchResults/regimePulseReport.json
+          git -C pulseResearchResults config user.name "github-actions[bot]"
+          git -C pulseResearchResults config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C pulseResearchResults add regimePulseReport.json
+          git -C pulseResearchResults diff --cached --quiet || git -C pulseResearchResults commit -m "Record market regime pulse research"
+          git -C pulseResearchResults push origin HEAD:regime-pulse-research
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: regime-pulse-research
+          path: |
+            pulseResearchResults/regimePulseReport.json
+          retention-days: 7
+
