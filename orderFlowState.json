@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-31T08:00:25.647597+00:00",
+  "lastObservation": "2026-12-31T08:04:26.649912+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 746937,
+      "validFrames": 747857,
       "rawSignals": 7,
       "flowConfirmed": 4,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 724587,
+      "validFrames": 725505,
       "rawSignals": 7,
       "flowConfirmed": 5,
       "costEligible": 0,
@@ -279,27 +279,27 @@
     }
   },
   "runs": 12,
-  "runSeconds": 3184.1,
+  "runSeconds": 3425.1,
   "currentRunFeedMessages": {
     "BTCStaleGateDepth": 15,
     "ETHStaleGateDepth": 17,
-    "binanceTrades": 108742,
-    "binanceBook": 61593,
-    "bybitBook": 193735,
-    "gateDepth": 63578,
-    "gateTrades": 57203,
-    "gateBbo": 244409,
-    "bybitTrades": 136019,
-    "gateMarks": 5992,
-    "BTCSynchronizedDepth": 12055,
-    "ETHSynchronizedDepth": 11860,
-    "BTCGateBboMismatch": 611,
-    "ETHGateBboMismatch": 804,
+    "binanceTrades": 115969,
+    "binanceBook": 66259,
+    "bybitBook": 209722,
+    "gateDepth": 68397,
+    "gateTrades": 60982,
+    "gateBbo": 261443,
+    "bybitTrades": 146493,
+    "gateMarks": 6448,
+    "BTCSynchronizedDepth": 12975,
+    "ETHSynchronizedDepth": 12783,
+    "BTCGateBboMismatch": 651,
+    "ETHGateBboMismatch": 841,
     "bybitReconnect": 1
   },
   "currentRunValidFrames": {
-    "BTC": 11992,
-    "ETH": 11720
+    "BTC": 12912,
+    "ETH": 12638
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {
@@ -310,13 +310,13 @@
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798704000
+      "fundingNext": 1798732800
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798704000
+      "fundingNext": 1798732800
     }
   }
 }
