@@ -74,7 +74,7 @@ def exitFor(raw,decision,coin,reference,right,delay,holdBars=96,target=.02):
     return right-1,'periodEnd'
 
 
-def replay(raw,events,left,right,delay,executionCost,budget=400.,maxPositions=2):
+def replay(raw,events,left,right,delay,executionCost,budget=400.,maxPositions=2,budgetFor=None):
     cash=base.capital
     cashDeltas=np.zeros(right-left)
     marks=np.zeros_like(cashDeltas)
@@ -86,7 +86,7 @@ def replay(raw,events,left,right,delay,executionCost,budget=400.,maxPositions=2)
 
     def closePosition(coin):
         nonlocal cash,fees
-        entryIndex,exitIndex,quantity,reason=active.pop(coin)
+        entryIndex,exitIndex,quantity,reason,allocation=active.pop(coin)
         price=float(raw.closes[exitIndex,coin] if reason=='periodEnd' else raw.opens[exitIndex,coin])
         gross=quantity*price*(1-executionCost)
         exitFee=gross*base.fee
@@ -95,7 +95,7 @@ def replay(raw,events,left,right,delay,executionCost,budget=400.,maxPositions=2)
         fees+=exitFee
         cashDeltas[exitIndex-left]+=proceeds
         marks[entryIndex-left:exitIndex-left]+=quantity*raw.closes[entryIndex:exitIndex,coin]*(1-executionCost)*(1-base.fee)
-        trades.append((raw.time[entryIndex].date().isoformat(),proceeds-budget,reason))
+        trades.append((raw.time[entryIndex].date().isoformat(),proceeds-allocation,reason))
 
     for decision,coins in events.items():
         if decision<left or decision>=right:
@@ -110,20 +110,23 @@ def replay(raw,events,left,right,delay,executionCost,budget=400.,maxPositions=2)
                 exited.add(coin)
             closePosition(coin)
         for coin in coins:
-            if len(active)>=maxPositions or cash+1e-9<budget or coin in active or coin in exited:
+            allocation=budget if budgetFor is None else float(budgetFor(decision,coin))
+            if not np.isfinite(allocation) or allocation<=0:
+                raise ValueError("Invalid position allocation")
+            if len(active)>=maxPositions or cash+1e-9<allocation or coin in active or coin in exited:
                 skipped+=1
                 continue
             reference=float(raw.opens[entryIndex,coin])
             if reference*(1+executionCost)>raw.closes[decision-1,coin]*1.005:
                 skipped+=1
                 continue
-            notional=budget/(1+base.fee)
+            notional=allocation/(1+base.fee)
             quantity=notional/(reference*(1+executionCost))
             exitIndex,reason=exitFor(raw,decision,coin,reference,right,delay)
-            cash-=budget
+            cash-=allocation
             fees+=notional*base.fee
-            cashDeltas[entryIndex-left]-=budget
-            active[coin]=(entryIndex,exitIndex,quantity,reason)
+            cashDeltas[entryIndex-left]-=allocation
+            active[coin]=(entryIndex,exitIndex,quantity,reason,allocation)
             heapq.heappush(queue,(exitIndex,coin))
     while queue:
         exitIndex,coin=heapq.heappop(queue)
