@@ -2,8 +2,8 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 91.49695432314746,
-  "equity": 906.5371535987049,
+  "cash": 361.2447363284479,
+  "equity": 905.8340581321079,
   "positions": {
     "NEAR": {
       "quantity": 104.06,
@@ -15,9 +15,9 @@
       "targetPrice": 2.6517532139999997,
       "stopPrice": 2.5993470239999996,
       "maxSeconds": 7200,
-      "lastQuote": 273.42802153803,
-      "lastExitPrice": 2.6328653996252163,
-      "lastQuoteAt": "2026-12-31T09:42:37.980040+00:00"
+      "lastQuote": 273.5128789481,
+      "lastExitPrice": 2.6336825000000004,
+      "lastQuoteAt": "2026-12-31T09:44:42.380686+00:00"
     },
     "UNI": {
       "quantity": 55.19,
@@ -29,36 +29,22 @@
       "targetPrice": 4.991654579999999,
       "stopPrice": 4.893005279999999,
       "maxSeconds": 7200,
-      "lastQuote": 271.02883213283,
-      "lastExitPrice": 4.9206736018300425,
-      "lastQuoteAt": "2026-12-31T09:42:38.641279+00:00"
-    },
-    "PEPE": {
-      "quantity": 69804742.0,
-      "entryPrice": 3.907402386832473e-06,
-      "entryTotal": 273.30072593403105,
-      "feeRate": 0.002,
-      "openedAt": 1798708537.496145,
-      "signalCandle": 1798707600,
-      "targetPrice": 3.954291215474463e-06,
-      "stopPrice": 3.876143167737814e-06,
-      "maxSeconds": 7200,
-      "lastQuote": 270.5833456046974,
-      "lastExitPrice": 3.884057e-06,
-      "lastQuoteAt": "2026-12-31T09:42:39.374933+00:00"
+      "lastQuote": 271.07644285556,
+      "lastExitPrice": 4.921538000000001,
+      "lastQuoteAt": "2026-12-31T09:44:43.030868+00:00"
     }
   },
-  "closedTrades": 43,
+  "closedTrades": 44,
   "wins": 6,
-  "realizedPnl": -89.22038552298176,
-  "totalFees": 50.28159419973632,
+  "realizedPnl": -92.77332945171236,
+  "totalFees": 50.82217091718181,
   "peakEquity": 1000.0,
   "maxDrawdown": 0.09690599005200717,
   "scans": 2839,
   "signals": 241,
   "skipped": 153,
   "observationGaps": 7,
-  "lastObservation": "2026-12-31T09:42:39.374992+00:00",
+  "lastObservation": "2026-12-31T09:44:43.030928+00:00",
   "lastSignalCandles": {
     "ETH": 1798660800,
     "PEPE": 1798707600,
@@ -91,9 +77,9 @@
       "pnl": -5.73837029638986
     },
     "PEPE": {
-      "trades": 3,
+      "trades": 4,
       "wins": 0,
-      "pnl": -10.513005346414104
+      "pnl": -14.065949275144703
     },
     "LTC": {
       "trades": 5,
@@ -525,16 +511,16 @@
   },
   "lastSuccessfulScan": "2026-12-31T09:30:13.654228+00:00",
   "currentRun": {
-    "seconds": 8412.6,
-    "quotes": 284,
+    "seconds": 8536.3,
+    "quotes": 289,
     "scans": 160,
     "entries": 6,
-    "exits": 3
+    "exits": 4
   },
   "lastExitCandles": {
     "NEAR": 1798418700,
     "INJ": 1798666200,
-    "PEPE": 1798703100,
+    "PEPE": 1798708500,
     "LTC": 1798595100,
     "ADA": 1798538400,
     "AAVE": 1798665300,
