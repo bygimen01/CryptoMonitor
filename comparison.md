@@ -4,9 +4,9 @@ All balances are virtual USDT. No real orders.
 
 | Metric | Intraday Pulse 5m | Intraday Selective Sweep 5m |
 |---|---:|---:|
-| Snapshot UTC | 2026-12-31T16:55:44.568000+00:00 | 2026-12-31T16:59:17.971000+00:00 |
+| Snapshot UTC | 2026-12-31T17:00:44.256000+00:00 | 2026-12-31T17:04:17.975000+00:00 |
 | Equity (executable estimate) | n/a | 1000.00 |
-| Indicative equity (best bid, not executable) | 904.16 | 1000.00 |
+| Indicative equity (best bid, not executable) | 905.60 | 1000.00 |
 | Realized PnL since start | -86.94 | 0.00 |
 | Fees since start | 43.82 | 0.00 |
 | Closed trades | 53.00 | 0.00 |
@@ -25,7 +25,7 @@ Reference timestamps: 2026-12-30T08:30:45.470000+00:00 / 2026-12-30T08:31:06.593
 | Fees | +27.07 | +0.00 |
 | Closed trades | +34.00 | +0.00 |
 | Executable equity change | n/a | +0.00 |
-| Indicative equity change | -73.28 | +0.00 |
-| Indicative equity return % | -7.50 | +0.00 |
+| Indicative equity change | -71.84 | +0.00 |
+| Indicative equity return % | -7.35 | +0.00 |
 
 Indicative equity uses best bid without depth; not executable valuation. Actual equity remains null when full liquidation is not confirmed.
