@@ -1,0 +1,44 @@
+name: Live Tail Bounce Market Panic
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 */4 * * *'
+  push:
+    branches:
+      - master
+    paths:
+      - .github/workflows/liveApartmentTail.yml
+      - liveStrategies/apartmentTailMonitor.py
+      - liveStrategies/testApartmentTail.py
+permissions:
+  contents: write
+concurrency:
+  group: live-apartment-tail-data
+  cancel-in-progress: false
+jobs:
+  paperTrading:
+    runs-on: ubuntu-latest
+    timeout-minutes: 255
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-apartment-tail-data
+          path: apartmentTailData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python liveStrategies/testApartmentTail.py
+      - name: Observe live prices in an independent paper account
+        run: |
+          git -C apartmentTailData config user.name "github-actions[bot]"
+          git -C apartmentTailData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u liveStrategies/apartmentTailMonitor.py --directory apartmentTailData --minutes 245 --interval 60 --persistGit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tail-bounce-market-panic-paper
+          path: |
+            apartmentTailData/apartmentTailState.json
+            apartmentTailData/apartmentTailBalances
+          retention-days: 7

@@ -1,0 +1,224 @@
+{
+  "mode": "Fixed historical fill tape sensitivity only; not an independent backtest",
+  "validationEnd": "2026-12-01 00:00:00+00:00",
+  "selection": [
+    {
+      "policy": "base",
+      "halves": [
+        {
+          "balance": 1065.7378,
+          "net": 65.7378,
+          "realizedDrawdownPct": 9.8356,
+          "trades": 47,
+          "positiveTrades": 39
+        },
+        {
+          "balance": 1193.8917,
+          "net": 193.8917,
+          "realizedDrawdownPct": 1.7394,
+          "trades": 33,
+          "positiveTrades": 28
+        }
+      ],
+      "score": 65.7378,
+      "eligible": true
+    },
+    {
+      "policy": "half",
+      "halves": [
+        {
+          "balance": 1032.8689,
+          "net": 32.8689,
+          "realizedDrawdownPct": 5.1117,
+          "trades": 47,
+          "positiveTrades": 39
+        },
+        {
+          "balance": 1096.9458,
+          "net": 96.9458,
+          "realizedDrawdownPct": 0.9001,
+          "trades": 33,
+          "positiveTrades": 28
+        }
+      ],
+      "score": 32.8689,
+      "eligible": true
+    },
+    {
+      "policy": "panic4h",
+      "halves": [
+        {
+          "balance": 1068.3659,
+          "net": 68.3659,
+          "realizedDrawdownPct": 6.6583,
+          "trades": 47,
+          "positiveTrades": 39
+        },
+        {
+          "balance": 1158.1622,
+          "net": 158.1622,
+          "realizedDrawdownPct": 1.7544,
+          "trades": 33,
+          "positiveTrades": 28
+        }
+      ],
+      "score": 68.3659,
+      "eligible": true
+    },
+    {
+      "policy": "panic24h",
+      "halves": [
+        {
+          "balance": 1051.6504,
+          "net": 51.6504,
+          "realizedDrawdownPct": 6.4644,
+          "trades": 47,
+          "positiveTrades": 39
+        },
+        {
+          "balance": 1182.3039,
+          "net": 182.3039,
+          "realizedDrawdownPct": 1.7439,
+          "trades": 33,
+          "positiveTrades": 28
+        }
+      ],
+      "score": 51.6504,
+      "eligible": true
+    },
+    {
+      "policy": "realizedDrawdown",
+      "halves": [
+        {
+          "balance": 1028.7886,
+          "net": 28.7886,
+          "realizedDrawdownPct": 9.0885,
+          "trades": 47,
+          "positiveTrades": 39
+        },
+        {
+          "balance": 1193.8917,
+          "net": 193.8917,
+          "realizedDrawdownPct": 1.7394,
+          "trades": 33,
+          "positiveTrades": 28
+        }
+      ],
+      "score": 28.7886,
+      "eligible": true
+    },
+    {
+      "policy": "combined",
+      "halves": [
+        {
+          "balance": 1060.6422,
+          "net": 60.6422,
+          "realizedDrawdownPct": 6.6583,
+          "trades": 47,
+          "positiveTrades": 39
+        },
+        {
+          "balance": 1158.1622,
+          "net": 158.1622,
+          "realizedDrawdownPct": 1.7544,
+          "trades": 33,
+          "positiveTrades": 28
+        }
+      ],
+      "score": 60.6422,
+      "eligible": true
+    }
+  ],
+  "selected": {
+    "policy": "panic4h",
+    "halves": [
+      {
+        "balance": 1068.3659,
+        "net": 68.3659,
+        "realizedDrawdownPct": 6.6583,
+        "trades": 47,
+        "positiveTrades": 39
+      },
+      {
+        "balance": 1158.1622,
+        "net": 158.1622,
+        "realizedDrawdownPct": 1.7544,
+        "trades": 33,
+        "positiveTrades": 28
+      }
+    ],
+    "score": 68.3659,
+    "eligible": true
+  },
+  "evaluation": {
+    "base": {
+      "baseCost": {
+        "balance": 1137.5388,
+        "net": 137.5388,
+        "realizedDrawdownPct": 1.3384,
+        "trades": 28,
+        "positiveTrades": 25
+      },
+      "stress": {
+        "balance": 1120.4808,
+        "net": 120.4808,
+        "realizedDrawdownPct": 1.4017,
+        "trades": 28,
+        "positiveTrades": 25
+      },
+      "severe": {
+        "balance": 1094.9575,
+        "net": 94.9575,
+        "realizedDrawdownPct": 1.4981,
+        "trades": 28,
+        "positiveTrades": 25
+      }
+    },
+    "half": {
+      "baseCost": {
+        "balance": 1068.7694,
+        "net": 68.7694,
+        "realizedDrawdownPct": 0.6943,
+        "trades": 28,
+        "positiveTrades": 25
+      },
+      "stress": {
+        "balance": 1060.2404,
+        "net": 60.2404,
+        "realizedDrawdownPct": 0.7246,
+        "trades": 28,
+        "positiveTrades": 25
+      },
+      "severe": {
+        "balance": 1047.4787,
+        "net": 47.4787,
+        "realizedDrawdownPct": 0.7702,
+        "trades": 28,
+        "positiveTrades": 25
+      }
+    },
+    "panic4h": {
+      "baseCost": {
+        "balance": 1108.2913,
+        "net": 108.2913,
+        "realizedDrawdownPct": 0.9861,
+        "trades": 28,
+        "positiveTrades": 25
+      },
+      "stress": {
+        "balance": 1095.1878,
+        "net": 95.1878,
+        "realizedDrawdownPct": 1.0463,
+        "trades": 28,
+        "positiveTrades": 25
+      },
+      "severe": {
+        "balance": 1075.5816,
+        "net": 75.5816,
+        "realizedDrawdownPct": 1.1375,
+        "trades": 28,
+        "positiveTrades": 25
+      }
+    }
+  }
+}

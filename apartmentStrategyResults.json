@@ -1,0 +1,756 @@
+{
+  "assets": [
+    "BTC",
+    "ETH",
+    "SOL"
+  ],
+  "selectionPeriod": "2025-01-01 to 2026-01-01 exclusive",
+  "evaluationPeriod": "2026-01-01 to 2026-12-01 exclusive",
+  "feePerSide": 0.002,
+  "selected": {
+    "rules": {
+      "style": "pullback",
+      "lookback": 14,
+      "volatilityTarget": 0.5,
+      "marketFilter": true
+    },
+    "halves": [
+      {
+        "balance": 1083.8812,
+        "net": 83.8812,
+        "maxDrawdownPct": 4.3505,
+        "transactions": 14,
+        "fees": 19.8051,
+        "turnover": 9902.5654
+      },
+      {
+        "balance": 1037.949,
+        "net": 37.949,
+        "maxDrawdownPct": 6.1345,
+        "transactions": 8,
+        "fees": 10.4075,
+        "turnover": 5203.7684
+      }
+    ],
+    "eligible": true,
+    "score": 37.949
+  },
+  "evaluation": {
+    "base": {
+      "balance": 943.4099,
+      "net": -56.5901,
+      "maxDrawdownPct": 8.69,
+      "transactions": 22,
+      "fees": 31.6587,
+      "turnover": 15829.3611
+    },
+    "stress": {
+      "balance": 932.2972,
+      "net": -67.7028,
+      "maxDrawdownPct": 9.8543,
+      "transactions": 22,
+      "fees": 31.3536,
+      "turnover": 15676.7889
+    },
+    "severe": {
+      "balance": 911.6045,
+      "net": -88.3955,
+      "maxDrawdownPct": 10.6694,
+      "transactions": 22,
+      "fees": 31.0076,
+      "turnover": 15503.8024
+    }
+  },
+  "benchmarks": {
+    "cash": {
+      "balance": 1000.0,
+      "net": 0.0,
+      "maxDrawdownPct": 0.0,
+      "transactions": 0,
+      "fees": 0.0,
+      "turnover": 0.0
+    },
+    "btcHold": {
+      "balance": 674.9788,
+      "net": -325.0212,
+      "maxDrawdownPct": 42.9854,
+      "transactions": 2,
+      "fees": 3.3487,
+      "turnover": 1674.3354
+    }
+  },
+  "candidates": [
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 14,
+        "volatilityTarget": 0.25,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 780.0349,
+          "net": -219.9651,
+          "maxDrawdownPct": 24.8339,
+          "transactions": 56,
+          "fees": 46.4661,
+          "turnover": 23233.0277
+        },
+        {
+          "balance": 981.8987,
+          "net": -18.1013,
+          "maxDrawdownPct": 19.7589,
+          "transactions": 44,
+          "fees": 44.0105,
+          "turnover": 22005.2566
+        }
+      ],
+      "eligible": false,
+      "score": -219.9651
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 14,
+        "volatilityTarget": 0.25,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 883.7111,
+          "net": -116.2889,
+          "maxDrawdownPct": 14.8434,
+          "transactions": 50,
+          "fees": 43.3857,
+          "turnover": 21692.8453
+        },
+        {
+          "balance": 1021.2727,
+          "net": 21.2727,
+          "maxDrawdownPct": 15.7339,
+          "transactions": 38,
+          "fees": 42.7787,
+          "turnover": 21389.3272
+        }
+      ],
+      "eligible": false,
+      "score": -116.2889
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 14,
+        "volatilityTarget": 0.5,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 673.5721,
+          "net": -326.4279,
+          "maxDrawdownPct": 35.7574,
+          "transactions": 55,
+          "fees": 62.8277,
+          "turnover": 31413.847
+        },
+        {
+          "balance": 1018.2452,
+          "net": 18.2452,
+          "maxDrawdownPct": 27.8422,
+          "transactions": 45,
+          "fees": 71.1361,
+          "turnover": 35568.0354
+        }
+      ],
+      "eligible": false,
+      "score": -326.4279
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 14,
+        "volatilityTarget": 0.5,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 821.713,
+          "net": -178.287,
+          "maxDrawdownPct": 22.2956,
+          "transactions": 49,
+          "fees": 59.7526,
+          "turnover": 29876.2866
+        },
+        {
+          "balance": 1091.7815,
+          "net": 91.7815,
+          "maxDrawdownPct": 22.139,
+          "transactions": 39,
+          "fees": 67.9269,
+          "turnover": 33963.4319
+        }
+      ],
+      "eligible": false,
+      "score": -178.287
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 30,
+        "volatilityTarget": 0.25,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 887.8778,
+          "net": -112.1222,
+          "maxDrawdownPct": 13.1099,
+          "transactions": 39,
+          "fees": 34.2419,
+          "turnover": 17120.9664
+        },
+        {
+          "balance": 1140.2146,
+          "net": 140.2146,
+          "maxDrawdownPct": 14.2371,
+          "transactions": 22,
+          "fees": 24.7949,
+          "turnover": 12397.4581
+        }
+      ],
+      "eligible": false,
+      "score": -112.1222
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 30,
+        "volatilityTarget": 0.25,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 924.3688,
+          "net": -75.6312,
+          "maxDrawdownPct": 12.7172,
+          "transactions": 39,
+          "fees": 34.7011,
+          "turnover": 17350.5501
+        },
+        {
+          "balance": 1022.9817,
+          "net": 22.9817,
+          "maxDrawdownPct": 14.7182,
+          "transactions": 25,
+          "fees": 27.5189,
+          "turnover": 13759.4508
+        }
+      ],
+      "eligible": false,
+      "score": -75.6312
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 30,
+        "volatilityTarget": 0.5,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 807.7597,
+          "net": -192.2403,
+          "maxDrawdownPct": 19.5392,
+          "transactions": 37,
+          "fees": 45.1952,
+          "turnover": 22597.5974
+        },
+        {
+          "balance": 1340.6833,
+          "net": 340.6833,
+          "maxDrawdownPct": 18.8017,
+          "transactions": 23,
+          "fees": 34.9817,
+          "turnover": 17490.84
+        }
+      ],
+      "eligible": false,
+      "score": -192.2403
+    },
+    {
+      "rules": {
+        "style": "trend",
+        "lookback": 30,
+        "volatilityTarget": 0.5,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 861.4568,
+          "net": -138.5432,
+          "maxDrawdownPct": 19.3169,
+          "transactions": 37,
+          "fees": 46.0207,
+          "turnover": 23010.3744
+        },
+        {
+          "balance": 1100.5225,
+          "net": 100.5225,
+          "maxDrawdownPct": 17.2227,
+          "transactions": 24,
+          "fees": 39.0133,
+          "turnover": 19506.65
+        }
+      ],
+      "eligible": false,
+      "score": -138.5432
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 14,
+        "volatilityTarget": 0.25,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 821.9283,
+          "net": -178.0717,
+          "maxDrawdownPct": 20.3675,
+          "transactions": 51,
+          "fees": 42.1899,
+          "turnover": 21094.9472
+        },
+        {
+          "balance": 1007.4501,
+          "net": 7.4501,
+          "maxDrawdownPct": 18.2418,
+          "transactions": 38,
+          "fees": 37.638,
+          "turnover": 18818.9998
+        }
+      ],
+      "eligible": false,
+      "score": -178.0717
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 14,
+        "volatilityTarget": 0.25,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 892.1356,
+          "net": -107.8644,
+          "maxDrawdownPct": 16.2323,
+          "transactions": 47,
+          "fees": 40.1586,
+          "turnover": 20079.281
+        },
+        {
+          "balance": 1038.8447,
+          "net": 38.8447,
+          "maxDrawdownPct": 15.2803,
+          "transactions": 34,
+          "fees": 37.3311,
+          "turnover": 18665.5691
+        }
+      ],
+      "eligible": false,
+      "score": -107.8644
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 14,
+        "volatilityTarget": 0.5,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 717.2582,
+          "net": -282.7418,
+          "maxDrawdownPct": 31.7379,
+          "transactions": 51,
+          "fees": 57.3584,
+          "turnover": 28679.1808
+        },
+        {
+          "balance": 1097.4457,
+          "net": 97.4457,
+          "maxDrawdownPct": 23.2338,
+          "transactions": 40,
+          "fees": 63.6302,
+          "turnover": 31815.084
+        }
+      ],
+      "eligible": false,
+      "score": -282.7418
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 14,
+        "volatilityTarget": 0.5,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 816.572,
+          "net": -183.428,
+          "maxDrawdownPct": 25.7706,
+          "transactions": 47,
+          "fees": 55.5522,
+          "turnover": 27776.0927
+        },
+        {
+          "balance": 1156.4793,
+          "net": 156.4793,
+          "maxDrawdownPct": 20.3806,
+          "transactions": 36,
+          "fees": 62.2296,
+          "turnover": 31114.7854
+        }
+      ],
+      "eligible": false,
+      "score": -183.428
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 30,
+        "volatilityTarget": 0.25,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 1039.2209,
+          "net": 39.2209,
+          "maxDrawdownPct": 11.6175,
+          "transactions": 21,
+          "fees": 20.6997,
+          "turnover": 10349.8744
+        },
+        {
+          "balance": 1037.5854,
+          "net": 37.5854,
+          "maxDrawdownPct": 18.4284,
+          "transactions": 18,
+          "fees": 17.2629,
+          "turnover": 8631.4622
+        }
+      ],
+      "eligible": false,
+      "score": 37.5854
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 30,
+        "volatilityTarget": 0.25,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 1093.7945,
+          "net": 93.7945,
+          "maxDrawdownPct": 9.5137,
+          "transactions": 21,
+          "fees": 20.8752,
+          "turnover": 10437.6138
+        },
+        {
+          "balance": 985.4807,
+          "net": -14.5193,
+          "maxDrawdownPct": 18.9123,
+          "transactions": 19,
+          "fees": 19.2313,
+          "turnover": 9615.6621
+        }
+      ],
+      "eligible": false,
+      "score": -14.5193
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 30,
+        "volatilityTarget": 0.5,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 1049.7583,
+          "net": 49.7583,
+          "maxDrawdownPct": 19.7551,
+          "transactions": 20,
+          "fees": 31.0197,
+          "turnover": 15509.8417
+        },
+        {
+          "balance": 1112.9203,
+          "net": 112.9203,
+          "maxDrawdownPct": 24.1471,
+          "transactions": 19,
+          "fees": 25.8549,
+          "turnover": 12927.4731
+        }
+      ],
+      "eligible": false,
+      "score": 49.7583
+    },
+    {
+      "rules": {
+        "style": "channel",
+        "lookback": 30,
+        "volatilityTarget": 0.5,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 1145.1709,
+          "net": 145.1709,
+          "maxDrawdownPct": 11.3896,
+          "transactions": 20,
+          "fees": 31.4364,
+          "turnover": 15718.2105
+        },
+        {
+          "balance": 1032.03,
+          "net": 32.03,
+          "maxDrawdownPct": 22.6721,
+          "transactions": 18,
+          "fees": 28.9758,
+          "turnover": 14487.888
+        }
+      ],
+      "eligible": false,
+      "score": 32.03
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 14,
+        "volatilityTarget": 0.25,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 1034.3095,
+          "net": 34.3095,
+          "maxDrawdownPct": 2.3587,
+          "transactions": 16,
+          "fees": 13.3177,
+          "turnover": 6658.8741
+        },
+        {
+          "balance": 985.3843,
+          "net": -14.6157,
+          "maxDrawdownPct": 6.2177,
+          "transactions": 20,
+          "fees": 11.7105,
+          "turnover": 5855.2405
+        }
+      ],
+      "eligible": false,
+      "score": -14.6157
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 14,
+        "volatilityTarget": 0.25,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 1037.322,
+          "net": 37.322,
+          "maxDrawdownPct": 2.3587,
+          "transactions": 14,
+          "fees": 11.2875,
+          "turnover": 5643.7664
+        },
+        {
+          "balance": 1019.3152,
+          "net": 19.3152,
+          "maxDrawdownPct": 3.0858,
+          "transactions": 8,
+          "fees": 5.2313,
+          "turnover": 2615.6612
+        }
+      ],
+      "eligible": true,
+      "score": 19.3152
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 14,
+        "volatilityTarget": 0.5,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 1078.8631,
+          "net": 78.8631,
+          "maxDrawdownPct": 4.3505,
+          "transactions": 16,
+          "fees": 23.0995,
+          "turnover": 11549.7561
+        },
+        {
+          "balance": 969.1474,
+          "net": -30.8526,
+          "maxDrawdownPct": 12.1605,
+          "transactions": 20,
+          "fees": 22.7858,
+          "turnover": 11392.8802
+        }
+      ],
+      "eligible": false,
+      "score": -30.8526
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 14,
+        "volatilityTarget": 0.5,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 1083.8812,
+          "net": 83.8812,
+          "maxDrawdownPct": 4.3505,
+          "transactions": 14,
+          "fees": 19.8051,
+          "turnover": 9902.5654
+        },
+        {
+          "balance": 1037.949,
+          "net": 37.949,
+          "maxDrawdownPct": 6.1345,
+          "transactions": 8,
+          "fees": 10.4075,
+          "turnover": 5203.7684
+        }
+      ],
+      "eligible": true,
+      "score": 37.949
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 30,
+        "volatilityTarget": 0.25,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 1034.5689,
+          "net": 34.5689,
+          "maxDrawdownPct": 3.5886,
+          "transactions": 12,
+          "fees": 9.7757,
+          "turnover": 4887.8361
+        },
+        {
+          "balance": 1004.2978,
+          "net": 4.2978,
+          "maxDrawdownPct": 4.0305,
+          "transactions": 16,
+          "fees": 10.092,
+          "turnover": 5046.0124
+        }
+      ],
+      "eligible": true,
+      "score": 4.2978
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 30,
+        "volatilityTarget": 0.25,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 1034.5689,
+          "net": 34.5689,
+          "maxDrawdownPct": 3.5886,
+          "transactions": 12,
+          "fees": 9.7757,
+          "turnover": 4887.8361
+        },
+        {
+          "balance": 964.5541,
+          "net": -35.4459,
+          "maxDrawdownPct": 4.7971,
+          "transactions": 8,
+          "fees": 4.5547,
+          "turnover": 2277.3306
+        }
+      ],
+      "eligible": false,
+      "score": -35.4459
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 30,
+        "volatilityTarget": 0.5,
+        "marketFilter": false
+      },
+      "halves": [
+        {
+          "balance": 1060.1079,
+          "net": 60.1079,
+          "maxDrawdownPct": 6.9758,
+          "transactions": 12,
+          "fees": 16.1373,
+          "turnover": 8068.6342
+        },
+        {
+          "balance": 996.7737,
+          "net": -3.2263,
+          "maxDrawdownPct": 7.9019,
+          "transactions": 16,
+          "fees": 19.2068,
+          "turnover": 9603.3991
+        }
+      ],
+      "eligible": false,
+      "score": -3.2263
+    },
+    {
+      "rules": {
+        "style": "pullback",
+        "lookback": 30,
+        "volatilityTarget": 0.5,
+        "marketFilter": true
+      },
+      "halves": [
+        {
+          "balance": 1060.1079,
+          "net": 60.1079,
+          "maxDrawdownPct": 6.9758,
+          "transactions": 12,
+          "fees": 16.1373,
+          "turnover": 8068.6342
+        },
+        {
+          "balance": 930.008,
+          "net": -69.992,
+          "maxDrawdownPct": 9.389,
+          "transactions": 8,
+          "fees": 8.9943,
+          "turnover": 4497.151
+        }
+      ],
+      "eligible": false,
+      "score": -69.992
+    }
+  ]
+}
