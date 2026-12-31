@@ -2,13 +2,13 @@
   "version": 1,
   "mode": "paperIsolatedMargin",
   "initialCapital": 1000.0,
-  "lastObservation": "2026-12-31T08:40:35.938573+00:00",
+  "lastObservation": "2026-12-31T08:55:45.518396+00:00",
   "observationGaps": 11,
   "portfolios": {
     "50": {
       "leverage": 50,
       "cash": 977.8921609022966,
-      "equity": 921.9251849022955,
+      "equity": 938.7095729022974,
       "positions": {
         "LINK": {
           "side": -1,
@@ -18,7 +18,7 @@
           "entryFee": 4.934717000000001,
           "margin": 197.38868000000002,
           "openedAt": 1798704614263,
-          "markCursor": 1798706400000,
+          "markCursor": 1798707300000,
           "fundingCursor": 1798704614263,
           "nextFunding": 1798732800000,
           "funding": 0.0
@@ -31,7 +31,7 @@
           "entryFee": 4.81116,
           "margin": 192.44639999999998,
           "openedAt": 1798704614607,
-          "markCursor": 1798706400000,
+          "markCursor": 1798707300000,
           "fundingCursor": 1798704614607,
           "nextFunding": 1798732800000,
           "funding": 0.0
@@ -48,7 +48,7 @@
       "liquidations": 1,
       "peakEquity": 1000.1474057204674,
       "maxDrawdown": 0.28773125386065934,
-      "grossExposure": 19537.952,
+      "grossExposure": 19521.176,
       "lockedMargin": 389.83508,
       "signalRiskLimits": {
         "LINK": {
@@ -72,17 +72,17 @@
       },
       "positionValuation": {
         "LINK": {
-          "exitQuote": 7.73288671875,
-          "estimatedExitFee": 4.9490475,
-          "unrealizedPnl": -28.660999999998467,
-          "notional": 9898.095,
+          "exitQuote": 7.72351953125,
+          "estimatedExitFee": 4.9430525,
+          "unrealizedPnl": -16.670999999998912,
+          "notional": 9886.105,
           "isolatedCollateral": 197.38868000000002
         },
         "AVAX": {
-          "exitQuote": 5.720983382789319,
-          "estimatedExitFee": 4.819928500000001,
-          "unrealizedPnl": -17.537000000002546,
-          "notional": 9639.857000000002,
+          "exitQuote": 5.718143026706231,
+          "estimatedExitFee": 4.8175355,
+          "unrealizedPnl": -12.751000000000253,
+          "notional": 9635.071,
           "isolatedCollateral": 192.44639999999998
         }
       }
@@ -90,7 +90,7 @@
     "75": {
       "leverage": 75,
       "cash": 672.8871932993126,
-      "equity": 614.9321332993128,
+      "equity": 632.2768012993123,
       "positions": {
         "LINK": {
           "side": -1,
@@ -100,7 +100,7 @@
           "entryFee": 5.119757,
           "margin": 136.52685333333332,
           "openedAt": 1798704614263,
-          "markCursor": 1798706400000,
+          "markCursor": 1798707300000,
           "fundingCursor": 1798704614263,
           "nextFunding": 1798732800000,
           "funding": 0.0
@@ -113,7 +113,7 @@
           "entryFee": 4.92536,
           "margin": 131.34293333333335,
           "openedAt": 1798704614607,
-          "markCursor": 1798706400000,
+          "markCursor": 1798707300000,
           "fundingCursor": 1798704614607,
           "nextFunding": 1798732800000,
           "funding": 0.0
@@ -130,7 +130,7 @@
       "liquidations": 3,
       "peakEquity": 1000.0,
       "maxDrawdown": 0.5094880013903925,
-      "grossExposure": 20138.12,
+      "grossExposure": 20120.784,
       "lockedMargin": 267.86978666666664,
       "signalRiskLimits": {
         "LINK": {
@@ -154,17 +154,17 @@
       },
       "positionValuation": {
         "LINK": {
-          "exitQuote": 7.732999246987951,
-          "estimatedExitFee": 5.1347115,
-          "unrealizedPnl": -29.909000000000617,
-          "notional": 10269.422999999999,
+          "exitQuote": 7.723609186746987,
+          "estimatedExitFee": 5.1284765,
+          "unrealizedPnl": -17.43900000000042,
+          "notional": 10256.953,
           "isolatedCollateral": 136.52685333333332
         },
         "AVAX": {
-          "exitQuote": 5.720983768115942,
-          "estimatedExitFee": 4.9343485000000005,
-          "unrealizedPnl": -17.976999999999133,
-          "notional": 9868.697,
+          "exitQuote": 5.718162898550725,
+          "estimatedExitFee": 4.931915500000001,
+          "unrealizedPnl": -13.110999999999828,
+          "notional": 9863.831,
           "isolatedCollateral": 131.34293333333335
         }
       }
