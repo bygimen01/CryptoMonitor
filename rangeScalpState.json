@@ -2,8 +2,8 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 366.51616627504825,
-  "equity": 913.3545635584182,
+  "cash": 638.2815232212483,
+  "equity": 911.8428507929184,
   "positions": {
     "LINK": {
       "quantity": 35.42,
@@ -15,36 +15,22 @@
       "targetPrice": 7.865554240285714,
       "stopPrice": 7.710108504311688,
       "maxSeconds": 7200,
-      "lastQuote": 274.2464411835,
-      "lastExitPrice": 7.758216636081309,
-      "lastQuoteAt": "2026-12-31T08:02:51.706179+00:00"
-    },
-    "UNI": {
-      "quantity": 55.33,
-      "entryPrice": 4.966398459244533,
-      "entryTotal": 275.3404084035,
-      "feeRate": 0.002,
-      "openedAt": 1798702237.2125854,
-      "signalCandle": 1798701300,
-      "targetPrice": 5.025995240755467,
-      "stopPrice": 4.926667271570577,
-      "maxSeconds": 7200,
-      "lastQuote": 272.59195609987,
-      "lastExitPrice": 4.9365305,
-      "lastQuoteAt": "2026-12-31T08:02:52.372856+00:00"
+      "lastQuote": 273.56132757167006,
+      "lastExitPrice": 7.738835309570865,
+      "lastQuoteAt": "2026-12-31T08:05:55.925988+00:00"
     }
   },
-  "closedTrades": 41,
+  "closedTrades": 42,
   "wins": 6,
-  "realizedPnl": -82.29843811463172,
-  "totalFees": 47.55559115586027,
+  "realizedPnl": -85.87348957193171,
+  "totalFees": 48.10021110966027,
   "peakEquity": 1000.0,
   "maxDrawdown": 0.08936068308163181,
   "scans": 2743,
   "signals": 234,
   "skipped": 153,
   "observationGaps": 7,
-  "lastObservation": "2026-12-31T08:02:52.372914+00:00",
+  "lastObservation": "2026-12-31T08:05:55.926031+00:00",
   "lastSignalCandles": {
     "ETH": 1798660800,
     "PEPE": 1798702200,
@@ -127,9 +113,9 @@
       "pnl": -2.080755080919971
     },
     "UNI": {
-      "trades": 2,
+      "trades": 3,
       "wins": 1,
-      "pnl": 0.701481862420053
+      "pnl": -2.873569594879939
     }
   },
   "parameters": {
@@ -511,11 +497,11 @@
   },
   "lastSuccessfulScan": "2026-12-31T08:00:48.233438+00:00",
   "currentRun": {
-    "seconds": 2425.6,
-    "quotes": 96,
+    "seconds": 2609.2,
+    "quotes": 101,
     "scans": 64,
     "entries": 3,
-    "exits": 1
+    "exits": 2
   },
   "lastExitCandles": {
     "NEAR": 1798418700,
@@ -530,6 +516,6 @@
     "SUI": 1798451100,
     "AVAX": 1798451100,
     "DOGE": 1798539300,
-    "UNI": 1798581600
+    "UNI": 1798703100
   }
 }
