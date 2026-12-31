@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2026-12-31T00:01:05.948048+00:00",
+  "lastObservation": "2026-12-31T00:05:06.929096+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 719818,
+      "validFrames": 720698,
       "rawSignals": 5,
       "flowConfirmed": 3,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 699637,
+      "validFrames": 700450,
       "rawSignals": 6,
       "flowConfirmed": 4,
       "costEligible": 0,
@@ -279,26 +279,26 @@
     }
   },
   "runs": 11,
-  "runSeconds": 15023.4,
+  "runSeconds": 15264.4,
   "currentRunFeedMessages": {
     "BTCStaleGateDepth": 22,
     "ETHStaleGateDepth": 118,
-    "binanceBook": 289084,
-    "bybitBook": 1100196,
-    "bybitTrades": 1007513,
-    "binanceTrades": 752947,
-    "gateBbo": 1244917,
-    "gateDepth": 300297,
-    "gateTrades": 363455,
-    "BTCSynchronizedDepth": 55060,
-    "ETHSynchronizedDepth": 53106,
-    "gateMarks": 27805,
-    "BTCGateBboMismatch": 4759,
-    "ETHGateBboMismatch": 6617
+    "binanceBook": 293758,
+    "bybitBook": 1117970,
+    "bybitTrades": 1030147,
+    "binanceTrades": 768231,
+    "gateBbo": 1266918,
+    "gateDepth": 305116,
+    "gateTrades": 370241,
+    "BTCSynchronizedDepth": 55940,
+    "ETHSynchronizedDepth": 53930,
+    "gateMarks": 28285,
+    "BTCGateBboMismatch": 4839,
+    "ETHGateBboMismatch": 6753
   },
   "currentRunValidFrames": {
-    "BTC": 54571,
-    "ETH": 52107
+    "BTC": 55451,
+    "ETH": 52920
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {},
@@ -307,13 +307,13 @@
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798675200
+      "fundingNext": 1798704000
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798675200
+      "fundingNext": 1798704000
     }
   }
 }
