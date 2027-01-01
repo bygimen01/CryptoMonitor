@@ -1,0 +1,55 @@
+name: Walk Forward Rebound Historical Research
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - liveStrategies/walkForwardReboundResearch.py
+      - liveStrategies/testWalkForwardRebound.py
+      - .github/workflows/walkForwardReboundResearch.yml
+permissions:
+  contents: write
+concurrency:
+  group: walk-forward-rebound-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      OMP_NUM_THREADS: '2'
+      OPENBLAS_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: market-data-cache
+          path: marketHistory
+          sparse-checkout: cachedMarketData/spot/5m
+      - uses: actions/checkout@v4
+        with:
+          ref: walk-forward-rebound-research
+          path: researchResults
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0
+      - run: python liveStrategies/testWalkForwardRebound.py
+      - name: Train monthly predictive filters and replay
+        run: |
+          python -u liveStrategies/walkForwardReboundResearch.py --history marketHistory/cachedMarketData --output researchResults/walkForwardReboundReport.json
+          git -C researchResults config user.name "github-actions[bot]"
+          git -C researchResults config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C researchResults add walkForwardReboundReport.json
+          git -C researchResults diff --cached --quiet || git -C researchResults commit -m "Record Walk Forward Rebound model research"
+          git -C researchResults push origin HEAD:walk-forward-rebound-research
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: walk-forward-rebound-research
+          path: researchResults/walkForwardReboundReport.json
+          retention-days: 7
+
+
