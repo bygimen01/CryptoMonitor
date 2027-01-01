@@ -1,0 +1,3384 @@
+{
+  "method": "Predict stressed per-signal net return using causal OHLCV and cross-market features. Training Jan-Mar 2025; threshold and model selected only in Apr-Jun 2025; Jul-Dec 2025 temporal validation; 2026 reused retrospective. Full round trip fees, spread, slippage, delayed next open, price cap, dynamic ATR exits, no order depth archive.",
+  "periods": {
+    "train": [
+      "2025-01-01",
+      "2025-04-01"
+    ],
+    "calibration": [
+      "2025-04-01",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective": [
+      "2026-01-01",
+      "2026-12-29"
+    ]
+  },
+  "assets": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ARB",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BNB",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "INJ",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "OP",
+    "PEPE",
+    "SOL",
+    "SUI",
+    "TRX",
+    "UNI",
+    "WIF",
+    "XRP"
+  ],
+  "startingCapital": 1000,
+  "positionBudget": 100.0,
+  "maxPositions": 4,
+  "qualifiedCount": 3,
+  "eligibleForPaperReview": false,
+  "selected": {
+    "profile": {
+      "name": "patient",
+      "targetScale": 7.0,
+      "stopScale": 6.0,
+      "minimumTarget": 0.025,
+      "maximumTarget": 0.065,
+      "minimumStop": 0.022,
+      "maximumStop": 0.06,
+      "holdBars": 288
+    },
+    "model": "tree",
+    "threshold": 0.006,
+    "trainingObservations": 12935,
+    "calibration": {
+      "normal": {
+        "endingEquity": 1092.561784,
+        "netPnl": 92.561784,
+        "returnPct": 9.256178,
+        "maxDrawdownPct": 4.379278,
+        "trades": 76,
+        "wins": 50,
+        "profitFactor": 1.79038,
+        "grossProfit": 209.672221,
+        "grossLoss": 117.110437,
+        "feesPaid": 30.585616,
+        "tradesPerDay": 0.835165,
+        "meanHoldMinutes": 827.11,
+        "eligibleSignals": 194,
+        "signalsSkipped": 118,
+        "reasons": {
+          "stop": 18,
+          "target": 32,
+          "timeout": 26
+        }
+      },
+      "stress": {
+        "endingEquity": 1042.820268,
+        "netPnl": 42.820268,
+        "returnPct": 4.282027,
+        "maxDrawdownPct": 5.188615,
+        "trades": 61,
+        "wins": 35,
+        "profitFactor": 1.385794,
+        "grossProfit": 153.812933,
+        "grossLoss": 110.992665,
+        "feesPaid": 24.48591,
+        "tradesPerDay": 0.67033,
+        "meanHoldMinutes": 839.92,
+        "eligibleSignals": 115,
+        "signalsSkipped": 54,
+        "reasons": {
+          "stop": 16,
+          "target": 24,
+          "timeout": 21
+        }
+      }
+    },
+    "calibrationQualified": true,
+    "score": 27.254423,
+    "validation": {
+      "normal": {
+        "endingEquity": 937.096001,
+        "netPnl": -62.903999,
+        "returnPct": -6.2904,
+        "maxDrawdownPct": 9.571186,
+        "trades": 133,
+        "wins": 66,
+        "profitFactor": 0.805319,
+        "grossProfit": 260.20843,
+        "grossLoss": 323.11243,
+        "feesPaid": 53.074153,
+        "tradesPerDay": 0.722826,
+        "meanHoldMinutes": 834.29,
+        "eligibleSignals": 429,
+        "signalsSkipped": 296,
+        "reasons": {
+          "target": 46,
+          "timeout": 38,
+          "stop": 49
+        }
+      },
+      "stress": {
+        "endingEquity": 903.377612,
+        "netPnl": -96.622388,
+        "returnPct": -9.662239,
+        "maxDrawdownPct": 13.567099,
+        "trades": 106,
+        "wins": 44,
+        "profitFactor": 0.640538,
+        "grossProfit": 172.174913,
+        "grossLoss": 268.797301,
+        "feesPaid": 42.206538,
+        "tradesPerDay": 0.576087,
+        "meanHoldMinutes": 880.38,
+        "eligibleSignals": 262,
+        "signalsSkipped": 156,
+        "reasons": {
+          "target": 32,
+          "stop": 42,
+          "timeout": 32
+        }
+      }
+    },
+    "retrospective": {
+      "normal": {
+        "endingEquity": 788.003584,
+        "netPnl": -211.996416,
+        "returnPct": -21.199642,
+        "maxDrawdownPct": 26.005955,
+        "trades": 271,
+        "wins": 121,
+        "profitFactor": 0.686639,
+        "grossProfit": 464.527813,
+        "grossLoss": 676.524228,
+        "feesPaid": 107.975591,
+        "tradesPerDay": 0.748619,
+        "meanHoldMinutes": 791.07,
+        "eligibleSignals": 1461,
+        "signalsSkipped": 1190,
+        "reasons": {
+          "timeout": 84,
+          "stop": 104,
+          "target": 83
+        }
+      },
+      "stress": {
+        "endingEquity": 738.618877,
+        "netPnl": -261.381123,
+        "returnPct": -26.138112,
+        "maxDrawdownPct": 31.480486,
+        "trades": 248,
+        "wins": 111,
+        "profitFactor": 0.620963,
+        "grossProfit": 428.211113,
+        "grossLoss": 689.592236,
+        "feesPaid": 98.676587,
+        "tradesPerDay": 0.685083,
+        "meanHoldMinutes": 756.63,
+        "eligibleSignals": 1085,
+        "signalsSkipped": 837,
+        "reasons": {
+          "timeout": 70,
+          "stop": 102,
+          "target": 76
+        }
+      }
+    }
+  },
+  "baseline": [
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "calibration": {
+        "normal": {
+          "endingEquity": 330.424791,
+          "netPnl": -669.575209,
+          "returnPct": -66.957521,
+          "maxDrawdownPct": 69.125095,
+          "trades": 1213,
+          "wins": 526,
+          "profitFactor": 0.611014,
+          "grossProfit": 1051.760605,
+          "grossLoss": 1721.335814,
+          "feesPaid": 483.860107,
+          "tradesPerDay": 13.32967,
+          "meanHoldMinutes": 324.91,
+          "eligibleSignals": 10049,
+          "signalsSkipped": 8836,
+          "reasons": {
+            "target": 448,
+            "stop": 579,
+            "timeout": 186
+          }
+        },
+        "stress": {
+          "endingEquity": 174.658198,
+          "netPnl": -825.341802,
+          "returnPct": -82.53418,
+          "maxDrawdownPct": 84.016669,
+          "trades": 972,
+          "wins": 372,
+          "profitFactor": 0.461118,
+          "grossProfit": 706.240702,
+          "grossLoss": 1531.582504,
+          "feesPaid": 387.147564,
+          "tradesPerDay": 10.681319,
+          "meanHoldMinutes": 336.99,
+          "eligibleSignals": 7871,
+          "signalsSkipped": 6899,
+          "reasons": {
+            "target": 317,
+            "stop": 503,
+            "timeout": 152
+          }
+        }
+      }
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "calibration": {
+        "normal": {
+          "endingEquity": 679.438121,
+          "netPnl": -320.561879,
+          "returnPct": -32.056188,
+          "maxDrawdownPct": 35.265936,
+          "trades": 665,
+          "wins": 307,
+          "profitFactor": 0.739316,
+          "grossProfit": 909.131846,
+          "grossLoss": 1229.693725,
+          "feesPaid": 265.358655,
+          "tradesPerDay": 7.307692,
+          "meanHoldMinutes": 689.77,
+          "eligibleSignals": 10029,
+          "signalsSkipped": 9364,
+          "reasons": {
+            "target": 258,
+            "stop": 302,
+            "timeout": 105
+          }
+        },
+        "stress": {
+          "endingEquity": 505.283559,
+          "netPnl": -494.716441,
+          "returnPct": -49.471644,
+          "maxDrawdownPct": 56.753766,
+          "trades": 666,
+          "wins": 295,
+          "profitFactor": 0.625586,
+          "grossProfit": 826.590839,
+          "grossLoss": 1321.30728,
+          "feesPaid": 265.40965,
+          "tradesPerDay": 7.318681,
+          "meanHoldMinutes": 676.85,
+          "eligibleSignals": 7854,
+          "signalsSkipped": 7188,
+          "reasons": {
+            "target": 249,
+            "stop": 318,
+            "timeout": 99
+          }
+        }
+      }
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "calibration": {
+        "normal": {
+          "endingEquity": 705.98333,
+          "netPnl": -294.01667,
+          "returnPct": -29.401667,
+          "maxDrawdownPct": 33.451099,
+          "trades": 586,
+          "wins": 316,
+          "profitFactor": 0.739057,
+          "grossProfit": 832.72856,
+          "grossLoss": 1126.74523,
+          "feesPaid": 233.811726,
+          "tradesPerDay": 6.43956,
+          "meanHoldMinutes": 781.61,
+          "eligibleSignals": 10029,
+          "signalsSkipped": 9443,
+          "reasons": {
+            "target": 281,
+            "stop": 161,
+            "timeout": 144
+          }
+        },
+        "stress": {
+          "endingEquity": 557.114773,
+          "netPnl": -442.885227,
+          "returnPct": -44.288523,
+          "maxDrawdownPct": 50.256721,
+          "trades": 556,
+          "wins": 281,
+          "profitFactor": 0.613192,
+          "grossProfit": 702.088958,
+          "grossLoss": 1144.974186,
+          "feesPaid": 221.513344,
+          "tradesPerDay": 6.10989,
+          "meanHoldMinutes": 810.15,
+          "eligibleSignals": 7854,
+          "signalsSkipped": 7298,
+          "reasons": {
+            "target": 252,
+            "stop": 167,
+            "timeout": 137
+          }
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": -0.003,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 907.979067,
+          "netPnl": -92.020933,
+          "returnPct": -9.202093,
+          "maxDrawdownPct": 9.202093,
+          "trades": 141,
+          "wins": 58,
+          "profitFactor": 0.692657,
+          "grossProfit": 207.386681,
+          "grossLoss": 299.407615,
+          "feesPaid": 56.215815,
+          "tradesPerDay": 1.549451,
+          "meanHoldMinutes": 337.41,
+          "eligibleSignals": 309,
+          "signalsSkipped": 168,
+          "reasons": {
+            "stop": 66,
+            "timeout": 26,
+            "target": 49
+          }
+        },
+        "stress": {
+          "endingEquity": 946.999994,
+          "netPnl": -53.000006,
+          "returnPct": -5.300001,
+          "maxDrawdownPct": 6.121109,
+          "trades": 111,
+          "wins": 51,
+          "profitFactor": 0.762359,
+          "grossProfit": 170.025681,
+          "grossLoss": 223.025687,
+          "feesPaid": 44.293965,
+          "tradesPerDay": 1.21978,
+          "meanHoldMinutes": 363.83,
+          "eligibleSignals": 214,
+          "signalsSkipped": 103,
+          "reasons": {
+            "stop": 48,
+            "timeout": 21,
+            "target": 42
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -119.627212
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": -0.001,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 970.781612,
+          "netPnl": -29.218388,
+          "returnPct": -2.921839,
+          "maxDrawdownPct": 5.113983,
+          "trades": 65,
+          "wins": 30,
+          "profitFactor": 0.795174,
+          "grossProfit": 113.431242,
+          "grossLoss": 142.64963,
+          "feesPaid": 25.94155,
+          "tradesPerDay": 0.714286,
+          "meanHoldMinutes": 306.38,
+          "eligibleSignals": 100,
+          "signalsSkipped": 35,
+          "reasons": {
+            "stop": 31,
+            "target": 27,
+            "timeout": 7
+          }
+        },
+        "stress": {
+          "endingEquity": 1002.955042,
+          "netPnl": 2.955042,
+          "returnPct": 0.295504,
+          "maxDrawdownPct": 2.590673,
+          "trades": 50,
+          "wins": 26,
+          "profitFactor": 1.032101,
+          "grossProfit": 95.008181,
+          "grossLoss": 92.053138,
+          "feesPaid": 20.006002,
+          "tradesPerDay": 0.549451,
+          "meanHoldMinutes": 298.0,
+          "eligibleSignals": 71,
+          "signalsSkipped": 21,
+          "reasons": {
+            "stop": 22,
+            "target": 24,
+            "timeout": 4
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -44.560337
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": 0.0,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1008.407474,
+          "netPnl": 8.407474,
+          "returnPct": 0.840747,
+          "maxDrawdownPct": 2.646521,
+          "trades": 36,
+          "wins": 19,
+          "profitFactor": 1.11983,
+          "grossProfit": 78.568932,
+          "grossLoss": 70.161458,
+          "feesPaid": 14.416906,
+          "tradesPerDay": 0.395604,
+          "meanHoldMinutes": 280.0,
+          "eligibleSignals": 45,
+          "signalsSkipped": 9,
+          "reasons": {
+            "stop": 14,
+            "target": 18,
+            "timeout": 4
+          }
+        },
+        "stress": {
+          "endingEquity": 1026.397931,
+          "netPnl": 26.397931,
+          "returnPct": 2.639793,
+          "maxDrawdownPct": 1.916851,
+          "trades": 24,
+          "wins": 16,
+          "profitFactor": 1.779532,
+          "grossProfit": 60.261758,
+          "grossLoss": 33.863827,
+          "feesPaid": 9.65294,
+          "tradesPerDay": 0.263736,
+          "meanHoldMinutes": 298.33,
+          "eligibleSignals": 28,
+          "signalsSkipped": 4,
+          "reasons": {
+            "stop": 8,
+            "target": 14,
+            "timeout": 2
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": 0.467911
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": 0.0005,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 999.440846,
+          "netPnl": -0.559154,
+          "returnPct": -0.055915,
+          "maxDrawdownPct": 2.838613,
+          "trades": 28,
+          "wins": 14,
+          "profitFactor": 0.990466,
+          "grossProfit": 58.090176,
+          "grossLoss": 58.64933,
+          "feesPaid": 11.198924,
+          "tradesPerDay": 0.307692,
+          "meanHoldMinutes": 258.21,
+          "eligibleSignals": 37,
+          "signalsSkipped": 9,
+          "reasons": {
+            "stop": 13,
+            "target": 13,
+            "timeout": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1034.146189,
+          "netPnl": 34.146189,
+          "returnPct": 3.414619,
+          "maxDrawdownPct": 1.141067,
+          "trades": 19,
+          "wins": 14,
+          "profitFactor": 2.721073,
+          "grossProfit": 53.986245,
+          "grossLoss": 19.840056,
+          "feesPaid": 7.66846,
+          "tradesPerDay": 0.208791,
+          "meanHoldMinutes": 277.11,
+          "eligibleSignals": 23,
+          "signalsSkipped": 4,
+          "reasons": {
+            "stop": 5,
+            "timeout": 2,
+            "target": 12
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -9.074993
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": 0.002,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 993.062379,
+          "netPnl": -6.937621,
+          "returnPct": -0.693762,
+          "maxDrawdownPct": 3.103041,
+          "trades": 15,
+          "wins": 7,
+          "profitFactor": 0.810938,
+          "grossProfit": 29.757294,
+          "grossLoss": 36.694915,
+          "feesPaid": 5.986121,
+          "tradesPerDay": 0.164835,
+          "meanHoldMinutes": 254.0,
+          "eligibleSignals": 20,
+          "signalsSkipped": 5,
+          "reasons": {
+            "target": 7,
+            "timeout": 1,
+            "stop": 7
+          }
+        },
+        "stress": {
+          "endingEquity": 1028.21571,
+          "netPnl": 28.21571,
+          "returnPct": 2.821571,
+          "maxDrawdownPct": 1.19608,
+          "trades": 12,
+          "wins": 10,
+          "profitFactor": 3.563165,
+          "grossProfit": 39.223864,
+          "grossLoss": 11.008154,
+          "feesPaid": 4.856564,
+          "tradesPerDay": 0.131868,
+          "meanHoldMinutes": 268.33,
+          "eligibleSignals": 14,
+          "signalsSkipped": 2,
+          "reasons": {
+            "target": 9,
+            "timeout": 1,
+            "stop": 2
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -16.246744
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": 0.004,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 984.0296,
+          "netPnl": -15.9704,
+          "returnPct": -1.59704,
+          "maxDrawdownPct": 2.100545,
+          "trades": 7,
+          "wins": 2,
+          "profitFactor": 0.36312,
+          "grossProfit": 9.105596,
+          "grossLoss": 25.075997,
+          "feesPaid": 2.768006,
+          "tradesPerDay": 0.076923,
+          "meanHoldMinutes": 128.57,
+          "eligibleSignals": 11,
+          "signalsSkipped": 4,
+          "reasons": {
+            "stop": 5,
+            "target": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1003.529624,
+          "netPnl": 3.529624,
+          "returnPct": 0.352962,
+          "maxDrawdownPct": 0.980274,
+          "trades": 5,
+          "wins": 3,
+          "profitFactor": 1.320637,
+          "grossProfit": 14.537777,
+          "grossLoss": 11.008154,
+          "feesPaid": 2.007081,
+          "tradesPerDay": 0.054945,
+          "meanHoldMinutes": 181.0,
+          "eligibleSignals": 7,
+          "signalsSkipped": 2,
+          "reasons": {
+            "stop": 2,
+            "target": 3
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -22.272035
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": 0.006,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 993.5022,
+          "netPnl": -6.4978,
+          "returnPct": -0.64978,
+          "maxDrawdownPct": 0.791268,
+          "trades": 3,
+          "wins": 1,
+          "profitFactor": 0.412735,
+          "grossProfit": 4.566702,
+          "grossLoss": 11.064502,
+          "feesPaid": 1.186983,
+          "tradesPerDay": 0.032967,
+          "meanHoldMinutes": 103.33,
+          "eligibleSignals": 5,
+          "signalsSkipped": 2,
+          "reasons": {
+            "stop": 2,
+            "target": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 999.998676,
+          "netPnl": -0.001324,
+          "returnPct": -0.000132,
+          "maxDrawdownPct": 0.767916,
+          "trades": 2,
+          "wins": 1,
+          "profitFactor": 0.999771,
+          "grossProfit": 5.78318,
+          "grossLoss": 5.784503,
+          "feesPaid": 0.800001,
+          "tradesPerDay": 0.021978,
+          "meanHoldMinutes": 95.0,
+          "eligibleSignals": 3,
+          "signalsSkipped": 1,
+          "reasons": {
+            "stop": 1,
+            "target": 1
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -8.871604
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "linear",
+      "threshold": 0.009,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 999.217677,
+          "netPnl": -0.782323,
+          "returnPct": -0.078232,
+          "maxDrawdownPct": 0.612845,
+          "trades": 2,
+          "wins": 1,
+          "profitFactor": 0.853745,
+          "grossProfit": 4.566702,
+          "grossLoss": 5.349025,
+          "feesPaid": 0.798435,
+          "tradesPerDay": 0.021978,
+          "meanHoldMinutes": 22.5,
+          "eligibleSignals": 3,
+          "signalsSkipped": 1,
+          "reasons": {
+            "stop": 1,
+            "target": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 999.507716,
+          "netPnl": -0.492284,
+          "returnPct": -0.049228,
+          "maxDrawdownPct": 0.963142,
+          "trades": 2,
+          "wins": 1,
+          "profitFactor": 0.921554,
+          "grossProfit": 5.78318,
+          "grossLoss": 6.275464,
+          "feesPaid": 0.799017,
+          "tradesPerDay": 0.021978,
+          "meanHoldMinutes": 107.5,
+          "eligibleSignals": 2,
+          "signalsSkipped": 0,
+          "reasons": {
+            "stop": 1,
+            "target": 1
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -3.671749
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": -0.003,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 937.434083,
+          "netPnl": -62.565917,
+          "returnPct": -6.256592,
+          "maxDrawdownPct": 11.635561,
+          "trades": 295,
+          "wins": 147,
+          "profitFactor": 0.867132,
+          "grossProfit": 408.323301,
+          "grossLoss": 470.889218,
+          "feesPaid": 117.875089,
+          "tradesPerDay": 3.241758,
+          "meanHoldMinutes": 351.92,
+          "eligibleSignals": 670,
+          "signalsSkipped": 375,
+          "reasons": {
+            "timeout": 57,
+            "target": 112,
+            "stop": 126
+          }
+        },
+        "stress": {
+          "endingEquity": 838.502497,
+          "netPnl": -161.497503,
+          "returnPct": -16.14975,
+          "maxDrawdownPct": 20.584466,
+          "trades": 236,
+          "wins": 101,
+          "profitFactor": 0.621947,
+          "grossProfit": 265.684377,
+          "grossLoss": 427.18188,
+          "feesPaid": 94.076735,
+          "tradesPerDay": 2.593407,
+          "meanHoldMinutes": 357.69,
+          "eligibleSignals": 472,
+          "signalsSkipped": 236,
+          "reasons": {
+            "target": 79,
+            "stop": 111,
+            "timeout": 46
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -223.250901
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": -0.001,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 961.002863,
+          "netPnl": -38.997137,
+          "returnPct": -3.899714,
+          "maxDrawdownPct": 7.573924,
+          "trades": 182,
+          "wins": 87,
+          "profitFactor": 0.869283,
+          "grossProfit": 259.334609,
+          "grossLoss": 298.331747,
+          "feesPaid": 72.722141,
+          "tradesPerDay": 2.0,
+          "meanHoldMinutes": 345.99,
+          "eligibleSignals": 373,
+          "signalsSkipped": 191,
+          "reasons": {
+            "timeout": 35,
+            "stop": 79,
+            "target": 68
+          }
+        },
+        "stress": {
+          "endingEquity": 892.257524,
+          "netPnl": -107.742476,
+          "returnPct": -10.774248,
+          "maxDrawdownPct": 14.416594,
+          "trades": 140,
+          "wins": 56,
+          "profitFactor": 0.601766,
+          "grossProfit": 162.807922,
+          "grossLoss": 270.550398,
+          "feesPaid": 55.784307,
+          "tradesPerDay": 1.538462,
+          "meanHoldMinutes": 362.18,
+          "eligibleSignals": 255,
+          "signalsSkipped": 115,
+          "reasons": {
+            "target": 39,
+            "stop": 71,
+            "timeout": 30
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -150.992258
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": 0.0,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 975.449344,
+          "netPnl": -24.550656,
+          "returnPct": -2.455066,
+          "maxDrawdownPct": 7.716977,
+          "trades": 139,
+          "wins": 65,
+          "profitFactor": 0.891713,
+          "grossProfit": 202.168792,
+          "grossLoss": 226.719449,
+          "feesPaid": 55.551023,
+          "tradesPerDay": 1.527473,
+          "meanHoldMinutes": 325.68,
+          "eligibleSignals": 282,
+          "signalsSkipped": 143,
+          "reasons": {
+            "timeout": 23,
+            "stop": 62,
+            "target": 54
+          }
+        },
+        "stress": {
+          "endingEquity": 936.02805,
+          "netPnl": -63.97195,
+          "returnPct": -6.397195,
+          "maxDrawdownPct": 9.383388,
+          "trades": 106,
+          "wins": 42,
+          "profitFactor": 0.683176,
+          "grossProfit": 137.94472,
+          "grossLoss": 201.91667,
+          "feesPaid": 42.271969,
+          "tradesPerDay": 1.164835,
+          "meanHoldMinutes": 349.43,
+          "eligibleSignals": 189,
+          "signalsSkipped": 83,
+          "reasons": {
+            "target": 33,
+            "stop": 54,
+            "timeout": 19
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -92.122114
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": 0.0005,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 966.40889,
+          "netPnl": -33.59111,
+          "returnPct": -3.359111,
+          "maxDrawdownPct": 7.14817,
+          "trades": 127,
+          "wins": 58,
+          "profitFactor": 0.84283,
+          "grossProfit": 180.133084,
+          "grossLoss": 213.724195,
+          "feesPaid": 50.732886,
+          "tradesPerDay": 1.395604,
+          "meanHoldMinutes": 325.91,
+          "eligibleSignals": 253,
+          "signalsSkipped": 126,
+          "reasons": {
+            "timeout": 20,
+            "stop": 59,
+            "target": 48
+          }
+        },
+        "stress": {
+          "endingEquity": 953.70644,
+          "netPnl": -46.29356,
+          "returnPct": -4.629356,
+          "maxDrawdownPct": 7.8424,
+          "trades": 97,
+          "wins": 40,
+          "profitFactor": 0.738268,
+          "grossProfit": 130.580063,
+          "grossLoss": 176.873623,
+          "feesPaid": 38.707383,
+          "tradesPerDay": 1.065934,
+          "meanHoldMinutes": 354.18,
+          "eligibleSignals": 171,
+          "signalsSkipped": 74,
+          "reasons": {
+            "target": 31,
+            "stop": 48,
+            "timeout": 18
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -69.82076
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": 0.002,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 984.794411,
+          "netPnl": -15.205589,
+          "returnPct": -1.520559,
+          "maxDrawdownPct": 5.256391,
+          "trades": 91,
+          "wins": 44,
+          "profitFactor": 0.89901,
+          "grossProfit": 135.360034,
+          "grossLoss": 150.565623,
+          "feesPaid": 36.369673,
+          "tradesPerDay": 1.0,
+          "meanHoldMinutes": 350.16,
+          "eligibleSignals": 169,
+          "signalsSkipped": 78,
+          "reasons": {
+            "timeout": 16,
+            "target": 35,
+            "stop": 40
+          }
+        },
+        "stress": {
+          "endingEquity": 982.17634,
+          "netPnl": -17.82366,
+          "returnPct": -1.782366,
+          "maxDrawdownPct": 4.999373,
+          "trades": 72,
+          "wins": 33,
+          "profitFactor": 0.855304,
+          "grossProfit": 105.356152,
+          "grossLoss": 123.179813,
+          "feesPaid": 28.764396,
+          "tradesPerDay": 0.791209,
+          "meanHoldMinutes": 365.62,
+          "eligibleSignals": 113,
+          "signalsSkipped": 41,
+          "reasons": {
+            "target": 25,
+            "stop": 33,
+            "timeout": 14
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -33.592833
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": 0.004,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1009.143879,
+          "netPnl": 9.143879,
+          "returnPct": 0.914388,
+          "maxDrawdownPct": 4.117054,
+          "trades": 60,
+          "wins": 30,
+          "profitFactor": 1.094939,
+          "grossProfit": 105.457017,
+          "grossLoss": 96.313138,
+          "feesPaid": 24.01842,
+          "tradesPerDay": 0.659341,
+          "meanHoldMinutes": 355.17,
+          "eligibleSignals": 104,
+          "signalsSkipped": 44,
+          "reasons": {
+            "timeout": 11,
+            "stop": 25,
+            "target": 24
+          }
+        },
+        "stress": {
+          "endingEquity": 998.044322,
+          "netPnl": -1.955678,
+          "returnPct": -0.195568,
+          "maxDrawdownPct": 3.319146,
+          "trades": 45,
+          "wins": 22,
+          "profitFactor": 0.974825,
+          "grossProfit": 75.728954,
+          "grossLoss": 77.684632,
+          "feesPaid": 17.996153,
+          "tradesPerDay": 0.494505,
+          "meanHoldMinutes": 353.33,
+          "eligibleSignals": 69,
+          "signalsSkipped": 24,
+          "reasons": {
+            "target": 17,
+            "stop": 19,
+            "timeout": 9
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -14.30684
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": 0.006,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 985.208086,
+          "netPnl": -14.791914,
+          "returnPct": -1.479191,
+          "maxDrawdownPct": 3.762459,
+          "trades": 33,
+          "wins": 14,
+          "profitFactor": 0.78268,
+          "grossProfit": 53.273122,
+          "grossLoss": 68.065035,
+          "feesPaid": 13.17041,
+          "tradesPerDay": 0.362637,
+          "meanHoldMinutes": 283.94,
+          "eligibleSignals": 53,
+          "signalsSkipped": 20,
+          "reasons": {
+            "stop": 17,
+            "target": 12,
+            "timeout": 4
+          }
+        },
+        "stress": {
+          "endingEquity": 989.812757,
+          "netPnl": -10.187243,
+          "returnPct": -1.018724,
+          "maxDrawdownPct": 2.598589,
+          "trades": 25,
+          "wins": 11,
+          "profitFactor": 0.805216,
+          "grossProfit": 42.112946,
+          "grossLoss": 52.300188,
+          "feesPaid": 9.979625,
+          "tradesPerDay": 0.274725,
+          "meanHoldMinutes": 288.4,
+          "eligibleSignals": 36,
+          "signalsSkipped": 11,
+          "reasons": {
+            "stop": 12,
+            "target": 10,
+            "timeout": 3
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -26.079291
+    },
+    {
+      "profile": {
+        "name": "balanced",
+        "targetScale": 5.0,
+        "stopScale": 4.0,
+        "minimumTarget": 0.018,
+        "maximumTarget": 0.045,
+        "minimumStop": 0.015,
+        "maximumStop": 0.04,
+        "holdBars": 144
+      },
+      "model": "tree",
+      "threshold": 0.009,
+      "trainingObservations": 13060,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1012.76178,
+          "netPnl": 12.76178,
+          "returnPct": 1.276178,
+          "maxDrawdownPct": 0.969728,
+          "trades": 16,
+          "wins": 9,
+          "profitFactor": 1.576846,
+          "grossProfit": 34.885138,
+          "grossLoss": 22.123358,
+          "feesPaid": 6.4256,
+          "tradesPerDay": 0.175824,
+          "meanHoldMinutes": 305.31,
+          "eligibleSignals": 27,
+          "signalsSkipped": 11,
+          "reasons": {
+            "stop": 5,
+            "target": 8,
+            "timeout": 3
+          }
+        },
+        "stress": {
+          "endingEquity": 1005.893911,
+          "netPnl": 5.893911,
+          "returnPct": 0.589391,
+          "maxDrawdownPct": 1.077386,
+          "trades": 13,
+          "wins": 7,
+          "profitFactor": 1.280262,
+          "grossProfit": 26.923914,
+          "grossLoss": 21.030003,
+          "feesPaid": 5.211832,
+          "tradesPerDay": 0.142857,
+          "meanHoldMinutes": 282.69,
+          "eligibleSignals": 17,
+          "signalsSkipped": 4,
+          "reasons": {
+            "stop": 4,
+            "target": 7,
+            "timeout": 2
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": 2.661753
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": -0.003,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 953.357374,
+          "netPnl": -46.642626,
+          "returnPct": -4.664263,
+          "maxDrawdownPct": 12.951671,
+          "trades": 202,
+          "wins": 98,
+          "profitFactor": 0.905124,
+          "grossProfit": 444.975606,
+          "grossLoss": 491.618232,
+          "feesPaid": 80.706851,
+          "tradesPerDay": 2.21978,
+          "meanHoldMinutes": 704.23,
+          "eligibleSignals": 759,
+          "signalsSkipped": 557,
+          "reasons": {
+            "target": 78,
+            "stop": 84,
+            "timeout": 40
+          }
+        },
+        "stress": {
+          "endingEquity": 900.936773,
+          "netPnl": -99.063227,
+          "returnPct": -9.906323,
+          "maxDrawdownPct": 14.296553,
+          "trades": 172,
+          "wins": 76,
+          "profitFactor": 0.774653,
+          "grossProfit": 340.539031,
+          "grossLoss": 439.602258,
+          "feesPaid": 68.601752,
+          "tradesPerDay": 1.89011,
+          "meanHoldMinutes": 715.17,
+          "eligibleSignals": 550,
+          "signalsSkipped": 378,
+          "reasons": {
+            "target": 63,
+            "timeout": 35,
+            "stop": 74
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -141.952886
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": -0.001,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1024.643495,
+          "netPnl": 24.643495,
+          "returnPct": 2.46435,
+          "maxDrawdownPct": 6.93865,
+          "trades": 118,
+          "wins": 62,
+          "profitFactor": 1.088052,
+          "grossProfit": 304.517444,
+          "grossLoss": 279.873949,
+          "feesPaid": 47.249575,
+          "tradesPerDay": 1.296703,
+          "meanHoldMinutes": 739.66,
+          "eligibleSignals": 393,
+          "signalsSkipped": 275,
+          "reasons": {
+            "timeout": 28,
+            "target": 46,
+            "stop": 44
+          }
+        },
+        "stress": {
+          "endingEquity": 986.249332,
+          "netPnl": -13.750668,
+          "returnPct": -1.375067,
+          "maxDrawdownPct": 7.51579,
+          "trades": 98,
+          "wins": 46,
+          "profitFactor": 0.942193,
+          "grossProfit": 224.120188,
+          "grossLoss": 237.870857,
+          "feesPaid": 39.1726,
+          "tradesPerDay": 1.076923,
+          "meanHoldMinutes": 752.45,
+          "eligibleSignals": 280,
+          "signalsSkipped": 182,
+          "reasons": {
+            "timeout": 21,
+            "target": 39,
+            "stop": 38
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -36.298038
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.0,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1013.529183,
+          "netPnl": 13.529183,
+          "returnPct": 1.352918,
+          "maxDrawdownPct": 7.134033,
+          "trades": 90,
+          "wins": 49,
+          "profitFactor": 1.062291,
+          "grossProfit": 230.723736,
+          "grossLoss": 217.194553,
+          "feesPaid": 36.027257,
+          "tradesPerDay": 0.989011,
+          "meanHoldMinutes": 746.11,
+          "eligibleSignals": 282,
+          "signalsSkipped": 192,
+          "reasons": {
+            "target": 33,
+            "stop": 33,
+            "timeout": 24
+          }
+        },
+        "stress": {
+          "endingEquity": 1002.06754,
+          "netPnl": 2.06754,
+          "returnPct": 0.206754,
+          "maxDrawdownPct": 7.00419,
+          "trades": 76,
+          "wins": 38,
+          "profitFactor": 1.011629,
+          "grossProfit": 179.861105,
+          "grossLoss": 177.793564,
+          "feesPaid": 30.404265,
+          "tradesPerDay": 0.835165,
+          "meanHoldMinutes": 768.03,
+          "eligibleSignals": 196,
+          "signalsSkipped": 120,
+          "reasons": {
+            "target": 30,
+            "stop": 28,
+            "timeout": 18
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -19.334559
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.0005,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1024.693646,
+          "netPnl": 24.693646,
+          "returnPct": 2.469365,
+          "maxDrawdownPct": 6.566224,
+          "trades": 84,
+          "wins": 48,
+          "profitFactor": 1.124456,
+          "grossProfit": 223.106694,
+          "grossLoss": 198.413048,
+          "feesPaid": 33.649621,
+          "tradesPerDay": 0.923077,
+          "meanHoldMinutes": 735.89,
+          "eligibleSignals": 240,
+          "signalsSkipped": 156,
+          "reasons": {
+            "target": 32,
+            "stop": 30,
+            "timeout": 22
+          }
+        },
+        "stress": {
+          "endingEquity": 1012.675424,
+          "netPnl": 12.675424,
+          "returnPct": 1.267542,
+          "maxDrawdownPct": 6.077678,
+          "trades": 68,
+          "wins": 36,
+          "profitFactor": 1.081396,
+          "grossProfit": 168.400445,
+          "grossLoss": 155.725021,
+          "feesPaid": 27.22551,
+          "tradesPerDay": 0.747253,
+          "meanHoldMinutes": 733.9,
+          "eligibleSignals": 167,
+          "signalsSkipped": 99,
+          "reasons": {
+            "target": 28,
+            "stop": 24,
+            "timeout": 16
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -7.023248
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.002,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1004.097728,
+          "netPnl": 4.097728,
+          "returnPct": 0.409773,
+          "maxDrawdownPct": 5.712601,
+          "trades": 65,
+          "wins": 35,
+          "profitFactor": 1.025689,
+          "grossProfit": 163.60779,
+          "grossLoss": 159.510062,
+          "feesPaid": 26.008316,
+          "tradesPerDay": 0.714286,
+          "meanHoldMinutes": 768.62,
+          "eligibleSignals": 136,
+          "signalsSkipped": 71,
+          "reasons": {
+            "target": 23,
+            "stop": 23,
+            "timeout": 19
+          }
+        },
+        "stress": {
+          "endingEquity": 1022.27248,
+          "netPnl": 22.27248,
+          "returnPct": 2.227248,
+          "maxDrawdownPct": 3.806646,
+          "trades": 49,
+          "wins": 27,
+          "profitFactor": 1.215023,
+          "grossProfit": 125.854233,
+          "grossLoss": 103.581753,
+          "feesPaid": 19.644713,
+          "tradesPerDay": 0.538462,
+          "meanHoldMinutes": 701.33,
+          "eligibleSignals": 93,
+          "signalsSkipped": 44,
+          "reasons": {
+            "target": 23,
+            "stop": 16,
+            "timeout": 10
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -13.040075
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.004,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1038.601889,
+          "netPnl": 38.601889,
+          "returnPct": 3.860189,
+          "maxDrawdownPct": 3.289202,
+          "trades": 36,
+          "wins": 20,
+          "profitFactor": 1.529791,
+          "grossProfit": 111.464384,
+          "grossLoss": 72.862495,
+          "feesPaid": 14.477416,
+          "tradesPerDay": 0.395604,
+          "meanHoldMinutes": 778.06,
+          "eligibleSignals": 58,
+          "signalsSkipped": 22,
+          "reasons": {
+            "target": 18,
+            "stop": 9,
+            "timeout": 9
+          }
+        },
+        "stress": {
+          "endingEquity": 1025.262212,
+          "netPnl": 25.262212,
+          "returnPct": 2.526221,
+          "maxDrawdownPct": 2.379747,
+          "trades": 27,
+          "wins": 15,
+          "profitFactor": 1.51225,
+          "grossProfit": 74.578393,
+          "grossLoss": 49.316181,
+          "feesPaid": 10.850669,
+          "tradesPerDay": 0.296703,
+          "meanHoldMinutes": 710.37,
+          "eligibleSignals": 45,
+          "signalsSkipped": 18,
+          "reasons": {
+            "target": 14,
+            "timeout": 7,
+            "stop": 6
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": 15.394606
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.006,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1033.114113,
+          "netPnl": 33.114113,
+          "returnPct": 3.311411,
+          "maxDrawdownPct": 2.530429,
+          "trades": 21,
+          "wins": 12,
+          "profitFactor": 1.8484,
+          "grossProfit": 72.145353,
+          "grossLoss": 39.03124,
+          "feesPaid": 8.466395,
+          "tradesPerDay": 0.230769,
+          "meanHoldMinutes": 819.76,
+          "eligibleSignals": 24,
+          "signalsSkipped": 3,
+          "reasons": {
+            "target": 12,
+            "stop": 4,
+            "timeout": 5
+          }
+        },
+        "stress": {
+          "endingEquity": 1032.270909,
+          "netPnl": 32.270909,
+          "returnPct": 3.227091,
+          "maxDrawdownPct": 1.391845,
+          "trades": 16,
+          "wins": 10,
+          "profitFactor": 2.648288,
+          "grossProfit": 51.849346,
+          "grossLoss": 19.578436,
+          "feesPaid": 6.464697,
+          "tradesPerDay": 0.175824,
+          "meanHoldMinutes": 727.81,
+          "eligibleSignals": 18,
+          "signalsSkipped": 2,
+          "reasons": {
+            "target": 10,
+            "timeout": 4,
+            "stop": 2
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": 24.679622
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.009,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1004.866072,
+          "netPnl": 4.866072,
+          "returnPct": 0.486607,
+          "maxDrawdownPct": 1.245008,
+          "trades": 3,
+          "wins": 2,
+          "profitFactor": 1.639028,
+          "grossProfit": 12.480873,
+          "grossLoss": 7.614801,
+          "feesPaid": 1.209756,
+          "tradesPerDay": 0.032967,
+          "meanHoldMinutes": 798.33,
+          "eligibleSignals": 4,
+          "signalsSkipped": 1,
+          "reasons": {
+            "target": 2,
+            "stop": 1
+          }
+        },
+        "stress": {
+          "endingEquity": 1002.75794,
+          "netPnl": 2.75794,
+          "returnPct": 0.275794,
+          "maxDrawdownPct": 0.85665,
+          "trades": 3,
+          "wins": 2,
+          "profitFactor": 1.486467,
+          "grossProfit": 8.427263,
+          "grossLoss": 5.669323,
+          "feesPaid": 1.205532,
+          "tradesPerDay": 0.032967,
+          "meanHoldMinutes": 596.67,
+          "eligibleSignals": 3,
+          "signalsSkipped": 0,
+          "reasons": {
+            "target": 2,
+            "stop": 1
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -0.977084
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": -0.003,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 892.298786,
+          "netPnl": -107.701214,
+          "returnPct": -10.770121,
+          "maxDrawdownPct": 19.224146,
+          "trades": 318,
+          "wins": 150,
+          "profitFactor": 0.838131,
+          "grossProfit": 557.658842,
+          "grossLoss": 665.360056,
+          "feesPaid": 126.984675,
+          "tradesPerDay": 3.494505,
+          "meanHoldMinutes": 731.84,
+          "eligibleSignals": 1090,
+          "signalsSkipped": 772,
+          "reasons": {
+            "timeout": 71,
+            "target": 111,
+            "stop": 136
+          }
+        },
+        "stress": {
+          "endingEquity": 853.994841,
+          "netPnl": -146.005159,
+          "returnPct": -14.600516,
+          "maxDrawdownPct": 19.594363,
+          "trades": 271,
+          "wins": 123,
+          "profitFactor": 0.74883,
+          "grossProfit": 435.295939,
+          "grossLoss": 581.301098,
+          "feesPaid": 108.107838,
+          "tradesPerDay": 2.978022,
+          "meanHoldMinutes": 787.14,
+          "eligibleSignals": 761,
+          "signalsSkipped": 490,
+          "reasons": {
+            "timeout": 69,
+            "target": 92,
+            "stop": 110
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -204.788248
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": -0.001,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 959.91296,
+          "netPnl": -40.08704,
+          "returnPct": -4.008704,
+          "maxDrawdownPct": 13.678075,
+          "trades": 232,
+          "wins": 117,
+          "profitFactor": 0.918673,
+          "grossProfit": 452.826434,
+          "grossLoss": 492.913474,
+          "feesPaid": 92.720036,
+          "tradesPerDay": 2.549451,
+          "meanHoldMinutes": 740.65,
+          "eligibleSignals": 717,
+          "signalsSkipped": 485,
+          "reasons": {
+            "timeout": 58,
+            "target": 86,
+            "stop": 88
+          }
+        },
+        "stress": {
+          "endingEquity": 946.295995,
+          "netPnl": -53.704005,
+          "returnPct": -5.3704,
+          "maxDrawdownPct": 12.999247,
+          "trades": 193,
+          "wins": 93,
+          "profitFactor": 0.870224,
+          "grossProfit": 360.116321,
+          "grossLoss": 413.820326,
+          "feesPaid": 77.092686,
+          "tradesPerDay": 2.120879,
+          "meanHoldMinutes": 791.99,
+          "eligibleSignals": 485,
+          "signalsSkipped": 292,
+          "reasons": {
+            "timeout": 56,
+            "target": 68,
+            "stop": 69
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -94.73823
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.0,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1009.642805,
+          "netPnl": 9.642805,
+          "returnPct": 0.96428,
+          "maxDrawdownPct": 10.068255,
+          "trades": 194,
+          "wins": 102,
+          "profitFactor": 1.023964,
+          "grossProfit": 412.03499,
+          "grossLoss": 402.392185,
+          "feesPaid": 77.619635,
+          "tradesPerDay": 2.131868,
+          "meanHoldMinutes": 744.85,
+          "eligibleSignals": 585,
+          "signalsSkipped": 391,
+          "reasons": {
+            "timeout": 50,
+            "stop": 69,
+            "target": 75
+          }
+        },
+        "stress": {
+          "endingEquity": 992.317228,
+          "netPnl": -7.682772,
+          "returnPct": -0.768277,
+          "maxDrawdownPct": 8.604476,
+          "trades": 160,
+          "wins": 81,
+          "profitFactor": 0.976944,
+          "grossProfit": 325.53632,
+          "grossLoss": 333.219092,
+          "feesPaid": 63.98486,
+          "tradesPerDay": 1.758242,
+          "meanHoldMinutes": 791.41,
+          "eligibleSignals": 393,
+          "signalsSkipped": 233,
+          "reasons": {
+            "timeout": 49,
+            "stop": 54,
+            "target": 57
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -37.887537
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.0005,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1007.050206,
+          "netPnl": 7.050206,
+          "returnPct": 0.705021,
+          "maxDrawdownPct": 11.898278,
+          "trades": 172,
+          "wins": 90,
+          "profitFactor": 1.01956,
+          "grossProfit": 367.481058,
+          "grossLoss": 360.430852,
+          "feesPaid": 68.814404,
+          "tradesPerDay": 1.89011,
+          "meanHoldMinutes": 743.81,
+          "eligibleSignals": 529,
+          "signalsSkipped": 357,
+          "reasons": {
+            "timeout": 44,
+            "stop": 63,
+            "target": 65
+          }
+        },
+        "stress": {
+          "endingEquity": 986.258775,
+          "netPnl": -13.741225,
+          "returnPct": -1.374123,
+          "maxDrawdownPct": 10.11751,
+          "trades": 140,
+          "wins": 70,
+          "profitFactor": 0.953577,
+          "grossProfit": 282.258527,
+          "grossLoss": 295.999752,
+          "feesPaid": 55.972686,
+          "tradesPerDay": 1.538462,
+          "meanHoldMinutes": 800.68,
+          "eligibleSignals": 347,
+          "signalsSkipped": 207,
+          "reasons": {
+            "timeout": 43,
+            "stop": 49,
+            "target": 48
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -49.436059
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.002,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1077.386064,
+          "netPnl": 77.386064,
+          "returnPct": 7.738606,
+          "maxDrawdownPct": 6.816294,
+          "trades": 133,
+          "wins": 80,
+          "profitFactor": 1.311893,
+          "grossProfit": 325.503722,
+          "grossLoss": 248.117658,
+          "feesPaid": 53.355295,
+          "tradesPerDay": 1.461538,
+          "meanHoldMinutes": 765.23,
+          "eligibleSignals": 399,
+          "signalsSkipped": 266,
+          "reasons": {
+            "stop": 41,
+            "target": 54,
+            "timeout": 38
+          }
+        },
+        "stress": {
+          "endingEquity": 1021.778319,
+          "netPnl": 21.778319,
+          "returnPct": 2.177832,
+          "maxDrawdownPct": 8.639417,
+          "trades": 105,
+          "wins": 57,
+          "profitFactor": 1.10322,
+          "grossProfit": 232.767709,
+          "grossLoss": 210.989391,
+          "feesPaid": 42.043812,
+          "tradesPerDay": 1.153846,
+          "meanHoldMinutes": 824.76,
+          "eligibleSignals": 251,
+          "signalsSkipped": 146,
+          "reasons": {
+            "stop": 33,
+            "timeout": 35,
+            "target": 37
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -4.139932
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.004,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1088.888171,
+          "netPnl": 88.888171,
+          "returnPct": 8.888817,
+          "maxDrawdownPct": 4.535246,
+          "trades": 98,
+          "wins": 61,
+          "profitFactor": 1.512718,
+          "grossProfit": 262.254602,
+          "grossLoss": 173.366431,
+          "feesPaid": 39.378289,
+          "tradesPerDay": 1.076923,
+          "meanHoldMinutes": 774.13,
+          "eligibleSignals": 281,
+          "signalsSkipped": 183,
+          "reasons": {
+            "stop": 27,
+            "target": 45,
+            "timeout": 26
+          }
+        },
+        "stress": {
+          "endingEquity": 1036.534684,
+          "netPnl": 36.534684,
+          "returnPct": 3.653468,
+          "maxDrawdownPct": 6.617343,
+          "trades": 81,
+          "wins": 45,
+          "profitFactor": 1.225866,
+          "grossProfit": 198.28867,
+          "grossLoss": 161.753987,
+          "feesPaid": 32.473345,
+          "tradesPerDay": 0.89011,
+          "meanHoldMinutes": 807.78,
+          "eligibleSignals": 170,
+          "signalsSkipped": 89,
+          "reasons": {
+            "stop": 24,
+            "target": 31,
+            "timeout": 26
+          }
+        }
+      },
+      "calibrationQualified": true,
+      "score": 16.682655
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.006,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1092.561784,
+          "netPnl": 92.561784,
+          "returnPct": 9.256178,
+          "maxDrawdownPct": 4.379278,
+          "trades": 76,
+          "wins": 50,
+          "profitFactor": 1.79038,
+          "grossProfit": 209.672221,
+          "grossLoss": 117.110437,
+          "feesPaid": 30.585616,
+          "tradesPerDay": 0.835165,
+          "meanHoldMinutes": 827.11,
+          "eligibleSignals": 194,
+          "signalsSkipped": 118,
+          "reasons": {
+            "stop": 18,
+            "target": 32,
+            "timeout": 26
+          }
+        },
+        "stress": {
+          "endingEquity": 1042.820268,
+          "netPnl": 42.820268,
+          "returnPct": 4.282027,
+          "maxDrawdownPct": 5.188615,
+          "trades": 61,
+          "wins": 35,
+          "profitFactor": 1.385794,
+          "grossProfit": 153.812933,
+          "grossLoss": 110.992665,
+          "feesPaid": 24.48591,
+          "tradesPerDay": 0.67033,
+          "meanHoldMinutes": 839.92,
+          "eligibleSignals": 115,
+          "signalsSkipped": 54,
+          "reasons": {
+            "stop": 16,
+            "target": 24,
+            "timeout": 21
+          }
+        }
+      },
+      "calibrationQualified": true,
+      "score": 27.254423,
+      "validation": {
+        "normal": {
+          "endingEquity": 937.096001,
+          "netPnl": -62.903999,
+          "returnPct": -6.2904,
+          "maxDrawdownPct": 9.571186,
+          "trades": 133,
+          "wins": 66,
+          "profitFactor": 0.805319,
+          "grossProfit": 260.20843,
+          "grossLoss": 323.11243,
+          "feesPaid": 53.074153,
+          "tradesPerDay": 0.722826,
+          "meanHoldMinutes": 834.29,
+          "eligibleSignals": 429,
+          "signalsSkipped": 296,
+          "reasons": {
+            "target": 46,
+            "timeout": 38,
+            "stop": 49
+          }
+        },
+        "stress": {
+          "endingEquity": 903.377612,
+          "netPnl": -96.622388,
+          "returnPct": -9.662239,
+          "maxDrawdownPct": 13.567099,
+          "trades": 106,
+          "wins": 44,
+          "profitFactor": 0.640538,
+          "grossProfit": 172.174913,
+          "grossLoss": 268.797301,
+          "feesPaid": 42.206538,
+          "tradesPerDay": 0.576087,
+          "meanHoldMinutes": 880.38,
+          "eligibleSignals": 262,
+          "signalsSkipped": 156,
+          "reasons": {
+            "target": 32,
+            "stop": 42,
+            "timeout": 32
+          }
+        }
+      },
+      "retrospective": {
+        "normal": {
+          "endingEquity": 788.003584,
+          "netPnl": -211.996416,
+          "returnPct": -21.199642,
+          "maxDrawdownPct": 26.005955,
+          "trades": 271,
+          "wins": 121,
+          "profitFactor": 0.686639,
+          "grossProfit": 464.527813,
+          "grossLoss": 676.524228,
+          "feesPaid": 107.975591,
+          "tradesPerDay": 0.748619,
+          "meanHoldMinutes": 791.07,
+          "eligibleSignals": 1461,
+          "signalsSkipped": 1190,
+          "reasons": {
+            "timeout": 84,
+            "stop": 104,
+            "target": 83
+          }
+        },
+        "stress": {
+          "endingEquity": 738.618877,
+          "netPnl": -261.381123,
+          "returnPct": -26.138112,
+          "maxDrawdownPct": 31.480486,
+          "trades": 248,
+          "wins": 111,
+          "profitFactor": 0.620963,
+          "grossProfit": 428.211113,
+          "grossLoss": 689.592236,
+          "feesPaid": 98.676587,
+          "tradesPerDay": 0.685083,
+          "meanHoldMinutes": 756.63,
+          "eligibleSignals": 1085,
+          "signalsSkipped": 837,
+          "reasons": {
+            "timeout": 70,
+            "stop": 102,
+            "target": 76
+          }
+        }
+      }
+    },
+    {
+      "profile": {
+        "name": "patient",
+        "targetScale": 7.0,
+        "stopScale": 6.0,
+        "minimumTarget": 0.025,
+        "maximumTarget": 0.065,
+        "minimumStop": 0.022,
+        "maximumStop": 0.06,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.009,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1060.444536,
+          "netPnl": 60.444536,
+          "returnPct": 6.044454,
+          "maxDrawdownPct": 4.454571,
+          "trades": 52,
+          "wins": 34,
+          "profitFactor": 1.720445,
+          "grossProfit": 144.343394,
+          "grossLoss": 83.898858,
+          "feesPaid": 20.921215,
+          "tradesPerDay": 0.571429,
+          "meanHoldMinutes": 853.17,
+          "eligibleSignals": 108,
+          "signalsSkipped": 56,
+          "reasons": {
+            "target": 21,
+            "stop": 13,
+            "timeout": 18
+          }
+        },
+        "stress": {
+          "endingEquity": 1027.481307,
+          "netPnl": 27.481307,
+          "returnPct": 2.748131,
+          "maxDrawdownPct": 4.7649,
+          "trades": 38,
+          "wins": 22,
+          "profitFactor": 1.38573,
+          "grossProfit": 98.726204,
+          "grossLoss": 71.244897,
+          "feesPaid": 15.255134,
+          "tradesPerDay": 0.417582,
+          "meanHoldMinutes": 792.24,
+          "eligibleSignals": 56,
+          "signalsSkipped": 18,
+          "reasons": {
+            "target": 14,
+            "stop": 11,
+            "timeout": 13
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": 13.186607
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": -0.003,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 907.870289,
+          "netPnl": -92.129711,
+          "returnPct": -9.212971,
+          "maxDrawdownPct": 15.709041,
+          "trades": 209,
+          "wins": 109,
+          "profitFactor": 0.824317,
+          "grossProfit": 432.27859,
+          "grossLoss": 524.408301,
+          "feesPaid": 83.415706,
+          "tradesPerDay": 2.296703,
+          "meanHoldMinutes": 792.34,
+          "eligibleSignals": 826,
+          "signalsSkipped": 617,
+          "reasons": {
+            "target": 94,
+            "timeout": 61,
+            "stop": 54
+          }
+        },
+        "stress": {
+          "endingEquity": 861.523575,
+          "netPnl": -138.476425,
+          "returnPct": -13.847642,
+          "maxDrawdownPct": 18.107423,
+          "trades": 176,
+          "wins": 88,
+          "profitFactor": 0.707266,
+          "grossProfit": 334.568476,
+          "grossLoss": 473.0449,
+          "feesPaid": 70.122774,
+          "tradesPerDay": 1.934066,
+          "meanHoldMinutes": 796.79,
+          "eligibleSignals": 590,
+          "signalsSkipped": 414,
+          "reasons": {
+            "target": 77,
+            "timeout": 50,
+            "stop": 49
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -192.798694
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": -0.001,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 999.162856,
+          "netPnl": -0.837144,
+          "returnPct": -0.083714,
+          "maxDrawdownPct": 6.94308,
+          "trades": 125,
+          "wins": 71,
+          "profitFactor": 0.997078,
+          "grossProfit": 285.650933,
+          "grossLoss": 286.488077,
+          "feesPaid": 49.998522,
+          "tradesPerDay": 1.373626,
+          "meanHoldMinutes": 896.88,
+          "eligibleSignals": 482,
+          "signalsSkipped": 357,
+          "reasons": {
+            "timeout": 47,
+            "target": 56,
+            "stop": 22
+          }
+        },
+        "stress": {
+          "endingEquity": 1000.815372,
+          "netPnl": 0.815372,
+          "returnPct": 0.081537,
+          "maxDrawdownPct": 7.95403,
+          "trades": 113,
+          "wins": 64,
+          "profitFactor": 1.003163,
+          "grossProfit": 258.561699,
+          "grossLoss": 257.746327,
+          "feesPaid": 45.201815,
+          "tradesPerDay": 1.241758,
+          "meanHoldMinutes": 854.65,
+          "eligibleSignals": 339,
+          "signalsSkipped": 226,
+          "reasons": {
+            "target": 55,
+            "stop": 21,
+            "timeout": 37
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -24.699234
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.0,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1020.101932,
+          "netPnl": 20.101932,
+          "returnPct": 2.010193,
+          "maxDrawdownPct": 5.886114,
+          "trades": 111,
+          "wins": 67,
+          "profitFactor": 1.077798,
+          "grossProfit": 278.48943,
+          "grossLoss": 258.387498,
+          "feesPaid": 44.440462,
+          "tradesPerDay": 1.21978,
+          "meanHoldMinutes": 864.1,
+          "eligibleSignals": 375,
+          "signalsSkipped": 264,
+          "reasons": {
+            "target": 56,
+            "stop": 19,
+            "timeout": 36
+          }
+        },
+        "stress": {
+          "endingEquity": 1006.952999,
+          "netPnl": 6.952999,
+          "returnPct": 0.6953,
+          "maxDrawdownPct": 7.250294,
+          "trades": 99,
+          "wins": 57,
+          "profitFactor": 1.029451,
+          "grossProfit": 243.036127,
+          "grossLoss": 236.083129,
+          "feesPaid": 39.614092,
+          "tradesPerDay": 1.087912,
+          "meanHoldMinutes": 806.21,
+          "eligibleSignals": 266,
+          "signalsSkipped": 167,
+          "reasons": {
+            "target": 52,
+            "stop": 20,
+            "timeout": 27
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -14.797883
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.0005,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1013.771652,
+          "netPnl": 13.771652,
+          "returnPct": 1.377165,
+          "maxDrawdownPct": 6.602912,
+          "trades": 93,
+          "wins": 58,
+          "profitFactor": 1.061799,
+          "grossProfit": 236.616032,
+          "grossLoss": 222.844379,
+          "feesPaid": 37.227747,
+          "tradesPerDay": 1.021978,
+          "meanHoldMinutes": 858.39,
+          "eligibleSignals": 330,
+          "signalsSkipped": 237,
+          "reasons": {
+            "target": 46,
+            "stop": 17,
+            "timeout": 30
+          }
+        },
+        "stress": {
+          "endingEquity": 1008.243762,
+          "netPnl": 8.243762,
+          "returnPct": 0.824376,
+          "maxDrawdownPct": 8.103907,
+          "trades": 81,
+          "wins": 47,
+          "profitFactor": 1.043128,
+          "grossProfit": 199.390152,
+          "grossLoss": 191.14639,
+          "feesPaid": 32.41665,
+          "tradesPerDay": 0.89011,
+          "meanHoldMinutes": 835.12,
+          "eligibleSignals": 232,
+          "signalsSkipped": 151,
+          "reasons": {
+            "target": 42,
+            "stop": 16,
+            "timeout": 23
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -16.067959
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.002,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1010.012027,
+          "netPnl": 10.012027,
+          "returnPct": 1.001203,
+          "maxDrawdownPct": 5.656206,
+          "trades": 73,
+          "wins": 46,
+          "profitFactor": 1.056914,
+          "grossProfit": 185.928015,
+          "grossLoss": 175.915988,
+          "feesPaid": 29.220181,
+          "tradesPerDay": 0.802198,
+          "meanHoldMinutes": 864.52,
+          "eligibleSignals": 217,
+          "signalsSkipped": 144,
+          "reasons": {
+            "target": 34,
+            "stop": 14,
+            "timeout": 25
+          }
+        },
+        "stress": {
+          "endingEquity": 999.522163,
+          "netPnl": -0.477837,
+          "returnPct": -0.047784,
+          "maxDrawdownPct": 7.923043,
+          "trades": 64,
+          "wins": 37,
+          "profitFactor": 0.997198,
+          "grossProfit": 170.057273,
+          "grossLoss": 170.53511,
+          "feesPaid": 25.599145,
+          "tradesPerDay": 0.703297,
+          "meanHoldMinutes": 823.52,
+          "eligibleSignals": 154,
+          "signalsSkipped": 90,
+          "reasons": {
+            "target": 33,
+            "stop": 14,
+            "timeout": 17
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -24.246966
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.004,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1033.348195,
+          "netPnl": 33.348195,
+          "returnPct": 3.334819,
+          "maxDrawdownPct": 3.667738,
+          "trades": 53,
+          "wins": 34,
+          "profitFactor": 1.271886,
+          "grossProfit": 156.003423,
+          "grossLoss": 122.655228,
+          "feesPaid": 21.266915,
+          "tradesPerDay": 0.582418,
+          "meanHoldMinutes": 862.83,
+          "eligibleSignals": 99,
+          "signalsSkipped": 46,
+          "reasons": {
+            "target": 29,
+            "timeout": 15,
+            "stop": 9
+          }
+        },
+        "stress": {
+          "endingEquity": 1003.964792,
+          "netPnl": 3.964792,
+          "returnPct": 0.396479,
+          "maxDrawdownPct": 4.812121,
+          "trades": 43,
+          "wins": 25,
+          "profitFactor": 1.036063,
+          "grossProfit": 113.905523,
+          "grossLoss": 109.940732,
+          "feesPaid": 17.208014,
+          "tradesPerDay": 0.472527,
+          "meanHoldMinutes": 795.7,
+          "eligibleSignals": 72,
+          "signalsSkipped": 29,
+          "reasons": {
+            "target": 22,
+            "timeout": 12,
+            "stop": 9
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -10.471571
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.006,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1018.326874,
+          "netPnl": 18.326874,
+          "returnPct": 1.832687,
+          "maxDrawdownPct": 3.511353,
+          "trades": 35,
+          "wins": 22,
+          "profitFactor": 1.236911,
+          "grossProfit": 95.684396,
+          "grossLoss": 77.357522,
+          "feesPaid": 14.036783,
+          "tradesPerDay": 0.384615,
+          "meanHoldMinutes": 894.29,
+          "eligibleSignals": 46,
+          "signalsSkipped": 11,
+          "reasons": {
+            "target": 18,
+            "timeout": 12,
+            "stop": 5
+          }
+        },
+        "stress": {
+          "endingEquity": 998.59442,
+          "netPnl": -1.40558,
+          "returnPct": -0.140558,
+          "maxDrawdownPct": 3.394679,
+          "trades": 26,
+          "wins": 14,
+          "profitFactor": 0.976091,
+          "grossProfit": 57.384054,
+          "grossLoss": 58.789633,
+          "feesPaid": 10.397225,
+          "tradesPerDay": 0.285714,
+          "meanHoldMinutes": 813.08,
+          "eligibleSignals": 33,
+          "signalsSkipped": 7,
+          "reasons": {
+            "target": 13,
+            "timeout": 8,
+            "stop": 5
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -11.939639
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "linear",
+      "threshold": 0.009,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1006.931612,
+          "netPnl": 6.931612,
+          "returnPct": 0.693161,
+          "maxDrawdownPct": 1.696056,
+          "trades": 16,
+          "wins": 9,
+          "profitFactor": 1.189188,
+          "grossProfit": 43.570433,
+          "grossLoss": 36.638821,
+          "feesPaid": 6.413917,
+          "tradesPerDay": 0.175824,
+          "meanHoldMinutes": 901.25,
+          "eligibleSignals": 18,
+          "signalsSkipped": 2,
+          "reasons": {
+            "timeout": 6,
+            "target": 8,
+            "stop": 2
+          }
+        },
+        "stress": {
+          "endingEquity": 1002.378449,
+          "netPnl": 2.378449,
+          "returnPct": 0.237845,
+          "maxDrawdownPct": 1.734991,
+          "trades": 13,
+          "wins": 7,
+          "profitFactor": 1.090158,
+          "grossProfit": 28.759344,
+          "grossLoss": 26.380895,
+          "feesPaid": 5.204787,
+          "tradesPerDay": 0.142857,
+          "meanHoldMinutes": 894.62,
+          "eligibleSignals": 14,
+          "signalsSkipped": 1,
+          "reasons": {
+            "timeout": 5,
+            "target": 6,
+            "stop": 2
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -2.826524
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": -0.003,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 901.726175,
+          "netPnl": -98.273825,
+          "returnPct": -9.827382,
+          "maxDrawdownPct": 19.694214,
+          "trades": 321,
+          "wins": 177,
+          "profitFactor": 0.85517,
+          "grossProfit": 580.272645,
+          "grossLoss": 678.54647,
+          "feesPaid": 128.203572,
+          "tradesPerDay": 3.527473,
+          "meanHoldMinutes": 805.59,
+          "eligibleSignals": 1338,
+          "signalsSkipped": 1017,
+          "reasons": {
+            "timeout": 86,
+            "target": 153,
+            "stop": 82
+          }
+        },
+        "stress": {
+          "endingEquity": 826.963105,
+          "netPnl": -173.036895,
+          "returnPct": -17.303689,
+          "maxDrawdownPct": 21.999256,
+          "trades": 289,
+          "wins": 153,
+          "profitFactor": 0.724725,
+          "grossProfit": 455.560085,
+          "grossLoss": 628.596979,
+          "feesPaid": 115.253695,
+          "tradesPerDay": 3.175824,
+          "meanHoldMinutes": 842.92,
+          "eligibleSignals": 966,
+          "signalsSkipped": 677,
+          "reasons": {
+            "target": 129,
+            "stop": 73,
+            "timeout": 87
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -239.034663
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": -0.001,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 937.704546,
+          "netPnl": -62.295454,
+          "returnPct": -6.229545,
+          "maxDrawdownPct": 16.453382,
+          "trades": 243,
+          "wins": 134,
+          "profitFactor": 0.880608,
+          "grossProfit": 459.477629,
+          "grossLoss": 521.773083,
+          "feesPaid": 97.075548,
+          "tradesPerDay": 2.67033,
+          "meanHoldMinutes": 803.11,
+          "eligibleSignals": 873,
+          "signalsSkipped": 630,
+          "reasons": {
+            "timeout": 70,
+            "target": 113,
+            "stop": 60
+          }
+        },
+        "stress": {
+          "endingEquity": 932.418209,
+          "netPnl": -67.581791,
+          "returnPct": -6.758179,
+          "maxDrawdownPct": 11.407929,
+          "trades": 209,
+          "wins": 112,
+          "profitFactor": 0.843196,
+          "grossProfit": 363.41395,
+          "grossLoss": 430.995741,
+          "feesPaid": 83.4649,
+          "tradesPerDay": 2.296703,
+          "meanHoldMinutes": 872.49,
+          "eligibleSignals": 610,
+          "signalsSkipped": 401,
+          "reasons": {
+            "target": 93,
+            "stop": 47,
+            "timeout": 69
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -116.941937
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.0,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1003.143125,
+          "netPnl": 3.143125,
+          "returnPct": 0.314313,
+          "maxDrawdownPct": 11.941454,
+          "trades": 213,
+          "wins": 125,
+          "profitFactor": 1.007298,
+          "grossProfit": 433.818542,
+          "grossLoss": 430.675417,
+          "feesPaid": 85.20664,
+          "tradesPerDay": 2.340659,
+          "meanHoldMinutes": 801.76,
+          "eligibleSignals": 711,
+          "signalsSkipped": 498,
+          "reasons": {
+            "timeout": 61,
+            "target": 104,
+            "stop": 48
+          }
+        },
+        "stress": {
+          "endingEquity": 986.14046,
+          "netPnl": -13.85954,
+          "returnPct": -1.385954,
+          "maxDrawdownPct": 7.805499,
+          "trades": 173,
+          "wins": 99,
+          "profitFactor": 0.958739,
+          "grossProfit": 322.036106,
+          "grossLoss": 335.895646,
+          "feesPaid": 69.172502,
+          "tradesPerDay": 1.901099,
+          "meanHoldMinutes": 860.06,
+          "eligibleSignals": 493,
+          "signalsSkipped": 320,
+          "reasons": {
+            "target": 81,
+            "stop": 36,
+            "timeout": 56
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -49.683902
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.0005,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1033.774664,
+          "netPnl": 33.774664,
+          "returnPct": 3.377466,
+          "maxDrawdownPct": 9.181969,
+          "trades": 194,
+          "wins": 120,
+          "profitFactor": 1.087936,
+          "grossProfit": 417.856637,
+          "grossLoss": 384.081974,
+          "feesPaid": 77.667995,
+          "tradesPerDay": 2.131868,
+          "meanHoldMinutes": 811.31,
+          "eligibleSignals": 634,
+          "signalsSkipped": 440,
+          "reasons": {
+            "timeout": 59,
+            "target": 95,
+            "stop": 40
+          }
+        },
+        "stress": {
+          "endingEquity": 1007.030344,
+          "netPnl": 7.030344,
+          "returnPct": 0.703034,
+          "maxDrawdownPct": 8.223406,
+          "trades": 157,
+          "wins": 94,
+          "profitFactor": 1.024031,
+          "grossProfit": 299.583039,
+          "grossLoss": 292.552695,
+          "feesPaid": 62.81434,
+          "tradesPerDay": 1.725275,
+          "meanHoldMinutes": 886.56,
+          "eligibleSignals": 440,
+          "signalsSkipped": 283,
+          "reasons": {
+            "target": 73,
+            "stop": 29,
+            "timeout": 55
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -20.515563
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.002,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1053.223998,
+          "netPnl": 53.223998,
+          "returnPct": 5.3224,
+          "maxDrawdownPct": 6.898145,
+          "trades": 149,
+          "wins": 98,
+          "profitFactor": 1.189494,
+          "grossProfit": 334.098433,
+          "grossLoss": 280.874435,
+          "feesPaid": 59.7069,
+          "tradesPerDay": 1.637363,
+          "meanHoldMinutes": 824.97,
+          "eligibleSignals": 491,
+          "signalsSkipped": 342,
+          "reasons": {
+            "timeout": 48,
+            "target": 72,
+            "stop": 29
+          }
+        },
+        "stress": {
+          "endingEquity": 1003.187327,
+          "netPnl": 3.187327,
+          "returnPct": 0.318733,
+          "maxDrawdownPct": 8.245851,
+          "trades": 122,
+          "wins": 73,
+          "profitFactor": 1.013674,
+          "grossProfit": 236.288936,
+          "grossLoss": 233.101609,
+          "feesPaid": 48.806583,
+          "tradesPerDay": 1.340659,
+          "meanHoldMinutes": 891.52,
+          "eligibleSignals": 341,
+          "signalsSkipped": 219,
+          "reasons": {
+            "target": 54,
+            "stop": 23,
+            "timeout": 45
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -21.550226
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.004,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1056.08515,
+          "netPnl": 56.08515,
+          "returnPct": 5.608515,
+          "maxDrawdownPct": 6.142995,
+          "trades": 113,
+          "wins": 78,
+          "profitFactor": 1.257888,
+          "grossProfit": 273.563464,
+          "grossLoss": 217.478314,
+          "feesPaid": 45.312576,
+          "tradesPerDay": 1.241758,
+          "meanHoldMinutes": 812.65,
+          "eligibleSignals": 340,
+          "signalsSkipped": 227,
+          "reasons": {
+            "target": 58,
+            "stop": 23,
+            "timeout": 32
+          }
+        },
+        "stress": {
+          "endingEquity": 1001.255295,
+          "netPnl": 1.255295,
+          "returnPct": 0.125529,
+          "maxDrawdownPct": 7.895532,
+          "trades": 97,
+          "wins": 61,
+          "profitFactor": 1.006521,
+          "grossProfit": 193.752945,
+          "grossLoss": 192.49765,
+          "feesPaid": 38.802671,
+          "tradesPerDay": 1.065934,
+          "meanHoldMinutes": 842.37,
+          "eligibleSignals": 237,
+          "signalsSkipped": 140,
+          "reasons": {
+            "target": 46,
+            "stop": 21,
+            "timeout": 30
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -22.431301
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.006,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1052.127437,
+          "netPnl": 52.127437,
+          "returnPct": 5.212744,
+          "maxDrawdownPct": 5.199609,
+          "trades": 83,
+          "wins": 57,
+          "profitFactor": 1.332352,
+          "grossProfit": 208.971382,
+          "grossLoss": 156.843944,
+          "feesPaid": 33.304597,
+          "tradesPerDay": 0.912088,
+          "meanHoldMinutes": 860.84,
+          "eligibleSignals": 234,
+          "signalsSkipped": 151,
+          "reasons": {
+            "target": 42,
+            "stop": 15,
+            "timeout": 26
+          }
+        },
+        "stress": {
+          "endingEquity": 1022.799795,
+          "netPnl": 22.799795,
+          "returnPct": 2.279979,
+          "maxDrawdownPct": 6.633215,
+          "trades": 64,
+          "wins": 43,
+          "profitFactor": 1.191376,
+          "grossProfit": 141.93567,
+          "grossLoss": 119.135875,
+          "feesPaid": 25.645793,
+          "tradesPerDay": 0.703297,
+          "meanHoldMinutes": 875.78,
+          "eligibleSignals": 157,
+          "signalsSkipped": 93,
+          "reasons": {
+            "target": 34,
+            "stop": 12,
+            "timeout": 18
+          }
+        }
+      },
+      "calibrationQualified": true,
+      "score": 2.90015
+    },
+    {
+      "profile": {
+        "name": "wide",
+        "targetScale": 6.0,
+        "stopScale": 9.0,
+        "minimumTarget": 0.022,
+        "maximumTarget": 0.055,
+        "minimumStop": 0.035,
+        "maximumStop": 0.09,
+        "holdBars": 288
+      },
+      "model": "tree",
+      "threshold": 0.009,
+      "trainingObservations": 12935,
+      "calibration": {
+        "normal": {
+          "endingEquity": 1054.938221,
+          "netPnl": 54.938221,
+          "returnPct": 5.493822,
+          "maxDrawdownPct": 4.19857,
+          "trades": 47,
+          "wins": 37,
+          "profitFactor": 1.715323,
+          "grossProfit": 131.740172,
+          "grossLoss": 76.801951,
+          "feesPaid": 18.910172,
+          "tradesPerDay": 0.516484,
+          "meanHoldMinutes": 821.06,
+          "eligibleSignals": 120,
+          "signalsSkipped": 73,
+          "reasons": {
+            "stop": 8,
+            "target": 23,
+            "timeout": 16
+          }
+        },
+        "stress": {
+          "endingEquity": 1024.334216,
+          "netPnl": 24.334216,
+          "returnPct": 2.433422,
+          "maxDrawdownPct": 5.944304,
+          "trades": 36,
+          "wins": 27,
+          "profitFactor": 1.381005,
+          "grossProfit": 88.202739,
+          "grossLoss": 63.868523,
+          "feesPaid": 14.448824,
+          "tradesPerDay": 0.395604,
+          "meanHoldMinutes": 796.11,
+          "eligibleSignals": 73,
+          "signalsSkipped": 37,
+          "reasons": {
+            "stop": 7,
+            "target": 18,
+            "timeout": 11
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": 6.501304
+    }
+  ]
+}
