@@ -2,7 +2,7 @@
   "version": 1,
   "mode": "paperIsolatedMargin",
   "initialCapital": 1000.0,
-  "lastObservation": "2026-12-31T23:55:26.182914+00:00",
+  "lastObservation": "2027-01-01T00:10:36.371133+00:00",
   "observationGaps": 12,
   "portfolios": {
     "50": {
@@ -24,14 +24,7 @@
       "maxDrawdown": 0.28773125386065934,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {
-        "ETC": {
-          "maxLeverage": 60.0,
-          "requestedLeverage": 50,
-          "maxNotionalAtRequestedLeverage": 100000.0,
-          "eligible": true
-        }
-      },
+      "signalRiskLimits": {},
       "positionValuation": {}
     },
     "75": {
@@ -53,14 +46,7 @@
       "maxDrawdown": 0.5094880013903925,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {
-        "ETC": {
-          "maxLeverage": 60.0,
-          "requestedLeverage": 75,
-          "maxNotionalAtRequestedLeverage": 0.0,
-          "eligible": false
-        }
-      },
+      "signalRiskLimits": {},
       "positionValuation": {}
     },
     "100": {
@@ -81,14 +67,7 @@
       "maxDrawdown": 0.6982415731523441,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {
-        "ETC": {
-          "maxLeverage": 60.0,
-          "requestedLeverage": 100,
-          "maxNotionalAtRequestedLeverage": 0.0,
-          "eligible": false
-        }
-      },
+      "signalRiskLimits": {},
       "positionValuation": {}
     },
     "150": {
@@ -109,14 +88,7 @@
       "maxDrawdown": 0.8601365503216666,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {
-        "ETC": {
-          "maxLeverage": 60.0,
-          "requestedLeverage": 150,
-          "maxNotionalAtRequestedLeverage": 0.0,
-          "eligible": false
-        }
-      },
+      "signalRiskLimits": {},
       "positionValuation": {}
     },
     "200": {
@@ -137,14 +109,7 @@
       "maxDrawdown": 0.8684853410949992,
       "grossExposure": 0.0,
       "lockedMargin": 0.0,
-      "signalRiskLimits": {
-        "ETC": {
-          "maxLeverage": 60.0,
-          "requestedLeverage": 200,
-          "maxNotionalAtRequestedLeverage": 0.0,
-          "eligible": false
-        }
-      },
+      "signalRiskLimits": {},
       "positionValuation": {}
     }
   }
