@@ -1,0 +1,49 @@
+name: Trend Rotation Historical Research
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - master
+    paths:
+      - liveStrategies/trendRotationResearch.py
+      - liveStrategies/testTrendRotation.py
+      - .github/workflows/trendRotationResearch.yml
+permissions:
+  contents: write
+concurrency:
+  group: trend-rotation-research
+  cancel-in-progress: false
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: market-data-cache
+          path: marketHistory
+          sparse-checkout: cachedMarketData/spot/5m
+      - uses: actions/checkout@v4
+        with:
+          ref: trend-rotation-research
+          path: researchResults
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3
+      - run: python liveStrategies/testTrendRotation.py
+      - name: Replay cross-sectional momentum rotation
+        run: |
+          python -u liveStrategies/trendRotationResearch.py --history marketHistory/cachedMarketData --output researchResults/trendRotationReport.json
+          git -C researchResults config user.name "github-actions[bot]"
+          git -C researchResults config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C researchResults add trendRotationReport.json
+          git -C researchResults diff --cached --quiet || git -C researchResults commit -m "Record Trend Rotation historical research"
+          git -C researchResults push origin HEAD:trend-rotation-research
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: trend-rotation-research
+          path: researchResults/trendRotationReport.json
+          retention-days: 7
