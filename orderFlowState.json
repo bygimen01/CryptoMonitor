@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2027-01-01T07:58:47.838558+00:00",
+  "lastObservation": "2027-01-01T08:02:48.987897+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 888101,
+      "validFrames": 889002,
       "rawSignals": 8,
       "flowConfirmed": 5,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 864099,
+      "validFrames": 865009,
       "rawSignals": 10,
       "flowConfirmed": 7,
       "costEligible": 0,
@@ -279,26 +279,26 @@
     }
   },
   "runs": 14,
-  "runSeconds": 1739.0,
+  "runSeconds": 1980.2,
   "currentRunFeedMessages": {
-    "BTCStaleGateDepth": 59,
+    "BTCStaleGateDepth": 61,
     "ETHStaleGateDepth": 76,
-    "binanceBook": 32168,
-    "binanceTrades": 19931,
-    "bybitBook": 52115,
-    "bybitTrades": 31796,
-    "gateBbo": 59847,
-    "gateTrades": 17046,
-    "gateDepth": 34632,
-    "gateMarks": 2368,
-    "BTCSynchronizedDepth": 6799,
-    "ETHSynchronizedDepth": 6593,
-    "ETHGateBboMismatch": 252,
-    "BTCGateBboMismatch": 63
+    "binanceBook": 36625,
+    "binanceTrades": 23423,
+    "bybitBook": 60401,
+    "bybitTrades": 36831,
+    "gateBbo": 70582,
+    "gateTrades": 19996,
+    "gateDepth": 39439,
+    "gateMarks": 2727,
+    "BTCSynchronizedDepth": 7743,
+    "ETHSynchronizedDepth": 7525,
+    "ETHGateBboMismatch": 280,
+    "BTCGateBboMismatch": 77
   },
   "currentRunValidFrames": {
-    "BTC": 6167,
-    "ETH": 6220
+    "BTC": 7068,
+    "ETH": 7130
   },
   "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {},
@@ -307,13 +307,13 @@
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798790400
+      "fundingNext": 1798819200
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798790400
+      "fundingNext": 1798819200
     }
   }
 }
