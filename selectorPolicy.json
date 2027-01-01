@@ -1,45 +1,122 @@
 {
   "schemaVersion": 1,
   "status": "validated",
-  "quarterStart": "2026-10-01T00:00:00+00:00",
-  "validUntil": "2027-01-01T00:00:00+00:00",
-  "trainedFrom": "2026-04-04T00:00:00+00:00",
-  "trainedThrough": "2026-10-01T00:00:00+00:00",
-  "validatedAt": "2026-12-28T19:25:13.613720+00:00",
-  "selected": "Tail Bounce 12 priceCap",
+  "quarterStart": "2027-01-01T00:00:00+00:00",
+  "validUntil": "2027-04-01T00:00:00+00:00",
+  "trainedFrom": "2026-07-05T00:00:00+00:00",
+  "trainedThrough": "2027-01-01T00:00:00+00:00",
+  "validatedAt": "2027-01-01T01:54:04.192000+00:00",
+  "selected": "Dip Rebound 14",
   "positionBudget": 300,
   "trainingDelayMinutes": 5,
   "trainingSlippage": 0.0015,
   "minimumTradesPerHalf": 3,
   "maximumDrawdownPct": 20,
-  "source": "walk-forward-results/walkForwardResearch/results/legacySelection.csv; historical quarterly rule trained only before 2026-10-01",
+  "source": "market-data-cache with public REST gap fill ending before quarter",
+  "restFilledCandles": {
+    "AAVE": 288,
+    "ADA": 288,
+    "APT": 288,
+    "ARB": 288,
+    "ATOM": 288,
+    "AVAX": 288,
+    "BCH": 288,
+    "BNB": 288,
+    "BTC": 288,
+    "DOGE": 288,
+    "DOT": 288,
+    "ETC": 288,
+    "ETH": 288,
+    "FIL": 288,
+    "HBAR": 288,
+    "INJ": 288,
+    "LINK": 288,
+    "LTC": 288,
+    "NEAR": 288,
+    "OP": 288,
+    "PEPE": 288,
+    "SOL": 288,
+    "SUI": 288,
+    "TRX": 288,
+    "UNI": 288,
+    "WIF": 288,
+    "XRP": 288
+  },
   "diagnostics": [
     {
       "candidate": "Dip Rebound 14",
-      "eligible": false,
-      "score": -29.6114,
-      "firstNet": -29.6114,
-      "secondNet": 26.6073,
-      "firstTrades": 11,
-      "secondTrades": 6
+      "eligible": true,
+      "score": 26.6073,
+      "halves": [
+        {
+          "net": 26.6073,
+          "returnPct": 2.6607,
+          "maxDrawdownPct": 1.2686,
+          "trades": 6,
+          "winningTrades": 5,
+          "fees": 7.2534,
+          "skipped": 0
+        },
+        {
+          "net": 53.1258,
+          "returnPct": 5.3126,
+          "maxDrawdownPct": 6.5911,
+          "trades": 13,
+          "winningTrades": 10,
+          "fees": 15.7065,
+          "skipped": 0
+        }
+      ]
     },
     {
       "candidate": "Tail Bounce 12",
-      "eligible": false,
-      "score": -79.6293,
-      "firstNet": -79.6293,
-      "secondNet": 26.0511,
-      "firstTrades": 7,
-      "secondTrades": 7
+      "eligible": true,
+      "score": 15.9351,
+      "halves": [
+        {
+          "net": 26.0511,
+          "returnPct": 2.6051,
+          "maxDrawdownPct": 2.7165,
+          "trades": 7,
+          "winningTrades": 6,
+          "fees": 8.4522,
+          "skipped": 0
+        },
+        {
+          "net": 15.9351,
+          "returnPct": 1.5935,
+          "maxDrawdownPct": 11.1371,
+          "trades": 15,
+          "winningTrades": 13,
+          "fees": 18.032,
+          "skipped": 0
+        }
+      ]
     },
     {
       "candidate": "Tail Bounce 12 priceCap",
       "eligible": true,
       "score": 22.5737,
-      "firstNet": 48.4439,
-      "secondNet": 22.5737,
-      "firstTrades": 5,
-      "secondTrades": 6
+      "halves": [
+        {
+          "net": 22.5737,
+          "returnPct": 2.2574,
+          "maxDrawdownPct": 2.568,
+          "trades": 6,
+          "winningTrades": 5,
+          "fees": 7.2453,
+          "skipped": 1
+        },
+        {
+          "net": 35.2795,
+          "returnPct": 3.528,
+          "maxDrawdownPct": 10.0218,
+          "trades": 12,
+          "winningTrades": 11,
+          "fees": 14.4708,
+          "skipped": 10
+        }
+      ]
     }
   ]
 }
