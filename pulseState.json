@@ -54,41 +54,8 @@
   },
   "accounts": {
     "Intraday Pulse 5m": {
-      "cash": 73.54281649851242,
+      "cash": 660.3242942728309,
       "positions": {
-        "BTC": {
-          "quantity": 0.004159012446728,
-          "referencePrice": 47968.37,
-          "fillPrice": 47992.354185,
-          "fee": 0.3992015968063872,
-          "slippageCost": 0.09975052393960482,
-          "cashSpent": 200.0,
-          "entryAt": "2027-01-01T21:30:23.433000+00:00",
-          "entryBoundary": 1798839000000,
-          "pendingExit": null
-        },
-        "ETH": {
-          "quantity": 0.12699954667400054,
-          "referencePrice": 1570.8800000000003,
-          "fillPrice": 1571.66544,
-          "fee": 0.3992015968063872,
-          "slippageCost": 0.09975052393960482,
-          "cashSpent": 200.0,
-          "entryAt": "2027-01-01T21:30:23.878000+00:00",
-          "entryBoundary": 1798839000000,
-          "pendingExit": null
-        },
-        "ARB": {
-          "quantity": 2185.115529893253,
-          "referencePrice": 0.09129999999999999,
-          "fillPrice": 0.09134564999999999,
-          "fee": 0.3992015968063872,
-          "slippageCost": 0.09975052393960482,
-          "cashSpent": 200.0,
-          "entryAt": "2027-01-01T21:30:24.324000+00:00",
-          "entryBoundary": 1798839000000,
-          "pendingExit": null
-        },
         "LTC": {
           "quantity": 5.098416761544953,
           "referencePrice": 39.13,
@@ -101,42 +68,42 @@
           "pendingExit": null
         }
       },
-      "realizedPnl": -126.4571835014878,
-      "feesPaid": 65.3436411788277,
-      "closedTrades": 80,
+      "realizedPnl": -139.67570572716937,
+      "feesPaid": 66.51955596394657,
+      "closedTrades": 83,
       "winningTrades": 17,
       "peakEquity": 1000.0,
-      "maxDrawdownPct": 13.88390668241154
+      "maxDrawdownPct": 14.148691909745459
     }
   },
   "lastBoundaries": {
-    "ARB": 1798845900000,
-    "ATOM": 1798845900000,
-    "AAVE": 1798845900000,
-    "BNB": 1798845900000,
-    "AVAX": 1798845900000,
-    "BCH": 1798845900000,
-    "ADA": 1798845900000,
-    "APT": 1798845900000,
-    "BTC": 1798845900000,
-    "HBAR": 1798845900000,
-    "DOGE": 1798845900000,
-    "DOT": 1798845900000,
-    "INJ": 1798845900000,
-    "ETC": 1798845900000,
-    "FIL": 1798845900000,
-    "ETH": 1798845900000,
-    "PEPE": 1798845900000,
-    "NEAR": 1798845900000,
-    "OP": 1798845900000,
-    "SOL": 1798845900000,
-    "SUI": 1798845900000,
-    "TRX": 1798845900000,
-    "LTC": 1798845900000,
-    "LINK": 1798845900000,
-    "UNI": 1798845900000,
-    "WIF": 1798845900000,
-    "XRP": 1798845900000
+    "ARB": 1798846200000,
+    "ATOM": 1798846200000,
+    "AAVE": 1798846200000,
+    "BNB": 1798846200000,
+    "AVAX": 1798846200000,
+    "BCH": 1798846200000,
+    "ADA": 1798846200000,
+    "APT": 1798846200000,
+    "BTC": 1798846200000,
+    "HBAR": 1798846200000,
+    "DOGE": 1798846200000,
+    "DOT": 1798846200000,
+    "INJ": 1798846200000,
+    "ETC": 1798846200000,
+    "FIL": 1798846200000,
+    "ETH": 1798846200000,
+    "PEPE": 1798846200000,
+    "NEAR": 1798846200000,
+    "OP": 1798846200000,
+    "SOL": 1798846200000,
+    "SUI": 1798846200000,
+    "TRX": 1798846200000,
+    "LTC": 1798846200000,
+    "LINK": 1798846200000,
+    "UNI": 1798846200000,
+    "WIF": 1798846200000,
+    "XRP": 1798846200000
   },
   "cooldown": {
     "UNI": 1798840200000,
@@ -148,10 +115,10 @@
     "SOL": 1798791300000,
     "AAVE": 1798840500000,
     "XRP": 1798840200000,
-    "ARB": 1798803300000,
+    "ARB": 1798848000000,
     "DOGE": 1798820700000,
-    "ETH": 1798610400000,
-    "BTC": 1798773600000,
+    "ETH": 1798848000000,
+    "BTC": 1798848000000,
     "BNB": 1798734300000,
     "LINK": 1798839600000,
     "FIL": 1798791600000,
@@ -3424,10 +3391,73 @@
       "fee": 0.3992015968063872,
       "slippageCost": 0.09975052393960482,
       "cashSpent": 200.0
+    },
+    {
+      "eventId": 172,
+      "type": "SELL",
+      "timestamp": "2027-01-01T23:30:23.423000+00:00",
+      "strategy": "Intraday Pulse 5m",
+      "asset": "BTC",
+      "entryTime": "2027-01-01T21:30:23.433000+00:00",
+      "signalTime": "2027-01-01T23:30:00+00:00",
+      "reason": "stop",
+      "pnl": -4.666626921374899,
+      "cash": 268.87618957713755,
+      "entryFee": 0.3992015968063872,
+      "entryFillPrice": 47992.354185,
+      "bookUpdateId": 106405942917,
+      "quantity": 0.004159012446728,
+      "referencePrice": 47083.95,
+      "fillPrice": 47060.408025,
+      "fee": 0.39144964544814653,
+      "slippageCost": 0.0979113670455547,
+      "proceeds": 195.3333730786251
+    },
+    {
+      "eventId": 173,
+      "type": "SELL",
+      "timestamp": "2027-01-01T23:30:23.868000+00:00",
+      "strategy": "Intraday Pulse 5m",
+      "asset": "ETH",
+      "entryTime": "2027-01-01T21:30:23.878000+00:00",
+      "signalTime": "2027-01-01T23:30:00+00:00",
+      "reason": "stop",
+      "pnl": -4.284907675634344,
+      "cash": 464.5912819015032,
+      "entryFee": 0.3992015968063872,
+      "entryFillPrice": 1571.66544,
+      "bookUpdateId": 86205215064,
+      "quantity": 0.12699954667400054,
+      "referencePrice": 1544.93,
+      "fillPrice": 1544.1575350000003,
+      "fee": 0.3922146138764843,
+      "slippageCost": 0.09810270482151395,
+      "proceeds": 195.71509232436566
+    },
+    {
+      "eventId": 174,
+      "type": "SELL",
+      "timestamp": "2027-01-01T23:30:24.316000+00:00",
+      "strategy": "Intraday Pulse 5m",
+      "asset": "ARB",
+      "entryTime": "2027-01-01T21:30:24.324000+00:00",
+      "signalTime": "2027-01-01T23:30:00+00:00",
+      "reason": "stop",
+      "pnl": -4.266987628672325,
+      "cash": 660.3242942728309,
+      "entryFee": 0.3992015968063872,
+      "entryFillPrice": 0.09134564999999999,
+      "bookUpdateId": 6964250412,
+      "quantity": 2185.115529893253,
+      "referencePrice": 0.0898,
+      "fillPrice": 0.0897551,
+      "fee": 0.39225052579424385,
+      "slippageCost": 0.09811168729220299,
+      "proceeds": 195.73301237132767
     }
   ],
   "lastSnapshot": {
-    "timestamp": "2027-01-01T23:25:23.457000+00:00",
+    "timestamp": "2027-01-01T23:30:24.768000+00:00",
     "mode": "paper",
     "policyStatus": "unqualifiedResearchBaseline",
     "selected": {
@@ -3442,246 +3472,213 @@
     "candleErrors": {},
     "quotes": {
       "BTC": {
-        "bid": 47392.53,
-        "ask": 47392.54,
-        "bidQuantity": 1.35956,
-        "askQuantity": 4.68241,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 47089.35,
+        "ask": 47089.36,
+        "bidQuantity": 15.23426,
+        "askQuantity": 0.38303,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "ETH": {
-        "bid": 1553.5,
-        "ask": 1553.51,
-        "bidQuantity": 26.2576,
-        "askQuantity": 10.8512,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 1544.91,
+        "ask": 1544.92,
+        "bidQuantity": 11.178,
+        "askQuantity": 18.0942,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "BNB": {
-        "bid": 449.7,
-        "ask": 449.8,
-        "bidQuantity": 45.159,
-        "askQuantity": 42.905,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 447.6,
+        "ask": 447.7,
+        "bidQuantity": 65.285,
+        "askQuantity": 5.314,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "LTC": {
-        "bid": 39.1,
-        "ask": 39.11,
-        "bidQuantity": 42.731,
-        "askQuantity": 36.616,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 38.97,
+        "ask": 38.98,
+        "bidQuantity": 32.347,
+        "askQuantity": 41.236,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "ADA": {
-        "bid": 0.1225,
-        "ask": 0.1226,
-        "bidQuantity": 86014.7,
-        "askQuantity": 6224.7,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.1219,
+        "ask": 0.122,
+        "bidQuantity": 191396.9,
+        "askQuantity": 51714.9,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "XRP": {
-        "bid": 0.7302,
-        "ask": 0.7303,
-        "bidQuantity": 58355.3,
-        "askQuantity": 15595.3,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.7266,
+        "ask": 0.7267,
+        "bidQuantity": 56891.9,
+        "askQuantity": 24157.6,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "TRX": {
-        "bid": 0.2855,
-        "ask": 0.2856,
-        "bidQuantity": 2536.1,
-        "askQuantity": 139212.3,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.2851,
+        "ask": 0.2852,
+        "bidQuantity": 301006.3,
+        "askQuantity": 2380.9,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "ETC": {
-        "bid": 4.56,
-        "ask": 4.57,
-        "bidQuantity": 34.31,
-        "askQuantity": 4317.19,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 4.53,
+        "ask": 4.54,
+        "bidQuantity": 1613.7,
+        "askQuantity": 3592.75,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "LINK": {
-        "bid": 7.212,
-        "ask": 7.213,
-        "bidQuantity": 250.98,
-        "askQuantity": 27.82,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 7.164,
+        "ask": 7.165,
+        "bidQuantity": 224.02,
+        "askQuantity": 113.67,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "ATOM": {
-        "bid": 0.902,
-        "ask": 0.903,
-        "bidQuantity": 572.02,
-        "askQuantity": 3763.3,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.898,
+        "ask": 0.899,
+        "bidQuantity": 1855.19,
+        "askQuantity": 2308.19,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "DOGE": {
-        "bid": 0.04385,
-        "ask": 0.04386,
-        "bidQuantity": 171250.0,
-        "askQuantity": 230185.0,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.04372,
+        "ask": 0.04373,
+        "bidQuantity": 182311.0,
+        "askQuantity": 5931.0,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "HBAR": {
-        "bid": 0.04228,
-        "ask": 0.04229,
-        "bidQuantity": 4402.0,
-        "askQuantity": 26040.0,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.04205,
+        "ask": 0.04206,
+        "bidQuantity": 21164.0,
+        "askQuantity": 7999.0,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "BCH": {
-        "bid": 180.2,
-        "ask": 180.3,
-        "bidQuantity": 45.0,
-        "askQuantity": 11.705,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 179.3,
+        "ask": 179.4,
+        "bidQuantity": 104.98,
+        "askQuantity": 0.059,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "SOL": {
-        "bid": 58.75,
-        "ask": 58.76,
-        "bidQuantity": 1898.002,
-        "askQuantity": 406.182,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 58.37,
+        "ask": 58.38,
+        "bidQuantity": 338.046,
+        "askQuantity": 2018.711,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "DOT": {
-        "bid": 0.51,
-        "ask": 0.511,
-        "bidQuantity": 7863.75,
-        "askQuantity": 44575.56,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.507,
+        "ask": 0.508,
+        "bidQuantity": 28453.14,
+        "askQuantity": 14184.65,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "UNI": {
-        "bid": 4.652,
-        "ask": 4.653,
-        "bidQuantity": 95.93,
-        "askQuantity": 118.97,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 4.628,
+        "ask": 4.629,
+        "bidQuantity": 601.71,
+        "askQuantity": 97.12,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "AVAX": {
-        "bid": 5.407,
-        "ask": 5.408,
-        "bidQuantity": 1041.74,
-        "askQuantity": 0.98,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 5.384,
+        "ask": 5.385,
+        "bidQuantity": 220.93,
+        "askQuantity": 358.98,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "AAVE": {
-        "bid": 92.35,
-        "ask": 92.36,
-        "bidQuantity": 14.519,
-        "askQuantity": 0.116,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 91.91,
+        "ask": 91.92,
+        "bidQuantity": 2.205,
+        "askQuantity": 0.312,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "NEAR": {
-        "bid": 2.587,
-        "ask": 2.588,
-        "bidQuantity": 769.5,
-        "askQuantity": 2304.3,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 2.577,
+        "ask": 2.578,
+        "bidQuantity": 1278.0,
+        "askQuantity": 254.4,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "FIL": {
-        "bid": 0.4289,
-        "ask": 0.429,
-        "bidQuantity": 945.44,
-        "askQuantity": 1009.6,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.4265,
+        "ask": 0.4266,
+        "bidQuantity": 4083.04,
+        "askQuantity": 1826.92,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "INJ": {
-        "bid": 4.808,
-        "ask": 4.809,
-        "bidQuantity": 18.5,
-        "askQuantity": 56.47,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 4.771,
+        "ask": 4.772,
+        "bidQuantity": 49.61,
+        "askQuantity": 213.71,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "OP": {
-        "bid": 0.0616,
-        "ask": 0.0617,
-        "bidQuantity": 37973.04,
-        "askQuantity": 125707.14,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.0613,
+        "ask": 0.0614,
+        "bidQuantity": 32237.64,
+        "askQuantity": 127135.78,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "APT": {
-        "bid": 0.3093,
-        "ask": 0.3094,
-        "bidQuantity": 1960.2,
-        "askQuantity": 24.26,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.3087,
+        "ask": 0.3089,
+        "bidQuantity": 1333.89,
+        "askQuantity": 5718.68,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "ARB": {
-        "bid": 0.0902,
-        "ask": 0.0903,
-        "bidQuantity": 109094.2,
-        "askQuantity": 46395.0,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.0898,
+        "ask": 0.0899,
+        "bidQuantity": 20546.7,
+        "askQuantity": 130430.4,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "SUI": {
-        "bid": 0.5385,
-        "ask": 0.5386,
-        "bidQuantity": 5643.1,
-        "askQuantity": 1612.6,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.535,
+        "ask": 0.5351,
+        "bidQuantity": 5784.9,
+        "askQuantity": 9.9,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "PEPE": {
-        "bid": 3.48e-06,
-        "ask": 3.49e-06,
-        "bidQuantity": 24585412209.0,
-        "askQuantity": 18732082119.0,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 3.47e-06,
+        "ask": 3.48e-06,
+        "bidQuantity": 18481709923.0,
+        "askQuantity": 15215081146.0,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       },
       "WIF": {
-        "bid": 0.1123,
-        "ask": 0.1124,
-        "bidQuantity": 4828.33,
-        "askQuantity": 777.16,
-        "observedAt": "2027-01-01T23:25:23.457000+00:00"
+        "bid": 0.1117,
+        "ask": 0.1118,
+        "bidQuantity": 14279.92,
+        "askQuantity": 1382.36,
+        "observedAt": "2027-01-01T23:30:24.768000+00:00"
       }
     },
     "balances": {
       "Intraday Pulse 5m": {
-        "cash": 73.54281649851242,
-        "equity": 862.4119278415087,
-        "netPnl": -137.5880721584913,
-        "realizedPnl": -126.4571835014878,
-        "feesPaid": 65.3436411788277,
-        "closedTrades": 80,
+        "cash": 660.3242942728309,
+        "equity": 858.5130809025454,
+        "netPnl": -141.48691909745457,
+        "realizedPnl": -139.67570572716937,
+        "feesPaid": 66.51955596394657,
+        "closedTrades": 83,
         "winningTrades": 17,
-        "maxDrawdownPct": 13.88390668241154,
+        "maxDrawdownPct": 14.148691909745459,
         "positions": {
-          "BTC": {
-            "quantity": 0.004159012446728,
-            "entryPrice": 47992.354185,
-            "entryTime": "2027-01-01T21:30:23.433000+00:00",
-            "entryCost": 200.0,
-            "estimatedProceeds": 196.61355395267248,
-            "unrealizedPnl": -3.3864460473275244,
-            "targetClose": 49023.67414,
-            "stopClose": 47296.81282,
-            "pendingExit": null
-          },
-          "ETH": {
-            "quantity": 0.12699954667400054,
-            "entryPrice": 1571.66544,
-            "entryTime": "2027-01-01T21:30:23.878000+00:00",
-            "entryCost": 200.0,
-            "estimatedProceeds": 196.80075856246046,
-            "unrealizedPnl": -3.1992414375395413,
-            "targetClose": 1605.4393600000003,
-            "stopClose": 1548.8876800000003,
-            "pendingExit": null
-          },
-          "ARB": {
-            "quantity": 2185.115529893253,
-            "entryPrice": 0.09134564999999999,
-            "entryTime": "2027-01-01T21:30:24.324000+00:00",
-            "entryCost": 200.0,
-            "estimatedProceeds": 196.60487434180132,
-            "unrealizedPnl": -3.3951256581986797,
-            "targetClose": 0.09330859999999999,
-            "stopClose": 0.09002179999999999,
-            "pendingExit": null
-          },
           "LTC": {
             "quantity": 5.098416761544953,
             "entryPrice": 39.149564999999996,
             "entryTime": "2027-01-01T23:20:23.480000+00:00",
             "entryCost": 200.0,
-            "estimatedProceeds": 198.84992448606204,
-            "unrealizedPnl": -1.1500755139379635,
+            "estimatedProceeds": 198.1887866297145,
+            "unrealizedPnl": -1.8112133702854862,
             "targetClose": 39.990860000000005,
             "stopClose": 38.58218,
             "pendingExit": null
