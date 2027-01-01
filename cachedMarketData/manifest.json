@@ -50,13 +50,13 @@
     "quoteVolume"
   ],
   "start": "2024-12-01",
-  "through": "2026-12-30",
-  "lastRun": "2026-12-31T09:19:25.990184+00:00",
-  "files": 2986,
-  "bytes": 240503659,
+  "through": "2026-12-31",
+  "lastRun": "2027-01-01T09:40:47.815387+00:00",
+  "files": 3041,
+  "bytes": 240840381,
   "stats": {
-    "cached": 2931,
-    "previousMissing": 37,
+    "cached": 2986,
+    "previousMissing": 38,
     "downloaded": 55,
     "missing": 1
   },
@@ -65,6 +65,11 @@
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
       "checkedAt": 1798410872.3372526
+    },
+    "spot/TON/2026-10": {
+      "reason": "HTTP 404",
+      "symbol": "TONUSDT",
+      "checkedAt": 1798410872.3349519
     },
     "spot/TON/2026-09": {
       "reason": "HTTP 404",
@@ -86,15 +91,10 @@
       "symbol": "TONUSDT",
       "checkedAt": 1798410872.7101235
     },
-    "spot/TON/2026-10": {
+    "spot/TON/2026-12-02": {
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
-      "checkedAt": 1798410872.3349519
-    },
-    "spot/TON/2026-12-01": {
-      "reason": "HTTP 404",
-      "symbol": "TONUSDT",
-      "checkedAt": 1798410872.9666913
+      "checkedAt": 1798410872.8003683
     },
     "spot/TON/2026-12-03": {
       "reason": "HTTP 404",
@@ -166,20 +166,15 @@
       "symbol": "TONUSDT",
       "checkedAt": 1798410873.0686545
     },
-    "spot/TON/2026-12-17": {
-      "reason": "HTTP 404",
-      "symbol": "TONUSDT",
-      "checkedAt": 1798410873.0740983
-    },
     "spot/TON/2026-12-18": {
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
       "checkedAt": 1798410873.2200294
     },
-    "spot/TON/2026-12-02": {
+    "spot/TON/2026-12-19": {
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
-      "checkedAt": 1798410872.8003683
+      "checkedAt": 1798410873.2857435
     },
     "spot/TON/2026-12-20": {
       "reason": "HTTP 404",
@@ -221,20 +216,25 @@
       "symbol": "TONUSDT",
       "checkedAt": 1798450974.2098567
     },
-    "spot/TON/2026-12-28": {
+    "spot/TON/2026-12-01": {
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
-      "checkedAt": 1798536387.7205064
+      "checkedAt": 1798410872.9666913
+    },
+    "spot/TON/2026-12-17": {
+      "reason": "HTTP 404",
+      "symbol": "TONUSDT",
+      "checkedAt": 1798410873.0740983
     },
     "spot/TON/2026-12-29": {
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
       "checkedAt": 1798622126.261601
     },
-    "spot/TON/2026-12-19": {
+    "spot/TON/2026-12-28": {
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
-      "checkedAt": 1798410873.2857435
+      "checkedAt": 1798536387.7205064
     },
     "spot/TON/2026-12-30": {
       "reason": "HTTP 404",
@@ -250,6 +250,11 @@
       "reason": "HTTP 404",
       "symbol": "TONUSDT",
       "checkedAt": 1798536388.3837712
+    },
+    "spot/TON/2026-12-31": {
+      "reason": "HTTP 404",
+      "symbol": "TONUSDT",
+      "checkedAt": 1798796447.3190448
     }
   }
 }
