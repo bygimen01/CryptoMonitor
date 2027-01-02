@@ -1,0 +1,34 @@
+name: Beta-hedged Relative Spread Research
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - overnightResearch/2027-01-02/betaSpreadResearch.py
+      - .github/workflows/betaSpreadResearch.yml
+permissions:
+  contents: read
+concurrency:
+  group: beta-spread-research
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3
+      - uses: actions/cache@v4
+        with:
+          path: carryData
+          key: binance-hourly-carry-202501-202611-v1
+      - run: python fundingResearch/fundingCarryDownload.py
+      - run: python overnightResearch/2027-01-02/betaSpreadResearch.py carryData betaSpreadReplay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: beta-spread-results
+          path: betaSpreadReplay.json
+          retention-days: 30

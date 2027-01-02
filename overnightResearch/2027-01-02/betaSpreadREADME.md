@@ -1,0 +1,10 @@
+# Beta-hedged relative spread research — 2027-01-02
+
+A new variant of the previously rejected equal-dollar pair strategy: rolling hedge ratio estimated from hourly perpetual returns, residual return over 24/72 hours, a correlation filter and standardized dislocation, with either reversion or momentum. Two legs, total gross exposure capped at 40% of equity and 400 USDT, no intentional leverage. Entries every 12h at the next open after a closed signal, exits on next open after 48/96/168 hours or observed open PnL beyond ±20 USDT. Actual funding payments and 0.05% fee each way per leg, plus 0.10% normal or 0.30% stressed adverse fill adjustment. Hourly close drawdown and adverse mark range margin check; actual intrahour fills and order book liquidity not simulated. 3 pairs BTC/ETH/SOL, 16,776 aligned hourly observations per underlying from verified Binance archives. 48 configurations, 2 friction scenarios, 3 independent-reset chronological segments. Select solely by training stress returns, require at least 12/12/24 trades, +1/+1/+3% return, drawdown <=15%, positive net excluding best trade, no margin breach. The retrospective 2026 segment has already been reused in prior research and is not an untouched holdout.
+
+| Selected candidate | Train Mar-Jun 2025 | Validation Jul-Dec 2025 | Jan-Nov 2026 | 2026 trades | 2026 drawdown |
+|---|---:|---:|---:|---:|---:|
+| Reversion, stress | +2.02% | -2.26% | -4.67% | 22 | 8.13% |
+| Momentum, stress | +5.06% | -7.44% | -9.28% | 46 | 10.11% |
+
+Reversion had zero training-qualified profiles; momentum had two, but the selected candidate failed validation. No new worker, no real trading. Prior pair strategy results are in branch pair-research-results. Reproduce from repository root with `python fundingResearch/fundingCarryDownload.py` and `python overnightResearch/2027-01-02/betaSpreadResearch.py carryData overnightResearch/2027-01-02/betaSpreadResults.json`. The separate GitHub Actions workflow caches public archive inputs and produces an artifact for reproducibility without altering any live accounts. An archive download failure still fails the test explicitly.

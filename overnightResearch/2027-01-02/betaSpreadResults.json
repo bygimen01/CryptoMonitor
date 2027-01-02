@@ -1,0 +1,3779 @@
+{
+  "configurations": 48,
+  "periods": {
+    "train": [
+      "2025-03-01",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective": [
+      "2026-01-01",
+      "2026-12-01"
+    ]
+  },
+  "selected": {
+    "reversion": {
+      "result": {
+        "policy": {
+          "family": "reversion",
+          "window": 168,
+          "horizon": 24,
+          "threshold": 2.5,
+          "hold": 168
+        },
+        "scores": {
+          "normal": {
+            "train": {
+              "returnPct": 3.3728,
+              "maxDrawdownPct": 1.7399,
+              "trades": 8,
+              "wins": 4,
+              "fees": 3.2646,
+              "funding": -0.8492,
+              "withoutBest": 8.825,
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -0.6856,
+              "maxDrawdownPct": 4.224,
+              "trades": 13,
+              "wins": 7,
+              "fees": 5.1469,
+              "funding": 1.22,
+              "withoutBest": -26.4505,
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -1.3046,
+              "maxDrawdownPct": 6.6513,
+              "trades": 22,
+              "wins": 12,
+              "fees": 8.5999,
+              "funding": -0.3304,
+              "withoutBest": -28.3695,
+              "marginStress": 0
+            }
+          },
+          "stress": {
+            "train": {
+              "returnPct": 2.0238,
+              "maxDrawdownPct": 2.4949,
+              "trades": 8,
+              "wins": 3,
+              "fees": 3.2547,
+              "funding": -0.8429,
+              "withoutBest": -2.6461,
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -2.2639,
+              "maxDrawdownPct": 4.5113,
+              "trades": 13,
+              "wins": 7,
+              "fees": 5.1133,
+              "funding": 1.1997,
+              "withoutBest": -41.5917,
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -4.6706,
+              "maxDrawdownPct": 8.1279,
+              "trades": 22,
+              "wins": 10,
+              "fees": 8.4647,
+              "funding": -0.3226,
+              "withoutBest": -59.954,
+              "marginStress": 0
+            }
+          }
+        }
+      },
+      "passed": false,
+      "trainingPassed": 0
+    },
+    "momentum": {
+      "result": {
+        "policy": {
+          "family": "momentum",
+          "window": 336,
+          "horizon": 72,
+          "threshold": 1.5,
+          "hold": 96
+        },
+        "scores": {
+          "normal": {
+            "train": {
+              "returnPct": 8.2455,
+              "maxDrawdownPct": 2.5384,
+              "trades": 20,
+              "wins": 12,
+              "fees": 8.0703,
+              "funding": -0.3051,
+              "withoutBest": 62.1681,
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -3.7357,
+              "maxDrawdownPct": 6.0226,
+              "trades": 27,
+              "wins": 10,
+              "fees": 10.59,
+              "funding": 0.6488,
+              "withoutBest": -57.574,
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -2.3497,
+              "maxDrawdownPct": 4.3147,
+              "trades": 46,
+              "wins": 19,
+              "fees": 18.077,
+              "funding": 1.8181,
+              "withoutBest": -37.2536,
+              "marginStress": 0
+            }
+          },
+          "stress": {
+            "train": {
+              "returnPct": 5.0572,
+              "maxDrawdownPct": 3.1915,
+              "trades": 19,
+              "wins": 11,
+              "fees": 7.6632,
+              "funding": -0.2866,
+              "withoutBest": 31.8791,
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -7.4448,
+              "maxDrawdownPct": 9.2046,
+              "trades": 27,
+              "wins": 10,
+              "fees": 10.4141,
+              "funding": 0.6468,
+              "withoutBest": -92.9124,
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -9.2757,
+              "maxDrawdownPct": 10.1071,
+              "trades": 46,
+              "wins": 13,
+              "fees": 17.448,
+              "funding": 1.7439,
+              "withoutBest": -104.6202,
+              "marginStress": 0
+            }
+          }
+        }
+      },
+      "passed": false,
+      "trainingPassed": 2
+    }
+  },
+  "results": [
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.7566,
+            "maxDrawdownPct": 6.1753,
+            "trades": 24,
+            "wins": 8,
+            "fees": 9.4246,
+            "funding": 0.1792,
+            "withoutBest": -57.6866,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.8358,
+            "maxDrawdownPct": 5.0761,
+            "trades": 35,
+            "wins": 15,
+            "fees": 13.6255,
+            "funding": -0.5816,
+            "withoutBest": -68.0335,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.331,
+            "maxDrawdownPct": 8.0787,
+            "trades": 44,
+            "wins": 17,
+            "fees": 16.7897,
+            "funding": -0.0395,
+            "withoutBest": -82.7623,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -7.4079,
+            "maxDrawdownPct": 8.9843,
+            "trades": 24,
+            "wins": 7,
+            "fees": 9.2657,
+            "funding": 0.1788,
+            "withoutBest": -92.8016,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -9.9894,
+            "maxDrawdownPct": 10.078,
+            "trades": 35,
+            "wins": 10,
+            "fees": 13.2615,
+            "funding": -0.5547,
+            "withoutBest": -118.4041,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -13.5738,
+            "maxDrawdownPct": 14.1111,
+            "trades": 44,
+            "wins": 8,
+            "fees": 16.2389,
+            "funding": -0.0314,
+            "withoutBest": -143.5003,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.0659,
+            "maxDrawdownPct": 6.0169,
+            "trades": 18,
+            "wins": 8,
+            "fees": 7.0327,
+            "funding": 0.4572,
+            "withoutBest": -54.5439,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.0982,
+            "maxDrawdownPct": 4.9275,
+            "trades": 24,
+            "wins": 13,
+            "fees": 9.4888,
+            "funding": 0.213,
+            "withoutBest": -30.5316,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -6.0594,
+            "maxDrawdownPct": 7.826,
+            "trades": 34,
+            "wins": 13,
+            "fees": 12.9646,
+            "funding": -0.0603,
+            "withoutBest": -71.1445,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.8325,
+            "maxDrawdownPct": 7.5248,
+            "trades": 18,
+            "wins": 5,
+            "fees": 6.9399,
+            "funding": 0.4524,
+            "withoutBest": -80.1026,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.7547,
+            "maxDrawdownPct": 6.3332,
+            "trades": 24,
+            "wins": 13,
+            "fees": 9.321,
+            "funding": 0.224,
+            "withoutBest": -66.29,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -10.9721,
+            "maxDrawdownPct": 11.0207,
+            "trades": 34,
+            "wins": 12,
+            "fees": 12.6358,
+            "funding": -0.0506,
+            "withoutBest": -118.5096,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -5.9493,
+            "maxDrawdownPct": 9.0292,
+            "trades": 15,
+            "wins": 6,
+            "fees": 5.875,
+            "funding": -0.174,
+            "withoutBest": -83.0044,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 1.9526,
+            "maxDrawdownPct": 6.524,
+            "trades": 19,
+            "wins": 9,
+            "fees": 7.5757,
+            "funding": 0.9557,
+            "withoutBest": -1.2682,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.7425,
+            "maxDrawdownPct": 9.6552,
+            "trades": 29,
+            "wins": 15,
+            "fees": 11.1742,
+            "funding": -1.2575,
+            "withoutBest": -72.3107,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.9868,
+            "maxDrawdownPct": 8.4599,
+            "trades": 15,
+            "wins": 6,
+            "fees": 5.8778,
+            "funding": -0.4851,
+            "withoutBest": -81.8643,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.1706,
+            "maxDrawdownPct": 6.8601,
+            "trades": 18,
+            "wins": 8,
+            "fees": 7.1337,
+            "funding": 1.2126,
+            "withoutBest": -42.2568,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.977,
+            "maxDrawdownPct": 11.6414,
+            "trades": 29,
+            "wins": 12,
+            "fees": 10.9538,
+            "funding": -1.224,
+            "withoutBest": -112.539,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 1.2092,
+            "maxDrawdownPct": 1.0896,
+            "trades": 10,
+            "wins": 6,
+            "fees": 4.0345,
+            "funding": -0.1592,
+            "withoutBest": -1.2882,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 0.4252,
+            "maxDrawdownPct": 2.339,
+            "trades": 16,
+            "wins": 8,
+            "fees": 6.3847,
+            "funding": -0.0948,
+            "withoutBest": -15.7486,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.8614,
+            "maxDrawdownPct": 4.1696,
+            "trades": 31,
+            "wins": 13,
+            "fees": 12.0115,
+            "funding": -0.0046,
+            "withoutBest": -45.2463,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -0.431,
+            "maxDrawdownPct": 2.1055,
+            "trades": 10,
+            "wins": 4,
+            "fees": 4.018,
+            "funding": -0.157,
+            "withoutBest": -15.7919,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.0577,
+            "maxDrawdownPct": 2.8809,
+            "trades": 16,
+            "wins": 6,
+            "fees": 6.3248,
+            "funding": -0.086,
+            "withoutBest": -39.4555,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.4394,
+            "maxDrawdownPct": 8.6398,
+            "trades": 31,
+            "wins": 9,
+            "fees": 11.7355,
+            "funding": 0.0006,
+            "withoutBest": -89.3709,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 0.8859,
+            "maxDrawdownPct": 2.4897,
+            "trades": 9,
+            "wins": 5,
+            "fees": 3.6662,
+            "funding": -0.2901,
+            "withoutBest": -15.8115,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 1.4118,
+            "maxDrawdownPct": 3.9342,
+            "trades": 14,
+            "wins": 8,
+            "fees": 5.5887,
+            "funding": 0.0292,
+            "withoutBest": -5.4961,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.3465,
+            "maxDrawdownPct": 5.4582,
+            "trades": 27,
+            "wins": 15,
+            "fees": 10.4424,
+            "funding": 0.3338,
+            "withoutBest": -44.2962,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -0.6298,
+            "maxDrawdownPct": 3.4302,
+            "trades": 9,
+            "wins": 2,
+            "fees": 3.6482,
+            "funding": -0.286,
+            "withoutBest": -28.9623,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -0.74,
+            "maxDrawdownPct": 4.434,
+            "trades": 14,
+            "wins": 8,
+            "fees": 5.557,
+            "funding": 0.033,
+            "withoutBest": -26.3271,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.3382,
+            "maxDrawdownPct": 7.6146,
+            "trades": 27,
+            "wins": 11,
+            "fees": 10.2385,
+            "funding": 0.3378,
+            "withoutBest": -82.4942,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 3.3728,
+            "maxDrawdownPct": 1.7399,
+            "trades": 8,
+            "wins": 4,
+            "fees": 3.2646,
+            "funding": -0.8492,
+            "withoutBest": 8.825,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -0.6856,
+            "maxDrawdownPct": 4.224,
+            "trades": 13,
+            "wins": 7,
+            "fees": 5.1469,
+            "funding": 1.22,
+            "withoutBest": -26.4505,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.3046,
+            "maxDrawdownPct": 6.6513,
+            "trades": 22,
+            "wins": 12,
+            "fees": 8.5999,
+            "funding": -0.3304,
+            "withoutBest": -28.3695,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": 2.0238,
+            "maxDrawdownPct": 2.4949,
+            "trades": 8,
+            "wins": 3,
+            "fees": 3.2547,
+            "funding": -0.8429,
+            "withoutBest": -2.6461,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.2639,
+            "maxDrawdownPct": 4.5113,
+            "trades": 13,
+            "wins": 7,
+            "fees": 5.1133,
+            "funding": 1.1997,
+            "withoutBest": -41.5917,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.6706,
+            "maxDrawdownPct": 8.1279,
+            "trades": 22,
+            "wins": 10,
+            "fees": 8.4647,
+            "funding": -0.3226,
+            "withoutBest": -59.954,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -0.446,
+            "maxDrawdownPct": 3.6193,
+            "trades": 32,
+            "wins": 13,
+            "fees": 12.866,
+            "funding": 0.3049,
+            "withoutBest": -31.1331,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.3973,
+            "maxDrawdownPct": 9.2565,
+            "trades": 47,
+            "wins": 19,
+            "fees": 17.7983,
+            "funding": -0.625,
+            "withoutBest": -95.601,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -10.6951,
+            "maxDrawdownPct": 11.9222,
+            "trades": 74,
+            "wins": 23,
+            "fees": 27.8628,
+            "funding": -1.2597,
+            "withoutBest": -116.2678,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.5472,
+            "maxDrawdownPct": 7.5735,
+            "trades": 32,
+            "wins": 10,
+            "fees": 12.6401,
+            "funding": 0.3012,
+            "withoutBest": -79.6272,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -14.1217,
+            "maxDrawdownPct": 15.3169,
+            "trades": 47,
+            "wins": 16,
+            "fees": 17.1638,
+            "funding": -0.5802,
+            "withoutBest": -161.0663,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -20.6443,
+            "maxDrawdownPct": 21.4777,
+            "trades": 74,
+            "wins": 10,
+            "fees": 26.3363,
+            "funding": -1.1738,
+            "withoutBest": -213.9334,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -0.5601,
+            "maxDrawdownPct": 4.4093,
+            "trades": 22,
+            "wins": 10,
+            "fees": 8.7227,
+            "funding": 0.6864,
+            "withoutBest": -31.7607,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -5.2724,
+            "maxDrawdownPct": 7.2268,
+            "trades": 30,
+            "wins": 15,
+            "fees": 11.4807,
+            "funding": -0.8676,
+            "withoutBest": -72.5257,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -10.8251,
+            "maxDrawdownPct": 12.6256,
+            "trades": 51,
+            "wins": 20,
+            "fees": 19.3427,
+            "funding": -1.8889,
+            "withoutBest": -116.112,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.8026,
+            "maxDrawdownPct": 6.2745,
+            "trades": 22,
+            "wins": 7,
+            "fees": 8.6772,
+            "funding": 0.6642,
+            "withoutBest": -52.2119,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -9.6714,
+            "maxDrawdownPct": 10.7539,
+            "trades": 30,
+            "wins": 10,
+            "fees": 11.2187,
+            "funding": -0.8281,
+            "withoutBest": -115.3716,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -17.8406,
+            "maxDrawdownPct": 19.1059,
+            "trades": 51,
+            "wins": 13,
+            "fees": 18.6326,
+            "funding": -1.7943,
+            "withoutBest": -184.6355,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 0.7382,
+            "maxDrawdownPct": 3.0615,
+            "trades": 13,
+            "wins": 7,
+            "fees": 5.2305,
+            "funding": 0.2565,
+            "withoutBest": -11.9908,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -9.8708,
+            "maxDrawdownPct": 11.3,
+            "trades": 20,
+            "wins": 7,
+            "fees": 7.4024,
+            "funding": 2.6657,
+            "withoutBest": -113.5129,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -0.4766,
+            "maxDrawdownPct": 6.8687,
+            "trades": 35,
+            "wins": 15,
+            "fees": 13.7578,
+            "funding": -2.7045,
+            "withoutBest": -24.5738,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.013,
+            "maxDrawdownPct": 4.203,
+            "trades": 13,
+            "wins": 4,
+            "fees": 5.2211,
+            "funding": 0.3975,
+            "withoutBest": -39.4455,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -12.5107,
+            "maxDrawdownPct": 13.6373,
+            "trades": 21,
+            "wins": 8,
+            "fees": 7.683,
+            "funding": 2.5931,
+            "withoutBest": -144.2734,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.4786,
+            "maxDrawdownPct": 9.5745,
+            "trades": 35,
+            "wins": 12,
+            "fees": 13.4399,
+            "funding": -2.6546,
+            "withoutBest": -73.3398,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -2.0699,
+            "maxDrawdownPct": 2.5988,
+            "trades": 13,
+            "wins": 5,
+            "fees": 5.2062,
+            "funding": -0.0562,
+            "withoutBest": -31.0931,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.6103,
+            "maxDrawdownPct": 5.225,
+            "trades": 21,
+            "wins": 6,
+            "fees": 8.1032,
+            "funding": -1.2319,
+            "withoutBest": -50.9637,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.7519,
+            "maxDrawdownPct": 5.1707,
+            "trades": 44,
+            "wins": 16,
+            "fees": 17.322,
+            "funding": -0.3965,
+            "withoutBest": -47.377,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -4.1278,
+            "maxDrawdownPct": 4.3701,
+            "trades": 13,
+            "wins": 4,
+            "fees": 5.1581,
+            "funding": -0.0568,
+            "withoutBest": -49.9977,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.766,
+            "maxDrawdownPct": 8.2187,
+            "trades": 21,
+            "wins": 6,
+            "fees": 7.9727,
+            "funding": -1.2027,
+            "withoutBest": -80.9704,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -10.2639,
+            "maxDrawdownPct": 11.1847,
+            "trades": 44,
+            "wins": 9,
+            "fees": 16.7671,
+            "funding": -0.3814,
+            "withoutBest": -110.7305,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -5.4225,
+            "maxDrawdownPct": 6.2827,
+            "trades": 10,
+            "wins": 3,
+            "fees": 3.9061,
+            "funding": 0.2232,
+            "withoutBest": -58.2166,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -5.299,
+            "maxDrawdownPct": 6.8639,
+            "trades": 17,
+            "wins": 7,
+            "fees": 6.4704,
+            "funding": -1.8953,
+            "withoutBest": -60.2967,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.1642,
+            "maxDrawdownPct": 7.0149,
+            "trades": 32,
+            "wins": 13,
+            "fees": 12.4838,
+            "funding": -0.6555,
+            "withoutBest": -49.5028,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -6.9686,
+            "maxDrawdownPct": 7.7454,
+            "trades": 10,
+            "wins": 2,
+            "fees": 3.8792,
+            "funding": 0.2216,
+            "withoutBest": -72.0914,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.8463,
+            "maxDrawdownPct": 8.8917,
+            "trades": 17,
+            "wins": 6,
+            "fees": 6.3863,
+            "funding": -1.8591,
+            "withoutBest": -84.0852,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.9304,
+            "maxDrawdownPct": 10.8287,
+            "trades": 32,
+            "wins": 10,
+            "fees": 12.2057,
+            "funding": -0.6331,
+            "withoutBest": -95.6055,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -1.1421,
+            "maxDrawdownPct": 3.0973,
+            "trades": 8,
+            "wins": 4,
+            "fees": 3.2009,
+            "funding": 0.0843,
+            "withoutBest": -20.343,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.9576,
+            "maxDrawdownPct": 7.2985,
+            "trades": 12,
+            "wins": 5,
+            "fees": 4.5631,
+            "funding": 0.6144,
+            "withoutBest": -60.0977,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": 0.2336,
+            "maxDrawdownPct": 5.5434,
+            "trades": 28,
+            "wins": 14,
+            "fees": 10.9974,
+            "funding": -1.9137,
+            "withoutBest": -13.1434,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.4297,
+            "maxDrawdownPct": 3.987,
+            "trades": 8,
+            "wins": 1,
+            "fees": 3.184,
+            "funding": 0.0829,
+            "withoutBest": -31.5294,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.573,
+            "maxDrawdownPct": 8.7418,
+            "trades": 12,
+            "wins": 5,
+            "fees": 4.5279,
+            "funding": 0.594,
+            "withoutBest": -74.7368,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.0962,
+            "maxDrawdownPct": 7.3612,
+            "trades": 28,
+            "wins": 12,
+            "fees": 10.7818,
+            "funding": -1.877,
+            "withoutBest": -54.24,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -5.7054,
+            "maxDrawdownPct": 7.7967,
+            "trades": 22,
+            "wins": 7,
+            "fees": 8.5372,
+            "funding": 0.147,
+            "withoutBest": -66.3598,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.174,
+            "maxDrawdownPct": 4.209,
+            "trades": 35,
+            "wins": 16,
+            "fees": 13.6628,
+            "funding": -0.1783,
+            "withoutBest": -51.0863,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.4056,
+            "maxDrawdownPct": 8.251,
+            "trades": 44,
+            "wins": 16,
+            "fees": 16.7914,
+            "funding": 0.3836,
+            "withoutBest": -83.0672,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -9.2721,
+            "maxDrawdownPct": 10.6875,
+            "trades": 23,
+            "wins": 6,
+            "fees": 8.7557,
+            "funding": 0.1489,
+            "withoutBest": -100.1741,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -8.6805,
+            "maxDrawdownPct": 8.8607,
+            "trades": 34,
+            "wins": 13,
+            "fees": 12.891,
+            "funding": -0.1223,
+            "withoutBest": -107.0756,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -13.6262,
+            "maxDrawdownPct": 14.3903,
+            "trades": 44,
+            "wins": 8,
+            "fees": 16.2432,
+            "funding": 0.3756,
+            "withoutBest": -143.6026,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -4.092,
+            "maxDrawdownPct": 6.4094,
+            "trades": 19,
+            "wins": 9,
+            "fees": 7.4104,
+            "funding": 0.7209,
+            "withoutBest": -60.5109,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.5632,
+            "maxDrawdownPct": 6.3742,
+            "trades": 26,
+            "wins": 12,
+            "fees": 10.0804,
+            "funding": 0.4371,
+            "withoutBest": -55.6039,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.2119,
+            "maxDrawdownPct": 7.4976,
+            "trades": 35,
+            "wins": 16,
+            "fees": 13.3993,
+            "funding": 0.1574,
+            "withoutBest": -41.7755,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -6.4806,
+            "maxDrawdownPct": 8.158,
+            "trades": 19,
+            "wins": 8,
+            "fees": 7.3245,
+            "funding": 0.7136,
+            "withoutBest": -87.4012,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.3174,
+            "maxDrawdownPct": 8.7961,
+            "trades": 26,
+            "wins": 12,
+            "fees": 9.8978,
+            "funding": 0.4451,
+            "withoutBest": -91.4835,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.4029,
+            "maxDrawdownPct": 10.593,
+            "trades": 35,
+            "wins": 13,
+            "fees": 13.0508,
+            "funding": 0.1562,
+            "withoutBest": -91.9325,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -4.1721,
+            "maxDrawdownPct": 7.3864,
+            "trades": 14,
+            "wins": 6,
+            "fees": 5.4604,
+            "funding": 0.2194,
+            "withoutBest": -60.9003,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.4022,
+            "maxDrawdownPct": 6.0767,
+            "trades": 20,
+            "wins": 10,
+            "fees": 7.8625,
+            "funding": 1.2139,
+            "withoutBest": -44.32,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.0048,
+            "maxDrawdownPct": 10.6691,
+            "trades": 27,
+            "wins": 14,
+            "fees": 10.3256,
+            "funding": -0.8367,
+            "withoutBest": -61.1348,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -6.2023,
+            "maxDrawdownPct": 8.48,
+            "trades": 15,
+            "wins": 4,
+            "fees": 5.7759,
+            "funding": 0.3081,
+            "withoutBest": -84.2125,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -11.873,
+            "maxDrawdownPct": 13.5874,
+            "trades": 19,
+            "wins": 7,
+            "fees": 7.0451,
+            "funding": 1.5475,
+            "withoutBest": -139.7696,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.8711,
+            "maxDrawdownPct": 12.4079,
+            "trades": 27,
+            "wins": 11,
+            "fees": 10.133,
+            "funding": -0.8205,
+            "withoutBest": -98.1154,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -4.2884,
+            "maxDrawdownPct": 5.6504,
+            "trades": 10,
+            "wins": 2,
+            "fees": 3.9393,
+            "funding": 0.0187,
+            "withoutBest": -52.2804,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.3656,
+            "maxDrawdownPct": 2.8433,
+            "trades": 14,
+            "wins": 5,
+            "fees": 5.5236,
+            "funding": -0.6763,
+            "withoutBest": -34.0261,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.6932,
+            "maxDrawdownPct": 5.8673,
+            "trades": 28,
+            "wins": 8,
+            "fees": 10.772,
+            "funding": 0.1778,
+            "withoutBest": -62.8541,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -6.267,
+            "maxDrawdownPct": 7.293,
+            "trades": 10,
+            "wins": 1,
+            "fees": 3.9129,
+            "funding": 0.0084,
+            "withoutBest": -70.2564,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.5367,
+            "maxDrawdownPct": 4.3587,
+            "trades": 14,
+            "wins": 4,
+            "fees": 5.4659,
+            "funding": -0.6643,
+            "withoutBest": -54.0384,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.756,
+            "maxDrawdownPct": 9.806,
+            "trades": 28,
+            "wins": 3,
+            "fees": 10.5487,
+            "funding": 0.1738,
+            "withoutBest": -101.8952,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.9462,
+            "maxDrawdownPct": 5.4495,
+            "trades": 10,
+            "wins": 3,
+            "fees": 3.9428,
+            "funding": 0.0823,
+            "withoutBest": -58.9215,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.6999,
+            "maxDrawdownPct": 3.5786,
+            "trades": 12,
+            "wins": 5,
+            "fees": 4.7051,
+            "funding": 0.5999,
+            "withoutBest": -37.215,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.2683,
+            "maxDrawdownPct": 6.0552,
+            "trades": 22,
+            "wins": 10,
+            "fees": 8.4719,
+            "funding": 0.3991,
+            "withoutBest": -42.4727,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.0047,
+            "maxDrawdownPct": 6.5328,
+            "trades": 10,
+            "wins": 2,
+            "fees": 3.9204,
+            "funding": 0.0834,
+            "withoutBest": -72.5981,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.5582,
+            "maxDrawdownPct": 4.7656,
+            "trades": 12,
+            "wins": 5,
+            "fees": 4.6643,
+            "funding": 0.6017,
+            "withoutBest": -54.1112,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -6.5518,
+            "maxDrawdownPct": 8.2043,
+            "trades": 22,
+            "wins": 7,
+            "fees": 8.3344,
+            "funding": 0.3963,
+            "withoutBest": -73.6706,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -1.9235,
+            "maxDrawdownPct": 4.3232,
+            "trades": 9,
+            "wins": 4,
+            "fees": 3.567,
+            "funding": -0.2769,
+            "withoutBest": -39.0266,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 5.0809,
+            "maxDrawdownPct": 2.2332,
+            "trades": 10,
+            "wins": 6,
+            "fees": 3.9663,
+            "funding": 1.3904,
+            "withoutBest": 29.9356,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.8572,
+            "maxDrawdownPct": 6.6776,
+            "trades": 20,
+            "wins": 12,
+            "fees": 7.7818,
+            "funding": -0.4402,
+            "withoutBest": -29.6645,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.8319,
+            "maxDrawdownPct": 5.1455,
+            "trades": 9,
+            "wins": 3,
+            "fees": 3.5534,
+            "funding": -0.2757,
+            "withoutBest": -51.2961,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 3.5049,
+            "maxDrawdownPct": 2.8586,
+            "trades": 10,
+            "wins": 6,
+            "fees": 3.9654,
+            "funding": 1.3944,
+            "withoutBest": 15.8446,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.8293,
+            "maxDrawdownPct": 8.3722,
+            "trades": 20,
+            "wins": 11,
+            "fees": 7.6778,
+            "funding": -0.4359,
+            "withoutBest": -57.6971,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.7459,
+            "maxDrawdownPct": 5.4932,
+            "trades": 29,
+            "wins": 12,
+            "fees": 11.4525,
+            "funding": 0.6987,
+            "withoutBest": -60.1301,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.04,
+            "maxDrawdownPct": 4.9635,
+            "trades": 41,
+            "wins": 19,
+            "fees": 16.1668,
+            "funding": -0.4216,
+            "withoutBest": -39.8659,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -11.0709,
+            "maxDrawdownPct": 12.3457,
+            "trades": 68,
+            "wins": 20,
+            "fees": 25.7446,
+            "funding": -0.8469,
+            "withoutBest": -119.7186,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -8.1861,
+            "maxDrawdownPct": 9.0456,
+            "trades": 29,
+            "wins": 9,
+            "fees": 11.2028,
+            "funding": 0.6784,
+            "withoutBest": -102.2571,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -8.0481,
+            "maxDrawdownPct": 8.9319,
+            "trades": 41,
+            "wins": 15,
+            "fees": 15.6974,
+            "funding": -0.3921,
+            "withoutBest": -100.8105,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -20.2416,
+            "maxDrawdownPct": 21.1267,
+            "trades": 68,
+            "wins": 10,
+            "fees": 24.4432,
+            "funding": -0.7915,
+            "withoutBest": -209.656,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -12.3196,
+            "maxDrawdownPct": 14.6034,
+            "trades": 19,
+            "wins": 4,
+            "fees": 7.1296,
+            "funding": 0.2174,
+            "withoutBest": -132.9699,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.7223,
+            "maxDrawdownPct": 5.3326,
+            "trades": 27,
+            "wins": 13,
+            "fees": 10.4577,
+            "funding": -0.6142,
+            "withoutBest": -47.5317,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.4108,
+            "maxDrawdownPct": 10.3886,
+            "trades": 46,
+            "wins": 18,
+            "fees": 17.6577,
+            "funding": -1.735,
+            "withoutBest": -94.0924,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -14.5995,
+            "maxDrawdownPct": 16.5262,
+            "trades": 19,
+            "wins": 3,
+            "fees": 7.037,
+            "funding": 0.2135,
+            "withoutBest": -154.1297,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.2764,
+            "maxDrawdownPct": 8.7999,
+            "trades": 27,
+            "wins": 11,
+            "fees": 10.2212,
+            "funding": -0.5151,
+            "withoutBest": -87.4502,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -14.9235,
+            "maxDrawdownPct": 16.1766,
+            "trades": 46,
+            "wins": 12,
+            "fees": 17.0768,
+            "funding": -1.6499,
+            "withoutBest": -157.3129,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -11.149,
+            "maxDrawdownPct": 12.6578,
+            "trades": 16,
+            "wins": 2,
+            "fees": 6.1703,
+            "funding": -0.1013,
+            "withoutBest": -125.6967,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.0488,
+            "maxDrawdownPct": 4.8394,
+            "trades": 19,
+            "wins": 8,
+            "fees": 7.4566,
+            "funding": -1.9158,
+            "withoutBest": -50.8273,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.6793,
+            "maxDrawdownPct": 8.7283,
+            "trades": 34,
+            "wins": 14,
+            "fees": 13.2362,
+            "funding": -3.0153,
+            "withoutBest": -57.847,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -12.2535,
+            "maxDrawdownPct": 13.1958,
+            "trades": 16,
+            "wins": 1,
+            "fees": 6.1439,
+            "funding": 0.2822,
+            "withoutBest": -135.0089,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.9712,
+            "maxDrawdownPct": 5.5178,
+            "trades": 19,
+            "wins": 7,
+            "fees": 7.3558,
+            "funding": 1.9907,
+            "withoutBest": -58.4744,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.676,
+            "maxDrawdownPct": 12.1006,
+            "trades": 34,
+            "wins": 12,
+            "fees": 12.9369,
+            "funding": -2.9503,
+            "withoutBest": -105.7051,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -2.2919,
+            "maxDrawdownPct": 3.8554,
+            "trades": 12,
+            "wins": 6,
+            "fees": 4.7865,
+            "funding": 0.1784,
+            "withoutBest": -45.6476,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.9138,
+            "maxDrawdownPct": 2.5605,
+            "trades": 13,
+            "wins": 5,
+            "fees": 5.0968,
+            "funding": -1.0672,
+            "withoutBest": -26.578,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.45,
+            "maxDrawdownPct": 6.7835,
+            "trades": 29,
+            "wins": 8,
+            "fees": 11.2575,
+            "funding": 0.2455,
+            "withoutBest": -63.683,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -4.2032,
+            "maxDrawdownPct": 5.2894,
+            "trades": 12,
+            "wins": 4,
+            "fees": 4.7466,
+            "funding": 0.1784,
+            "withoutBest": -62.716,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.8893,
+            "maxDrawdownPct": 4.3752,
+            "trades": 13,
+            "wins": 4,
+            "fees": 5.0485,
+            "funding": -1.0529,
+            "withoutBest": -44.6929,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.7004,
+            "maxDrawdownPct": 10.6687,
+            "trades": 29,
+            "wins": 6,
+            "fees": 11.0194,
+            "funding": 0.2429,
+            "withoutBest": -104.5535,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -0.3194,
+            "maxDrawdownPct": 3.6236,
+            "trades": 10,
+            "wins": 5,
+            "fees": 4.0231,
+            "funding": 0.6461,
+            "withoutBest": -26.3893,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.9909,
+            "maxDrawdownPct": 4.4314,
+            "trades": 10,
+            "wins": 4,
+            "fees": 3.8329,
+            "funding": 0.1345,
+            "withoutBest": -43.9709,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.2505,
+            "maxDrawdownPct": 5.3128,
+            "trades": 22,
+            "wins": 11,
+            "fees": 8.6282,
+            "funding": 0.2703,
+            "withoutBest": -28.6858,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -1.9513,
+            "maxDrawdownPct": 4.1149,
+            "trades": 10,
+            "wins": 4,
+            "fees": 4.0024,
+            "funding": 0.6453,
+            "withoutBest": -40.7162,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.4879,
+            "maxDrawdownPct": 5.6614,
+            "trades": 10,
+            "wins": 3,
+            "fees": 3.8055,
+            "funding": 0.1377,
+            "withoutBest": -57.5846,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.5931,
+            "maxDrawdownPct": 7.0976,
+            "trades": 22,
+            "wins": 9,
+            "fees": 8.5047,
+            "funding": 0.2716,
+            "withoutBest": -60.5544,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "reversion",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 1.8122,
+            "maxDrawdownPct": 4.3146,
+            "trades": 9,
+            "wins": 5,
+            "fees": 3.6255,
+            "funding": 1.0597,
+            "withoutBest": -5.0726,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -5.9025,
+            "maxDrawdownPct": 7.5525,
+            "trades": 8,
+            "wins": 1,
+            "fees": 3.03,
+            "funding": -1.4531,
+            "withoutBest": -69.8669,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": 0.7075,
+            "maxDrawdownPct": 5.7925,
+            "trades": 20,
+            "wins": 11,
+            "fees": 7.8461,
+            "funding": 0.367,
+            "withoutBest": -5.233,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": 0.3492,
+            "maxDrawdownPct": 4.8065,
+            "trades": 9,
+            "wins": 4,
+            "fees": 3.6256,
+            "funding": 1.0632,
+            "withoutBest": -17.8608,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.0702,
+            "maxDrawdownPct": 8.7159,
+            "trades": 8,
+            "wins": 1,
+            "fees": 3.0128,
+            "funding": -1.4384,
+            "withoutBest": -80.0822,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.094,
+            "maxDrawdownPct": 6.2839,
+            "trades": 20,
+            "wins": 10,
+            "fees": 7.769,
+            "funding": 0.3572,
+            "withoutBest": -31.5527,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -2.0189,
+            "maxDrawdownPct": 3.8331,
+            "trades": 24,
+            "wins": 10,
+            "fees": 9.5062,
+            "funding": -0.1742,
+            "withoutBest": -30.4742,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.5343,
+            "maxDrawdownPct": 6.9226,
+            "trades": 35,
+            "wins": 12,
+            "fees": 13.8051,
+            "funding": 0.6037,
+            "withoutBest": -52.3988,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.9028,
+            "maxDrawdownPct": 3.4454,
+            "trades": 44,
+            "wins": 20,
+            "fees": 17.3262,
+            "funding": 0.0554,
+            "withoutBest": -38.3881,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.7375,
+            "maxDrawdownPct": 7.0119,
+            "trades": 24,
+            "wins": 8,
+            "fees": 9.3372,
+            "funding": -0.1678,
+            "withoutBest": -65.988,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -8.8183,
+            "maxDrawdownPct": 10.9684,
+            "trades": 35,
+            "wins": 8,
+            "fees": 13.4482,
+            "funding": 0.5912,
+            "withoutBest": -103.5492,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.4393,
+            "maxDrawdownPct": 9.5681,
+            "trades": 44,
+            "wins": 15,
+            "fees": 16.7534,
+            "funding": 0.0507,
+            "withoutBest": -101.9657,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 0.062,
+            "maxDrawdownPct": 4.5323,
+            "trades": 18,
+            "wins": 8,
+            "fees": 7.2299,
+            "funding": 0.0034,
+            "withoutBest": -17.5649,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.771,
+            "maxDrawdownPct": 8.3472,
+            "trades": 24,
+            "wins": 8,
+            "fees": 9.5018,
+            "funding": -0.2223,
+            "withoutBest": -67.3624,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.8959,
+            "maxDrawdownPct": 5.9521,
+            "trades": 34,
+            "wins": 11,
+            "fees": 13.4314,
+            "funding": 0.0832,
+            "withoutBest": -38.4345,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.08,
+            "maxDrawdownPct": 5.0232,
+            "trades": 18,
+            "wins": 8,
+            "fees": 7.2048,
+            "funding": 0.0172,
+            "withoutBest": -37.2252,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -8.367,
+            "maxDrawdownPct": 11.3917,
+            "trades": 24,
+            "wins": 8,
+            "fees": 9.3456,
+            "funding": -0.2282,
+            "withoutBest": -103.4264,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.0185,
+            "maxDrawdownPct": 7.6629,
+            "trades": 33,
+            "wins": 8,
+            "fees": 12.7725,
+            "funding": 0.0475,
+            "withoutBest": -85.8679,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.883,
+            "maxDrawdownPct": 7.0706,
+            "trades": 14,
+            "wins": 6,
+            "fees": 5.494,
+            "funding": 0.6387,
+            "withoutBest": -58.7041,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.1572,
+            "maxDrawdownPct": 12.2503,
+            "trades": 19,
+            "wins": 10,
+            "fees": 7.4147,
+            "funding": -0.9572,
+            "withoutBest": -81.8657,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.0739,
+            "maxDrawdownPct": 6.6346,
+            "trades": 29,
+            "wins": 11,
+            "fees": 11.4001,
+            "funding": 1.3069,
+            "withoutBest": -30.7286,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.8838,
+            "maxDrawdownPct": 8.413,
+            "trades": 14,
+            "wins": 5,
+            "fees": 5.4439,
+            "funding": 0.6432,
+            "withoutBest": -79.0203,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.1157,
+            "maxDrawdownPct": 11.3848,
+            "trades": 17,
+            "wins": 6,
+            "fees": 6.6522,
+            "funding": -1.3836,
+            "withoutBest": -81.1087,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.2498,
+            "maxDrawdownPct": 8.5899,
+            "trades": 28,
+            "wins": 9,
+            "fees": 10.7357,
+            "funding": 1.3298,
+            "withoutBest": -92.7964,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.6158,
+            "maxDrawdownPct": 4.7161,
+            "trades": 10,
+            "wins": 2,
+            "fees": 4.002,
+            "funding": 0.1616,
+            "withoutBest": -39.5662,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.2176,
+            "maxDrawdownPct": 5.9453,
+            "trades": 16,
+            "wins": 5,
+            "fees": 6.2695,
+            "funding": 0.088,
+            "withoutBest": -52.0189,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.3973,
+            "maxDrawdownPct": 4.4091,
+            "trades": 31,
+            "wins": 13,
+            "fees": 12.1298,
+            "funding": 0.0121,
+            "withoutBest": -43.3149,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.1888,
+            "maxDrawdownPct": 6.1295,
+            "trades": 10,
+            "wins": 1,
+            "fees": 3.9731,
+            "funding": 0.1628,
+            "withoutBest": -53.6906,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.651,
+            "maxDrawdownPct": 8.032,
+            "trades": 16,
+            "wins": 2,
+            "fees": 6.1979,
+            "funding": 0.0869,
+            "withoutBest": -74.6757,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.9975,
+            "maxDrawdownPct": 8.365,
+            "trades": 31,
+            "wins": 10,
+            "fees": 11.8509,
+            "funding": 0.0077,
+            "withoutBest": -87.5834,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.1516,
+            "maxDrawdownPct": 4.745,
+            "trades": 9,
+            "wins": 3,
+            "fees": 3.6676,
+            "funding": 0.2996,
+            "withoutBest": -40.0041,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.7614,
+            "maxDrawdownPct": 8.0469,
+            "trades": 14,
+            "wins": 5,
+            "fees": 5.53,
+            "funding": -0.0462,
+            "withoutBest": -59.4964,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.0026,
+            "maxDrawdownPct": 5.1103,
+            "trades": 27,
+            "wins": 9,
+            "fees": 10.5341,
+            "funding": -0.3213,
+            "withoutBest": -49.2497,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -3.876,
+            "maxDrawdownPct": 5.2138,
+            "trades": 9,
+            "wins": 2,
+            "fees": 3.6569,
+            "funding": 0.3101,
+            "withoutBest": -45.594,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.9035,
+            "maxDrawdownPct": 9.6677,
+            "trades": 14,
+            "wins": 5,
+            "fees": 5.4784,
+            "funding": -0.0456,
+            "withoutBest": -79.1901,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.1877,
+            "maxDrawdownPct": 7.9904,
+            "trades": 27,
+            "wins": 7,
+            "fees": 10.3238,
+            "funding": -0.277,
+            "withoutBest": -87.386,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -5.3044,
+            "maxDrawdownPct": 6.7688,
+            "trades": 8,
+            "wins": 3,
+            "fees": 3.2471,
+            "funding": 0.8525,
+            "withoutBest": -54.9252,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.5446,
+            "maxDrawdownPct": 6.3285,
+            "trades": 13,
+            "wins": 6,
+            "fees": 5.1781,
+            "funding": -1.2387,
+            "withoutBest": -45.0294,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.9541,
+            "maxDrawdownPct": 7.7022,
+            "trades": 22,
+            "wins": 7,
+            "fees": 8.5913,
+            "funding": 0.3225,
+            "withoutBest": -58.8819,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -5.8331,
+            "maxDrawdownPct": 7.1528,
+            "trades": 8,
+            "wins": 1,
+            "fees": 3.2301,
+            "funding": 0.8604,
+            "withoutBest": -58.4515,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.211,
+            "maxDrawdownPct": 7.5377,
+            "trades": 13,
+            "wins": 5,
+            "fees": 5.1431,
+            "funding": -1.236,
+            "withoutBest": -62.0615,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.1664,
+            "maxDrawdownPct": 8.9395,
+            "trades": 22,
+            "wins": 7,
+            "fees": 8.4776,
+            "funding": 0.3782,
+            "withoutBest": -89.9719,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -7.1514,
+            "maxDrawdownPct": 8.7013,
+            "trades": 32,
+            "wins": 11,
+            "fees": 12.2756,
+            "funding": -0.27,
+            "withoutBest": -84.8554,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.3535,
+            "maxDrawdownPct": 6.781,
+            "trades": 47,
+            "wins": 21,
+            "fees": 18.7054,
+            "funding": 0.7013,
+            "withoutBest": -45.6151,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -6.2812,
+            "maxDrawdownPct": 6.4158,
+            "trades": 74,
+            "wins": 29,
+            "fees": 28.69,
+            "funding": 1.3203,
+            "withoutBest": -70.5478,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -10.7193,
+            "maxDrawdownPct": 11.4623,
+            "trades": 32,
+            "wins": 9,
+            "fees": 12.0515,
+            "funding": -0.2381,
+            "withoutBest": -118.9435,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -10.3883,
+            "maxDrawdownPct": 11.7487,
+            "trades": 47,
+            "wins": 17,
+            "fees": 18.1356,
+            "funding": 0.6768,
+            "withoutBest": -114.1569,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -16.7167,
+            "maxDrawdownPct": 16.8351,
+            "trades": 74,
+            "wins": 18,
+            "fees": 27.0957,
+            "funding": 1.2386,
+            "withoutBest": -173.1745,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.9849,
+            "maxDrawdownPct": 5.0149,
+            "trades": 22,
+            "wins": 8,
+            "fees": 8.611,
+            "funding": -0.655,
+            "withoutBest": -51.3372,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.7931,
+            "maxDrawdownPct": 5.0863,
+            "trades": 30,
+            "wins": 12,
+            "fees": 11.9736,
+            "funding": 0.9422,
+            "withoutBest": -37.6064,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -0.9006,
+            "maxDrawdownPct": 4.0047,
+            "trades": 51,
+            "wins": 25,
+            "fees": 20.164,
+            "funding": 2.0272,
+            "withoutBest": -22.8958,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -7.257,
+            "maxDrawdownPct": 8.1037,
+            "trades": 22,
+            "wins": 8,
+            "fees": 8.4781,
+            "funding": -0.4483,
+            "withoutBest": -82.3868,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.5425,
+            "maxDrawdownPct": 8.3947,
+            "trades": 30,
+            "wins": 10,
+            "fees": 11.7862,
+            "funding": 0.8896,
+            "withoutBest": -84.6273,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.6807,
+            "maxDrawdownPct": 9.0033,
+            "trades": 51,
+            "wins": 16,
+            "fees": 19.4068,
+            "funding": 1.9399,
+            "withoutBest": -98.7232,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.8622,
+            "maxDrawdownPct": 6.019,
+            "trades": 13,
+            "wins": 6,
+            "fees": 5.0842,
+            "funding": -0.2337,
+            "withoutBest": -45.6535,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 1.3657,
+            "maxDrawdownPct": 6.9615,
+            "trades": 21,
+            "wins": 10,
+            "fees": 8.4198,
+            "funding": -0.48,
+            "withoutBest": -12.2537,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.58,
+            "maxDrawdownPct": 8.0247,
+            "trades": 35,
+            "wins": 16,
+            "fees": 13.3962,
+            "funding": 2.6171,
+            "withoutBest": -89.9912,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -8.1178,
+            "maxDrawdownPct": 10.0309,
+            "trades": 15,
+            "wins": 5,
+            "fees": 5.7175,
+            "funding": 0.0279,
+            "withoutBest": -85.1228,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.5546,
+            "maxDrawdownPct": 8.7147,
+            "trades": 21,
+            "wins": 10,
+            "fees": 8.4067,
+            "funding": -0.4948,
+            "withoutBest": -39.6642,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -12.5436,
+            "maxDrawdownPct": 12.8335,
+            "trades": 35,
+            "wins": 10,
+            "fees": 13.0475,
+            "funding": 2.5668,
+            "withoutBest": -137.8109,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -0.6872,
+            "maxDrawdownPct": 3.0816,
+            "trades": 13,
+            "wins": 4,
+            "fees": 5.2066,
+            "funding": 0.0582,
+            "withoutBest": -29.0632,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -0.341,
+            "maxDrawdownPct": 3.2166,
+            "trades": 21,
+            "wins": 9,
+            "fees": 8.3946,
+            "funding": 1.2905,
+            "withoutBest": -13.2536,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -6.5171,
+            "maxDrawdownPct": 6.9466,
+            "trades": 44,
+            "wins": 16,
+            "fees": 16.8308,
+            "funding": 0.3832,
+            "withoutBest": -72.715,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.7729,
+            "maxDrawdownPct": 4.37,
+            "trades": 13,
+            "wins": 3,
+            "fees": 5.1568,
+            "funding": 0.0618,
+            "withoutBest": -47.8743,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.6416,
+            "maxDrawdownPct": 5.9076,
+            "trades": 21,
+            "wins": 7,
+            "fees": 8.3236,
+            "funding": 1.2825,
+            "withoutBest": -44.5821,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -12.8363,
+            "maxDrawdownPct": 13.2401,
+            "trades": 44,
+            "wins": 11,
+            "fees": 16.2733,
+            "funding": 0.3746,
+            "withoutBest": -134.3442,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 3.0836,
+            "maxDrawdownPct": 1.5121,
+            "trades": 10,
+            "wins": 5,
+            "fees": 4.044,
+            "funding": -0.2391,
+            "withoutBest": 11.4349,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 1.028,
+            "maxDrawdownPct": 3.5711,
+            "trades": 17,
+            "wins": 9,
+            "fees": 6.7948,
+            "funding": 2.0134,
+            "withoutBest": -5.6466,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.4155,
+            "maxDrawdownPct": 4.1048,
+            "trades": 32,
+            "wins": 16,
+            "fees": 12.5163,
+            "funding": 0.6642,
+            "withoutBest": -47.8649,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": 1.7798,
+            "maxDrawdownPct": 1.9183,
+            "trades": 10,
+            "wins": 4,
+            "fees": 4.0449,
+            "funding": -0.2367,
+            "withoutBest": -3.1372,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.6809,
+            "maxDrawdownPct": 5.4068,
+            "trades": 17,
+            "wins": 6,
+            "fees": 6.7886,
+            "funding": 2.0163,
+            "withoutBest": -31.005,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.2065,
+            "maxDrawdownPct": 8.589,
+            "trades": 32,
+            "wins": 7,
+            "fees": 12.2133,
+            "funding": 0.6525,
+            "withoutBest": -93.9653,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 168,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -0.8233,
+            "maxDrawdownPct": 2.2617,
+            "trades": 8,
+            "wins": 3,
+            "fees": 3.2302,
+            "funding": -0.0888,
+            "withoutBest": -18.3275,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 0.1826,
+            "maxDrawdownPct": 3.5869,
+            "trades": 12,
+            "wins": 6,
+            "fees": 4.799,
+            "funding": -0.6767,
+            "withoutBest": -17.7572,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -6.6975,
+            "maxDrawdownPct": 7.5963,
+            "trades": 28,
+            "wins": 11,
+            "fees": 10.837,
+            "funding": 1.8951,
+            "withoutBest": -86.3165,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.1178,
+            "maxDrawdownPct": 3.2276,
+            "trades": 8,
+            "wins": 3,
+            "fees": 3.2182,
+            "funding": -0.0842,
+            "withoutBest": -29.5609,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.5263,
+            "maxDrawdownPct": 5.1069,
+            "trades": 12,
+            "wins": 5,
+            "fees": 4.8021,
+            "funding": -0.6779,
+            "withoutBest": -35.2149,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -10.6333,
+            "maxDrawdownPct": 11.2542,
+            "trades": 28,
+            "wins": 8,
+            "fees": 10.6181,
+            "funding": 1.9118,
+            "withoutBest": -128.6603,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 0.5113,
+            "maxDrawdownPct": 2.5205,
+            "trades": 22,
+            "wins": 9,
+            "fees": 8.8119,
+            "funding": -0.1534,
+            "withoutBest": -9.1121,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -5.1246,
+            "maxDrawdownPct": 8.645,
+            "trades": 35,
+            "wins": 10,
+            "fees": 13.7055,
+            "funding": 0.1907,
+            "withoutBest": -67.5933,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.7937,
+            "maxDrawdownPct": 3.1357,
+            "trades": 44,
+            "wins": 22,
+            "fees": 17.274,
+            "funding": -0.3783,
+            "withoutBest": -37.3237,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -3.0185,
+            "maxDrawdownPct": 4.2296,
+            "trades": 22,
+            "wins": 7,
+            "fees": 8.7434,
+            "funding": -0.1478,
+            "withoutBest": -42.5209,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -10.3165,
+            "maxDrawdownPct": 12.686,
+            "trades": 35,
+            "wins": 7,
+            "fees": 13.362,
+            "funding": 0.1869,
+            "withoutBest": -117.824,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.3194,
+            "maxDrawdownPct": 9.414,
+            "trades": 44,
+            "wins": 12,
+            "fees": 16.7044,
+            "funding": -0.3676,
+            "withoutBest": -100.793,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -1.1569,
+            "maxDrawdownPct": 2.9268,
+            "trades": 18,
+            "wins": 7,
+            "fees": 7.1621,
+            "funding": -0.7146,
+            "withoutBest": -31.6513,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.7883,
+            "maxDrawdownPct": 7.4858,
+            "trades": 26,
+            "wins": 11,
+            "fees": 10.3435,
+            "funding": -0.4549,
+            "withoutBest": -48.2348,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.0,
+            "maxDrawdownPct": 7.6451,
+            "trades": 35,
+            "wins": 11,
+            "fees": 13.7618,
+            "funding": -0.1396,
+            "withoutBest": -69.1943,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -1.9593,
+            "maxDrawdownPct": 4.0368,
+            "trades": 18,
+            "wins": 8,
+            "fees": 7.1758,
+            "funding": -0.2725,
+            "withoutBest": -35.7324,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -6.7871,
+            "maxDrawdownPct": 9.8937,
+            "trades": 26,
+            "wins": 10,
+            "fees": 10.1872,
+            "funding": -0.4427,
+            "withoutBest": -86.4699,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -10.1038,
+            "maxDrawdownPct": 10.6072,
+            "trades": 34,
+            "wins": 7,
+            "fees": 13.0518,
+            "funding": -0.1592,
+            "withoutBest": -116.4352,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 0.7342,
+            "maxDrawdownPct": 3.5392,
+            "trades": 14,
+            "wins": 6,
+            "fees": 5.6136,
+            "funding": -0.2635,
+            "withoutBest": -13.6195,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.843,
+            "maxDrawdownPct": 7.8778,
+            "trades": 20,
+            "wins": 10,
+            "fees": 7.9701,
+            "funding": -1.2561,
+            "withoutBest": -38.9539,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.3847,
+            "maxDrawdownPct": 7.9214,
+            "trades": 27,
+            "wins": 10,
+            "fees": 10.6033,
+            "funding": 0.8571,
+            "withoutBest": -33.9502,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -0.9908,
+            "maxDrawdownPct": 3.8601,
+            "trades": 14,
+            "wins": 5,
+            "fees": 5.6088,
+            "funding": -0.2605,
+            "withoutBest": -32.0214,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -4.0822,
+            "maxDrawdownPct": 9.1412,
+            "trades": 20,
+            "wins": 9,
+            "fees": 7.9291,
+            "funding": -1.3503,
+            "withoutBest": -61.2693,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.0555,
+            "maxDrawdownPct": 9.6553,
+            "trades": 26,
+            "wins": 8,
+            "fees": 10.0208,
+            "funding": 0.9173,
+            "withoutBest": -90.766,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 1.9254,
+            "maxDrawdownPct": 2.2991,
+            "trades": 10,
+            "wins": 6,
+            "fees": 4.0181,
+            "funding": -0.0196,
+            "withoutBest": 4.6714,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.0061,
+            "maxDrawdownPct": 4.1143,
+            "trades": 14,
+            "wins": 5,
+            "fees": 5.534,
+            "funding": 0.6747,
+            "withoutBest": -36.4079,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -0.7948,
+            "maxDrawdownPct": 2.8203,
+            "trades": 28,
+            "wins": 12,
+            "fees": 11.0472,
+            "funding": -0.1758,
+            "withoutBest": -17.3355,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": 0.2995,
+            "maxDrawdownPct": 2.8195,
+            "trades": 10,
+            "wins": 4,
+            "fees": 4.0114,
+            "funding": -0.0185,
+            "withoutBest": -10.0169,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.8522,
+            "maxDrawdownPct": 5.5995,
+            "trades": 14,
+            "wins": 3,
+            "fees": 5.4958,
+            "funding": 0.6692,
+            "withoutBest": -53.1815,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.0666,
+            "maxDrawdownPct": 5.691,
+            "trades": 28,
+            "wins": 6,
+            "fees": 10.827,
+            "funding": -0.1691,
+            "withoutBest": -58.3365,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 1.12,
+            "maxDrawdownPct": 3.2166,
+            "trades": 10,
+            "wins": 5,
+            "fees": 4.0189,
+            "funding": -0.1244,
+            "withoutBest": -9.0867,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.0693,
+            "maxDrawdownPct": 4.3121,
+            "trades": 12,
+            "wins": 6,
+            "fees": 4.7821,
+            "funding": -0.6035,
+            "withoutBest": -31.045,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.9277,
+            "maxDrawdownPct": 5.0495,
+            "trades": 22,
+            "wins": 8,
+            "fees": 8.6795,
+            "funding": -0.3996,
+            "withoutBest": -38.5552,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -0.5141,
+            "maxDrawdownPct": 3.7503,
+            "trades": 10,
+            "wins": 3,
+            "fees": 4.0115,
+            "funding": -0.1214,
+            "withoutBest": -23.8771,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -2.6353,
+            "maxDrawdownPct": 5.4833,
+            "trades": 12,
+            "wins": 6,
+            "fees": 4.762,
+            "funding": -0.6017,
+            "withoutBest": -44.9525,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.2572,
+            "maxDrawdownPct": 6.4494,
+            "trades": 21,
+            "wins": 4,
+            "fees": 8.1873,
+            "funding": -0.418,
+            "withoutBest": -68.1326,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 24,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 0.327,
+            "maxDrawdownPct": 2.9272,
+            "trades": 9,
+            "wins": 5,
+            "fees": 3.5835,
+            "funding": 0.212,
+            "withoutBest": -20.3353,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.2589,
+            "maxDrawdownPct": 8.6004,
+            "trades": 10,
+            "wins": 3,
+            "fees": 3.8172,
+            "funding": -1.3443,
+            "withoutBest": -81.6607,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.3631,
+            "maxDrawdownPct": 5.6837,
+            "trades": 20,
+            "wins": 7,
+            "fees": 7.8276,
+            "funding": 0.4581,
+            "withoutBest": -48.2652,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -1.8606,
+            "maxDrawdownPct": 3.6428,
+            "trades": 9,
+            "wins": 2,
+            "fees": 3.5815,
+            "funding": 0.1758,
+            "withoutBest": -40.0758,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -8.1902,
+            "maxDrawdownPct": 9.3692,
+            "trades": 10,
+            "wins": 2,
+            "fees": 3.8036,
+            "funding": -1.3387,
+            "withoutBest": -89.5822,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.3763,
+            "maxDrawdownPct": 6.749,
+            "trades": 19,
+            "wins": 7,
+            "fees": 7.3901,
+            "funding": 0.4094,
+            "withoutBest": -66.468,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.2494,
+            "maxDrawdownPct": 5.0103,
+            "trades": 28,
+            "wins": 13,
+            "fees": 11.1145,
+            "funding": -0.6966,
+            "withoutBest": -46.7745,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.6427,
+            "maxDrawdownPct": 9.7384,
+            "trades": 41,
+            "wins": 18,
+            "fees": 15.8944,
+            "funding": 0.4331,
+            "withoutBest": -86.1016,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.5658,
+            "maxDrawdownPct": 5.0639,
+            "trades": 68,
+            "wins": 25,
+            "fees": 26.4666,
+            "funding": 0.8857,
+            "withoutBest": -54.1415,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -7.5558,
+            "maxDrawdownPct": 8.7661,
+            "trades": 28,
+            "wins": 9,
+            "fees": 10.8723,
+            "funding": -0.6701,
+            "withoutBest": -88.1928,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -13.5557,
+            "maxDrawdownPct": 14.5605,
+            "trades": 41,
+            "wins": 12,
+            "fees": 15.4064,
+            "funding": 0.4137,
+            "withoutBest": -143.5352,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -14.3975,
+            "maxDrawdownPct": 14.494,
+            "trades": 68,
+            "wins": 16,
+            "fees": 25.1049,
+            "funding": 0.8391,
+            "withoutBest": -150.6705,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 8.2455,
+            "maxDrawdownPct": 2.5384,
+            "trades": 20,
+            "wins": 12,
+            "fees": 8.0703,
+            "funding": -0.3051,
+            "withoutBest": 62.1681,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.7357,
+            "maxDrawdownPct": 6.0226,
+            "trades": 27,
+            "wins": 10,
+            "fees": 10.59,
+            "funding": 0.6488,
+            "withoutBest": -57.574,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.3497,
+            "maxDrawdownPct": 4.3147,
+            "trades": 46,
+            "wins": 19,
+            "fees": 18.077,
+            "funding": 1.8181,
+            "withoutBest": -37.2536,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": 5.0572,
+            "maxDrawdownPct": 3.1915,
+            "trades": 19,
+            "wins": 11,
+            "fees": 7.6632,
+            "funding": -0.2866,
+            "withoutBest": 31.8791,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -7.4448,
+            "maxDrawdownPct": 9.2046,
+            "trades": 27,
+            "wins": 10,
+            "fees": 10.4141,
+            "funding": 0.6468,
+            "withoutBest": -92.9124,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -9.2757,
+            "maxDrawdownPct": 10.1071,
+            "trades": 46,
+            "wins": 13,
+            "fees": 17.448,
+            "funding": 1.7439,
+            "withoutBest": -104.6202,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 1.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": 7.9124,
+            "maxDrawdownPct": 3.8285,
+            "trades": 16,
+            "wins": 12,
+            "fees": 6.4673,
+            "funding": 0.0393,
+            "withoutBest": 59.2499,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.3076,
+            "maxDrawdownPct": 6.3389,
+            "trades": 19,
+            "wins": 10,
+            "fees": 7.4918,
+            "funding": 1.9147,
+            "withoutBest": -33.4016,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -3.3654,
+            "maxDrawdownPct": 4.9666,
+            "trades": 34,
+            "wins": 15,
+            "fees": 13.1671,
+            "funding": 2.9581,
+            "withoutBest": -47.827,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": 2.2781,
+            "maxDrawdownPct": 4.1489,
+            "trades": 15,
+            "wins": 9,
+            "fees": 6.04,
+            "funding": -0.1689,
+            "withoutBest": 3.4177,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.3432,
+            "maxDrawdownPct": 7.592,
+            "trades": 19,
+            "wins": 9,
+            "fees": 7.4505,
+            "funding": 1.8911,
+            "withoutBest": -53.6557,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -8.4193,
+            "maxDrawdownPct": 9.0099,
+            "trades": 34,
+            "wins": 14,
+            "fees": 12.8307,
+            "funding": 2.8997,
+            "withoutBest": -96.521,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 48
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -0.6189,
+            "maxDrawdownPct": 4.2696,
+            "trades": 11,
+            "wins": 4,
+            "fees": 4.436,
+            "funding": -0.1709,
+            "withoutBest": -20.6824,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -1.1434,
+            "maxDrawdownPct": 2.3889,
+            "trades": 13,
+            "wins": 7,
+            "fees": 5.1045,
+            "funding": 1.0576,
+            "withoutBest": -18.3013,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -1.3453,
+            "maxDrawdownPct": 2.182,
+            "trades": 29,
+            "wins": 16,
+            "fees": 11.4191,
+            "funding": -0.2439,
+            "withoutBest": -21.987,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -2.4077,
+            "maxDrawdownPct": 5.0931,
+            "trades": 11,
+            "wins": 4,
+            "fees": 4.4101,
+            "funding": -0.1674,
+            "withoutBest": -37.0062,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -3.1394,
+            "maxDrawdownPct": 3.8649,
+            "trades": 13,
+            "wins": 5,
+            "fees": 5.0597,
+            "funding": 1.046,
+            "withoutBest": -36.6272,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -5.7712,
+            "maxDrawdownPct": 6.2219,
+            "trades": 29,
+            "wins": 10,
+            "fees": 11.1696,
+            "funding": -0.2361,
+            "withoutBest": -64.665,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 96
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -2.9384,
+            "maxDrawdownPct": 4.6634,
+            "trades": 9,
+            "wins": 4,
+            "fees": 3.582,
+            "funding": -0.6016,
+            "withoutBest": -42.0839,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 0.6541,
+            "maxDrawdownPct": 2.6597,
+            "trades": 10,
+            "wins": 5,
+            "fees": 3.9369,
+            "funding": -0.1428,
+            "withoutBest": -9.605,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -2.9591,
+            "maxDrawdownPct": 4.1419,
+            "trades": 22,
+            "wins": 8,
+            "fees": 8.6031,
+            "funding": -0.2644,
+            "withoutBest": -43.3519,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -4.3559,
+            "maxDrawdownPct": 5.424,
+            "trades": 9,
+            "wins": 3,
+            "fees": 3.5585,
+            "funding": -0.5954,
+            "withoutBest": -54.5455,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": -0.8934,
+            "maxDrawdownPct": 3.4354,
+            "trades": 10,
+            "wins": 5,
+            "fees": 3.936,
+            "funding": -0.139,
+            "withoutBest": -23.4349,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -6.2745,
+            "maxDrawdownPct": 6.6628,
+            "trades": 22,
+            "wins": 3,
+            "fees": 8.4637,
+            "funding": -0.2576,
+            "withoutBest": -74.7506,
+            "marginStress": 0
+          }
+        }
+      }
+    },
+    {
+      "policy": {
+        "family": "momentum",
+        "window": 336,
+        "horizon": 72,
+        "threshold": 2.5,
+        "hold": 168
+      },
+      "scores": {
+        "normal": {
+          "train": {
+            "returnPct": -3.6577,
+            "maxDrawdownPct": 6.6364,
+            "trades": 8,
+            "wins": 3,
+            "fees": 3.1591,
+            "funding": -0.8947,
+            "withoutBest": -59.0172,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 4.1525,
+            "maxDrawdownPct": 1.9534,
+            "trades": 8,
+            "wins": 5,
+            "fees": 3.1488,
+            "funding": 1.5279,
+            "withoutBest": 21.8095,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -4.8338,
+            "maxDrawdownPct": 6.6825,
+            "trades": 20,
+            "wins": 6,
+            "fees": 7.761,
+            "funding": -0.3365,
+            "withoutBest": -72.8172,
+            "marginStress": 0
+          }
+        },
+        "stress": {
+          "train": {
+            "returnPct": -4.8505,
+            "maxDrawdownPct": 7.3751,
+            "trades": 8,
+            "wins": 3,
+            "fees": 3.1405,
+            "funding": -0.8872,
+            "withoutBest": -69.1432,
+            "marginStress": 0
+          },
+          "validation": {
+            "returnPct": 3.0118,
+            "maxDrawdownPct": 2.1189,
+            "trades": 8,
+            "wins": 5,
+            "fees": 3.1556,
+            "funding": 1.5229,
+            "withoutBest": 11.1282,
+            "marginStress": 0
+          },
+          "retrospective": {
+            "returnPct": -7.6605,
+            "maxDrawdownPct": 8.1206,
+            "trades": 20,
+            "wins": 4,
+            "fees": 7.6576,
+            "funding": -0.3227,
+            "withoutBest": -98.9596,
+            "marginStress": 0
+          }
+        }
+      }
+    }
+  ]
+}
