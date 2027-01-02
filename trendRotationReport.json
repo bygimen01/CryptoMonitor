@@ -1,0 +1,4522 @@
+{
+  "method": "Long-only cross-sectional momentum rotation with absolute positive momentum and EMA trend, optional BTC/breadth gate, rank retention, and optional volatility normalization. Rankings from fully closed hourly candles, executions at the next 5-minute open or after a five-minute stress delay. Fixed 200 USDT per new entry, up to 4 holdings, 0.2% fee each side, slippage and spread. Portfolio marked at 5-minute closes net of hypothetical liquidation cost. Calibration only selects the policy; 2026 has been used in prior research and is retrospective, not independent holdout. Universe fixed to available complete historical assets; ignores historical book depth and survivorship bias.",
+  "assets": [
+    "AAVE",
+    "ADA",
+    "APT",
+    "ARB",
+    "ATOM",
+    "AVAX",
+    "BCH",
+    "BNB",
+    "BTC",
+    "DOGE",
+    "DOT",
+    "ETC",
+    "ETH",
+    "FIL",
+    "HBAR",
+    "INJ",
+    "LINK",
+    "LTC",
+    "NEAR",
+    "OP",
+    "PEPE",
+    "SOL",
+    "SUI",
+    "TRX",
+    "UNI",
+    "WIF",
+    "XRP"
+  ],
+  "capital": 1000.0,
+  "positionBudget": 200.0,
+  "maxPositions": 4,
+  "periods": {
+    "calibration": [
+      "2025-01-01",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective": [
+      "2026-01-01",
+      "2026-12-29"
+    ]
+  },
+  "scenarios": {
+    "normal": [
+      0.0005,
+      0
+    ],
+    "stress": [
+      0.002,
+      1
+    ]
+  },
+  "selected": {
+    "policy": {
+      "lookbackHours": 72,
+      "rebalanceHours": 12,
+      "rankRetention": 10,
+      "marketGate": "bullish",
+      "volatilityAdjusted": true
+    },
+    "metrics": {
+      "calibration": {
+        "normal": {
+          "netPnl": -286.453715,
+          "endingEquity": 713.546285,
+          "returnPct": -28.645372,
+          "maxDrawdownPct": 40.019735,
+          "trades": 232,
+          "wins": 74,
+          "profitFactor": 0.724603,
+          "feesPaid": 185.026687,
+          "meanHoldHours": 28.91,
+          "exposurePct": 43.368
+        },
+        "stress": {
+          "netPnl": -351.008493,
+          "endingEquity": 648.991507,
+          "returnPct": -35.100849,
+          "maxDrawdownPct": 44.848239,
+          "trades": 216,
+          "wins": 65,
+          "profitFactor": 0.668892,
+          "feesPaid": 172.097267,
+          "meanHoldHours": 29.16,
+          "exposurePct": 43.366
+        }
+      },
+      "validation": {
+        "normal": {
+          "netPnl": -264.31805,
+          "endingEquity": 735.68195,
+          "returnPct": -26.431805,
+          "maxDrawdownPct": 39.868688,
+          "trades": 223,
+          "wins": 74,
+          "profitFactor": 0.71717,
+          "feesPaid": 177.871018,
+          "meanHoldHours": 28.84,
+          "exposurePct": 37.772
+        },
+        "stress": {
+          "netPnl": -382.892993,
+          "endingEquity": 617.107007,
+          "returnPct": -38.289299,
+          "maxDrawdownPct": 46.734606,
+          "trades": 220,
+          "wins": 63,
+          "profitFactor": 0.621209,
+          "feesPaid": 175.233383,
+          "meanHoldHours": 28.8,
+          "exposurePct": 37.772
+        }
+      },
+      "retrospective": {
+        "normal": {
+          "netPnl": -491.121743,
+          "endingEquity": 508.878257,
+          "returnPct": -49.112174,
+          "maxDrawdownPct": 56.849343,
+          "trades": 347,
+          "wins": 97,
+          "profitFactor": 0.629084,
+          "feesPaid": 276.616898,
+          "meanHoldHours": 28.12,
+          "exposurePct": 36.188
+        },
+        "stress": {
+          "netPnl": -632.941715,
+          "endingEquity": 367.058285,
+          "returnPct": -63.294172,
+          "maxDrawdownPct": 69.056344,
+          "trades": 282,
+          "wins": 70,
+          "profitFactor": 0.496379,
+          "feesPaid": 224.332482,
+          "meanHoldHours": 29.02,
+          "exposurePct": 36.188
+        }
+      }
+    },
+    "calibrationQualified": false,
+    "score": -48.555321
+  },
+  "calibrationQualifiedCount": 0,
+  "eligibleForPaperReview": false,
+  "rows": [
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -741.855682,
+            "endingEquity": 258.144318,
+            "returnPct": -74.185568,
+            "maxDrawdownPct": 78.335229,
+            "trades": 452,
+            "wins": 129,
+            "profitFactor": 0.580095,
+            "feesPaid": 360.114762,
+            "meanHoldHours": 14.67,
+            "exposurePct": 83.239
+          },
+          "stress": {
+            "netPnl": -796.47672,
+            "endingEquity": 203.52328,
+            "returnPct": -79.647672,
+            "maxDrawdownPct": 82.362639,
+            "trades": 389,
+            "wins": 102,
+            "profitFactor": 0.529201,
+            "feesPaid": 309.605099,
+            "meanHoldHours": 15.13,
+            "exposurePct": 83.237
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -800.169868,
+            "endingEquity": 199.830132,
+            "returnPct": -80.016987,
+            "maxDrawdownPct": 82.78693,
+            "trades": 623,
+            "wins": 184,
+            "profitFactor": 0.615588,
+            "feesPaid": 496.798447,
+            "meanHoldHours": 13.43,
+            "exposurePct": 79.891
+          },
+          "stress": {
+            "netPnl": -801.00622,
+            "endingEquity": 198.99378,
+            "returnPct": -80.100622,
+            "maxDrawdownPct": 81.926784,
+            "trades": 484,
+            "wins": 139,
+            "profitFactor": 0.562684,
+            "feesPaid": 385.596326,
+            "meanHoldHours": 14.1,
+            "exposurePct": 72.192
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -806.180521,
+            "endingEquity": 193.819479,
+            "returnPct": -80.618052,
+            "maxDrawdownPct": 84.639774,
+            "trades": 628,
+            "wins": 176,
+            "profitFactor": 0.63446,
+            "feesPaid": 500.786417,
+            "meanHoldHours": 14.92,
+            "exposurePct": 78.131
+          },
+          "stress": {
+            "netPnl": -828.138531,
+            "endingEquity": 171.861469,
+            "returnPct": -82.813853,
+            "maxDrawdownPct": 85.972664,
+            "trades": 369,
+            "wins": 79,
+            "profitFactor": 0.415138,
+            "feesPaid": 293.541585,
+            "meanHoldHours": 13.59,
+            "exposurePct": 36.464
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -104.356464
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -804.327581,
+            "endingEquity": 195.672419,
+            "returnPct": -80.432758,
+            "maxDrawdownPct": 82.66129,
+            "trades": 458,
+            "wins": 125,
+            "profitFactor": 0.509908,
+            "feesPaid": 364.789587,
+            "meanHoldHours": 14.3,
+            "exposurePct": 83.239
+          },
+          "stress": {
+            "netPnl": -806.300739,
+            "endingEquity": 193.699261,
+            "returnPct": -80.630074,
+            "maxDrawdownPct": 82.65554,
+            "trades": 364,
+            "wins": 90,
+            "profitFactor": 0.450297,
+            "feesPaid": 289.585332,
+            "meanHoldHours": 14.49,
+            "exposurePct": 71.547
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -790.034473,
+            "endingEquity": 209.965527,
+            "returnPct": -79.003447,
+            "maxDrawdownPct": 80.607748,
+            "trades": 628,
+            "wins": 183,
+            "profitFactor": 0.598598,
+            "feesPaid": 500.818774,
+            "meanHoldHours": 13.4,
+            "exposurePct": 82.244
+          },
+          "stress": {
+            "netPnl": -801.258279,
+            "endingEquity": 198.741721,
+            "returnPct": -80.125828,
+            "maxDrawdownPct": 80.674054,
+            "trades": 458,
+            "wins": 124,
+            "profitFactor": 0.515565,
+            "feesPaid": 364.795738,
+            "meanHoldHours": 14.0,
+            "exposurePct": 72.101
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -827.823611,
+            "endingEquity": 172.176389,
+            "returnPct": -82.782361,
+            "maxDrawdownPct": 85.837715,
+            "trades": 670,
+            "wins": 181,
+            "profitFactor": 0.616723,
+            "feesPaid": 534.343179,
+            "meanHoldHours": 15.02,
+            "exposurePct": 82.228
+          },
+          "stress": {
+            "netPnl": -804.363406,
+            "endingEquity": 195.636594,
+            "returnPct": -80.436341,
+            "maxDrawdownPct": 82.948274,
+            "trades": 356,
+            "wins": 74,
+            "profitFactor": 0.379776,
+            "feesPaid": 283.189188,
+            "meanHoldHours": 13.83,
+            "exposurePct": 37.063
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -105.428461
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -494.187092,
+            "endingEquity": 505.812908,
+            "returnPct": -49.418709,
+            "maxDrawdownPct": 60.781418,
+            "trades": 445,
+            "wins": 130,
+            "profitFactor": 0.694195,
+            "feesPaid": 355.011069,
+            "meanHoldHours": 11.86,
+            "exposurePct": 41.987
+          },
+          "stress": {
+            "netPnl": -649.990528,
+            "endingEquity": 350.009472,
+            "returnPct": -64.999053,
+            "maxDrawdownPct": 70.780617,
+            "trades": 384,
+            "wins": 103,
+            "profitFactor": 0.591062,
+            "feesPaid": 305.898643,
+            "meanHoldHours": 12.05,
+            "exposurePct": 41.985
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -606.298437,
+            "endingEquity": 393.701563,
+            "returnPct": -60.629844,
+            "maxDrawdownPct": 64.806462,
+            "trades": 500,
+            "wins": 150,
+            "profitFactor": 0.593897,
+            "feesPaid": 398.786573,
+            "meanHoldHours": 11.09,
+            "exposurePct": 36.775
+          },
+          "stress": {
+            "netPnl": -700.822348,
+            "endingEquity": 299.177652,
+            "returnPct": -70.082235,
+            "maxDrawdownPct": 72.355547,
+            "trades": 406,
+            "wins": 110,
+            "profitFactor": 0.504426,
+            "feesPaid": 323.396846,
+            "meanHoldHours": 11.65,
+            "exposurePct": 36.775
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -765.074461,
+            "endingEquity": 234.925539,
+            "returnPct": -76.507446,
+            "maxDrawdownPct": 80.689897,
+            "trades": 511,
+            "wins": 141,
+            "profitFactor": 0.56509,
+            "feesPaid": 407.26842,
+            "meanHoldHours": 11.35,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -801.475558,
+            "endingEquity": 198.524442,
+            "returnPct": -80.147556,
+            "maxDrawdownPct": 83.334464,
+            "trades": 408,
+            "wins": 100,
+            "profitFactor": 0.499271,
+            "feesPaid": 324.795142,
+            "meanHoldHours": 11.69,
+            "exposurePct": 31.676
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -86.233238
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -555.072148,
+            "endingEquity": 444.927852,
+            "returnPct": -55.507215,
+            "maxDrawdownPct": 61.71261,
+            "trades": 452,
+            "wins": 134,
+            "profitFactor": 0.630065,
+            "feesPaid": 360.489077,
+            "meanHoldHours": 11.41,
+            "exposurePct": 41.987
+          },
+          "stress": {
+            "netPnl": -647.020347,
+            "endingEquity": 352.979653,
+            "returnPct": -64.702035,
+            "maxDrawdownPct": 68.658505,
+            "trades": 381,
+            "wins": 95,
+            "profitFactor": 0.558572,
+            "feesPaid": 303.504585,
+            "meanHoldHours": 11.7,
+            "exposurePct": 41.985
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -602.572474,
+            "endingEquity": 397.427526,
+            "returnPct": -60.257247,
+            "maxDrawdownPct": 62.863877,
+            "trades": 508,
+            "wins": 148,
+            "profitFactor": 0.576349,
+            "feesPaid": 405.194066,
+            "meanHoldHours": 10.73,
+            "exposurePct": 36.775
+          },
+          "stress": {
+            "netPnl": -687.765218,
+            "endingEquity": 312.234782,
+            "returnPct": -68.776522,
+            "maxDrawdownPct": 69.480781,
+            "trades": 418,
+            "wins": 114,
+            "profitFactor": 0.494781,
+            "feesPaid": 333.023051,
+            "meanHoldHours": 11.17,
+            "exposurePct": 36.775
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -776.185652,
+            "endingEquity": 223.814348,
+            "returnPct": -77.618565,
+            "maxDrawdownPct": 80.3054,
+            "trades": 546,
+            "wins": 138,
+            "profitFactor": 0.522199,
+            "feesPaid": 435.246265,
+            "meanHoldHours": 10.57,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -800.900633,
+            "endingEquity": 199.099367,
+            "returnPct": -80.090063,
+            "maxDrawdownPct": 82.209641,
+            "trades": 436,
+            "wins": 98,
+            "profitFactor": 0.459976,
+            "feesPaid": 347.196384,
+            "meanHoldHours": 10.97,
+            "exposurePct": 33.149
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -85.299586
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -722.560555,
+            "endingEquity": 277.439445,
+            "returnPct": -72.256056,
+            "maxDrawdownPct": 78.100383,
+            "trades": 413,
+            "wins": 110,
+            "profitFactor": 0.580077,
+            "feesPaid": 328.953304,
+            "meanHoldHours": 16.78,
+            "exposurePct": 83.239
+          },
+          "stress": {
+            "netPnl": -790.271241,
+            "endingEquity": 209.728759,
+            "returnPct": -79.027124,
+            "maxDrawdownPct": 82.888681,
+            "trades": 361,
+            "wins": 90,
+            "profitFactor": 0.519084,
+            "feesPaid": 287.217445,
+            "meanHoldHours": 16.78,
+            "exposurePct": 83.237
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -803.459351,
+            "endingEquity": 196.540649,
+            "returnPct": -80.345935,
+            "maxDrawdownPct": 82.389486,
+            "trades": 547,
+            "wins": 150,
+            "profitFactor": 0.59684,
+            "feesPaid": 435.991611,
+            "meanHoldHours": 15.35,
+            "exposurePct": 79.348
+          },
+          "stress": {
+            "netPnl": -812.252241,
+            "endingEquity": 187.747759,
+            "returnPct": -81.225224,
+            "maxDrawdownPct": 82.335663,
+            "trades": 443,
+            "wins": 120,
+            "profitFactor": 0.5555,
+            "feesPaid": 352.773658,
+            "meanHoldHours": 15.79,
+            "exposurePct": 73.46
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -800.491719,
+            "endingEquity": 199.508281,
+            "returnPct": -80.049172,
+            "maxDrawdownPct": 84.059935,
+            "trades": 723,
+            "wins": 190,
+            "profitFactor": 0.683326,
+            "feesPaid": 576.798122,
+            "meanHoldHours": 16.89,
+            "exposurePct": 81.814
+          },
+          "stress": {
+            "netPnl": -805.052207,
+            "endingEquity": 194.947793,
+            "returnPct": -80.505221,
+            "maxDrawdownPct": 84.344965,
+            "trades": 517,
+            "wins": 122,
+            "profitFactor": 0.606616,
+            "feesPaid": 411.988323,
+            "meanHoldHours": 16.84,
+            "exposurePct": 74.263
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -103.893728
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -754.754609,
+            "endingEquity": 245.245391,
+            "returnPct": -75.475461,
+            "maxDrawdownPct": 78.129635,
+            "trades": 409,
+            "wins": 105,
+            "profitFactor": 0.499388,
+            "feesPaid": 325.688775,
+            "meanHoldHours": 16.26,
+            "exposurePct": 83.239
+          },
+          "stress": {
+            "netPnl": -803.549545,
+            "endingEquity": 196.450455,
+            "returnPct": -80.354955,
+            "maxDrawdownPct": 82.044448,
+            "trades": 352,
+            "wins": 82,
+            "profitFactor": 0.439139,
+            "feesPaid": 279.990807,
+            "meanHoldHours": 16.59,
+            "exposurePct": 77.901
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -764.542105,
+            "endingEquity": 235.457895,
+            "returnPct": -76.454211,
+            "maxDrawdownPct": 78.564249,
+            "trades": 549,
+            "wins": 154,
+            "profitFactor": 0.598131,
+            "feesPaid": 437.669608,
+            "meanHoldHours": 15.54,
+            "exposurePct": 82.244
+          },
+          "stress": {
+            "netPnl": -801.908178,
+            "endingEquity": 198.091822,
+            "returnPct": -80.190818,
+            "maxDrawdownPct": 80.971644,
+            "trades": 459,
+            "wins": 123,
+            "profitFactor": 0.552112,
+            "feesPaid": 365.594438,
+            "meanHoldHours": 16.04,
+            "exposurePct": 78.17
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -828.513208,
+            "endingEquity": 171.486792,
+            "returnPct": -82.851321,
+            "maxDrawdownPct": 85.977228,
+            "trades": 613,
+            "wins": 152,
+            "profitFactor": 0.599296,
+            "feesPaid": 488.741614,
+            "meanHoldHours": 16.55,
+            "exposurePct": 82.228
+          },
+          "stress": {
+            "netPnl": -803.548718,
+            "endingEquity": 196.451282,
+            "returnPct": -80.354872,
+            "maxDrawdownPct": 83.018741,
+            "trades": 330,
+            "wins": 62,
+            "profitFactor": 0.363284,
+            "feesPaid": 262.390738,
+            "meanHoldHours": 15.35,
+            "exposurePct": 37.063
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -104.968289
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -515.496942,
+            "endingEquity": 484.503058,
+            "returnPct": -51.549694,
+            "maxDrawdownPct": 61.243916,
+            "trades": 385,
+            "wins": 110,
+            "profitFactor": 0.673816,
+            "feesPaid": 306.968172,
+            "meanHoldHours": 13.43,
+            "exposurePct": 41.987
+          },
+          "stress": {
+            "netPnl": -615.621882,
+            "endingEquity": 384.378118,
+            "returnPct": -61.562188,
+            "maxDrawdownPct": 68.046664,
+            "trades": 356,
+            "wins": 95,
+            "profitFactor": 0.614892,
+            "feesPaid": 283.567428,
+            "meanHoldHours": 13.73,
+            "exposurePct": 41.985
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -605.671787,
+            "endingEquity": 394.328213,
+            "returnPct": -60.567179,
+            "maxDrawdownPct": 64.572215,
+            "trades": 424,
+            "wins": 122,
+            "profitFactor": 0.568387,
+            "feesPaid": 337.987586,
+            "meanHoldHours": 13.09,
+            "exposurePct": 36.775
+          },
+          "stress": {
+            "netPnl": -716.469311,
+            "endingEquity": 283.530689,
+            "returnPct": -71.646931,
+            "maxDrawdownPct": 73.918861,
+            "trades": 353,
+            "wins": 89,
+            "profitFactor": 0.471423,
+            "feesPaid": 280.965319,
+            "meanHoldHours": 13.42,
+            "exposurePct": 36.775
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -746.986905,
+            "endingEquity": 253.013095,
+            "returnPct": -74.698691,
+            "maxDrawdownPct": 79.031331,
+            "trades": 533,
+            "wins": 152,
+            "profitFactor": 0.595871,
+            "feesPaid": 424.904738,
+            "meanHoldHours": 13.07,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -804.697953,
+            "endingEquity": 195.302047,
+            "returnPct": -80.469795,
+            "maxDrawdownPct": 83.753109,
+            "trades": 424,
+            "wins": 108,
+            "profitFactor": 0.517875,
+            "feesPaid": 337.588736,
+            "meanHoldHours": 13.1,
+            "exposurePct": 34.899
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -81.976187
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -512.292464,
+            "endingEquity": 487.707536,
+            "returnPct": -51.229246,
+            "maxDrawdownPct": 56.756719,
+            "trades": 390,
+            "wins": 112,
+            "profitFactor": 0.628171,
+            "feesPaid": 310.97461,
+            "meanHoldHours": 13.18,
+            "exposurePct": 41.987
+          },
+          "stress": {
+            "netPnl": -618.286386,
+            "endingEquity": 381.713614,
+            "returnPct": -61.828639,
+            "maxDrawdownPct": 65.446003,
+            "trades": 354,
+            "wins": 88,
+            "profitFactor": 0.561815,
+            "feesPaid": 281.962082,
+            "meanHoldHours": 13.33,
+            "exposurePct": 41.985
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -560.09465,
+            "endingEquity": 439.90535,
+            "returnPct": -56.009465,
+            "maxDrawdownPct": 59.245126,
+            "trades": 441,
+            "wins": 128,
+            "profitFactor": 0.580511,
+            "feesPaid": 351.678977,
+            "meanHoldHours": 12.85,
+            "exposurePct": 36.775
+          },
+          "stress": {
+            "netPnl": -661.688404,
+            "endingEquity": 338.311596,
+            "returnPct": -66.16884,
+            "maxDrawdownPct": 67.57687,
+            "trades": 369,
+            "wins": 101,
+            "profitFactor": 0.489908,
+            "feesPaid": 293.875152,
+            "meanHoldHours": 13.07,
+            "exposurePct": 36.775
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -752.052863,
+            "endingEquity": 247.947137,
+            "returnPct": -75.205286,
+            "maxDrawdownPct": 78.003942,
+            "trades": 526,
+            "wins": 128,
+            "profitFactor": 0.538676,
+            "feesPaid": 419.294563,
+            "meanHoldHours": 12.31,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -800.137044,
+            "endingEquity": 199.862956,
+            "returnPct": -80.013704,
+            "maxDrawdownPct": 82.006974,
+            "trades": 403,
+            "wins": 89,
+            "profitFactor": 0.444687,
+            "feesPaid": 320.797809,
+            "meanHoldHours": 12.47,
+            "exposurePct": 34.669
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -81.46244
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -731.941641,
+            "endingEquity": 268.058359,
+            "returnPct": -73.194164,
+            "maxDrawdownPct": 75.399079,
+            "trades": 286,
+            "wins": 91,
+            "profitFactor": 0.533364,
+            "feesPaid": 227.334098,
+            "meanHoldHours": 22.03,
+            "exposurePct": 82.595
+          },
+          "stress": {
+            "netPnl": -792.754717,
+            "endingEquity": 207.245283,
+            "returnPct": -79.275472,
+            "maxDrawdownPct": 80.349099,
+            "trades": 267,
+            "wins": 83,
+            "profitFactor": 0.491041,
+            "feesPaid": 212.012168,
+            "meanHoldHours": 22.38,
+            "exposurePct": 82.593
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -670.743584,
+            "endingEquity": 329.256416,
+            "returnPct": -67.074358,
+            "maxDrawdownPct": 70.652215,
+            "trades": 442,
+            "wins": 149,
+            "profitFactor": 0.641149,
+            "feesPaid": 352.257239,
+            "meanHoldHours": 21.39,
+            "exposurePct": 83.15
+          },
+          "stress": {
+            "netPnl": -801.383695,
+            "endingEquity": 198.616305,
+            "returnPct": -80.138369,
+            "maxDrawdownPct": 81.699806,
+            "trades": 390,
+            "wins": 119,
+            "profitFactor": 0.551494,
+            "feesPaid": 310.395269,
+            "meanHoldHours": 21.54,
+            "exposurePct": 82.88
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -800.724254,
+            "endingEquity": 199.275746,
+            "returnPct": -80.072425,
+            "maxDrawdownPct": 84.282449,
+            "trades": 667,
+            "wins": 204,
+            "profitFactor": 0.707556,
+            "feesPaid": 531.997477,
+            "meanHoldHours": 23.39,
+            "exposurePct": 83.978
+          },
+          "stress": {
+            "netPnl": -819.763483,
+            "endingEquity": 180.236517,
+            "returnPct": -81.976348,
+            "maxDrawdownPct": 85.674177,
+            "trades": 452,
+            "wins": 117,
+            "profitFactor": 0.610217,
+            "feesPaid": 359.958634,
+            "meanHoldHours": 23.42,
+            "exposurePct": 78.315
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -103.380202
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -773.541253,
+            "endingEquity": 226.458747,
+            "returnPct": -77.354125,
+            "maxDrawdownPct": 79.188352,
+            "trades": 318,
+            "wins": 96,
+            "profitFactor": 0.489653,
+            "feesPaid": 252.850835,
+            "meanHoldHours": 21.17,
+            "exposurePct": 82.595
+          },
+          "stress": {
+            "netPnl": -806.604119,
+            "endingEquity": 193.395881,
+            "returnPct": -80.660412,
+            "maxDrawdownPct": 81.682951,
+            "trades": 271,
+            "wins": 68,
+            "profitFactor": 0.425929,
+            "feesPaid": 215.184426,
+            "meanHoldHours": 20.99,
+            "exposurePct": 75.691
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -637.662794,
+            "endingEquity": 362.337206,
+            "returnPct": -63.766279,
+            "maxDrawdownPct": 66.769095,
+            "trades": 443,
+            "wins": 148,
+            "profitFactor": 0.646127,
+            "feesPaid": 353.123536,
+            "meanHoldHours": 20.75,
+            "exposurePct": 83.15
+          },
+          "stress": {
+            "netPnl": -757.238259,
+            "endingEquity": 242.761741,
+            "returnPct": -75.723826,
+            "maxDrawdownPct": 76.781471,
+            "trades": 386,
+            "wins": 121,
+            "profitFactor": 0.543408,
+            "feesPaid": 307.283724,
+            "meanHoldHours": 20.7,
+            "exposurePct": 83.148
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -785.088488,
+            "endingEquity": 214.911512,
+            "returnPct": -78.508849,
+            "maxDrawdownPct": 82.003122,
+            "trades": 684,
+            "wins": 210,
+            "profitFactor": 0.699871,
+            "feesPaid": 545.628865,
+            "meanHoldHours": 23.16,
+            "exposurePct": 88.536
+          },
+          "stress": {
+            "netPnl": -802.906611,
+            "endingEquity": 197.093389,
+            "returnPct": -80.290661,
+            "maxDrawdownPct": 83.466148,
+            "trades": 431,
+            "wins": 112,
+            "profitFactor": 0.55463,
+            "feesPaid": 343.192348,
+            "meanHoldHours": 22.5,
+            "exposurePct": 78.039
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -105.165297
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -197.954853,
+            "endingEquity": 802.045147,
+            "returnPct": -19.795485,
+            "maxDrawdownPct": 37.236606,
+            "trades": 340,
+            "wins": 115,
+            "profitFactor": 0.869966,
+            "feesPaid": 271.604385,
+            "meanHoldHours": 19.94,
+            "exposurePct": 42.816
+          },
+          "stress": {
+            "netPnl": -408.411957,
+            "endingEquity": 591.588043,
+            "returnPct": -40.841196,
+            "maxDrawdownPct": 46.348311,
+            "trades": 307,
+            "wins": 97,
+            "profitFactor": 0.738819,
+            "feesPaid": 244.782522,
+            "meanHoldHours": 20.13,
+            "exposurePct": 42.814
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -433.148885,
+            "endingEquity": 566.851115,
+            "returnPct": -43.314888,
+            "maxDrawdownPct": 52.724316,
+            "trades": 310,
+            "wins": 113,
+            "profitFactor": 0.641231,
+            "feesPaid": 247.132958,
+            "meanHoldHours": 19.97,
+            "exposurePct": 38.043
+          },
+          "stress": {
+            "netPnl": -547.071048,
+            "endingEquity": 452.928952,
+            "returnPct": -54.707105,
+            "maxDrawdownPct": 59.576082,
+            "trades": 291,
+            "wins": 88,
+            "profitFactor": 0.558426,
+            "feesPaid": 231.704596,
+            "meanHoldHours": 20.12,
+            "exposurePct": 38.043
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -633.751095,
+            "endingEquity": 366.248905,
+            "returnPct": -63.375109,
+            "maxDrawdownPct": 69.246929,
+            "trades": 460,
+            "wins": 145,
+            "profitFactor": 0.633053,
+            "feesPaid": 366.73143,
+            "meanHoldHours": 19.02,
+            "exposurePct": 36.326
+          },
+          "stress": {
+            "netPnl": -669.020168,
+            "endingEquity": 330.979832,
+            "returnPct": -66.902017,
+            "maxDrawdownPct": 71.728099,
+            "trades": 379,
+            "wins": 108,
+            "profitFactor": 0.577938,
+            "feesPaid": 301.860491,
+            "meanHoldHours": 19.09,
+            "exposurePct": 36.326
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -54.745689
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -308.012965,
+            "endingEquity": 691.987035,
+            "returnPct": -30.801297,
+            "maxDrawdownPct": 39.377765,
+            "trades": 342,
+            "wins": 118,
+            "profitFactor": 0.770509,
+            "feesPaid": 272.983834,
+            "meanHoldHours": 19.09,
+            "exposurePct": 42.816
+          },
+          "stress": {
+            "netPnl": -450.202945,
+            "endingEquity": 549.797055,
+            "returnPct": -45.020295,
+            "maxDrawdownPct": 50.025456,
+            "trades": 319,
+            "wins": 95,
+            "profitFactor": 0.67738,
+            "feesPaid": 254.29881,
+            "meanHoldHours": 19.18,
+            "exposurePct": 42.814
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -434.85231,
+            "endingEquity": 565.14769,
+            "returnPct": -43.485231,
+            "maxDrawdownPct": 50.16812,
+            "trades": 328,
+            "wins": 108,
+            "profitFactor": 0.63019,
+            "feesPaid": 261.529602,
+            "meanHoldHours": 18.55,
+            "exposurePct": 38.043
+          },
+          "stress": {
+            "netPnl": -559.64702,
+            "endingEquity": 440.35298,
+            "returnPct": -55.964702,
+            "maxDrawdownPct": 59.04671,
+            "trades": 304,
+            "wins": 86,
+            "profitFactor": 0.542827,
+            "feesPaid": 242.079436,
+            "meanHoldHours": 18.67,
+            "exposurePct": 38.043
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -572.383899,
+            "endingEquity": 427.616101,
+            "returnPct": -57.23839,
+            "maxDrawdownPct": 61.766514,
+            "trades": 437,
+            "wins": 129,
+            "profitFactor": 0.616238,
+            "feesPaid": 348.454336,
+            "meanHoldHours": 18.4,
+            "exposurePct": 36.326
+          },
+          "stress": {
+            "netPnl": -716.819464,
+            "endingEquity": 283.180536,
+            "returnPct": -71.681946,
+            "maxDrawdownPct": 74.370507,
+            "trades": 379,
+            "wins": 100,
+            "profitFactor": 0.508031,
+            "feesPaid": 301.764701,
+            "meanHoldHours": 18.49,
+            "exposurePct": 36.326
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -60.027932
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -610.192904,
+            "endingEquity": 389.807096,
+            "returnPct": -61.01929,
+            "maxDrawdownPct": 68.796507,
+            "trades": 319,
+            "wins": 94,
+            "profitFactor": 0.633415,
+            "feesPaid": 253.978189,
+            "meanHoldHours": 25.28,
+            "exposurePct": 82.595
+          },
+          "stress": {
+            "netPnl": -756.974475,
+            "endingEquity": 243.025525,
+            "returnPct": -75.697448,
+            "maxDrawdownPct": 80.738209,
+            "trades": 243,
+            "wins": 65,
+            "profitFactor": 0.486793,
+            "feesPaid": 192.883795,
+            "meanHoldHours": 25.38,
+            "exposurePct": 82.593
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -665.894222,
+            "endingEquity": 334.105778,
+            "returnPct": -66.589422,
+            "maxDrawdownPct": 69.941143,
+            "trades": 388,
+            "wins": 120,
+            "profitFactor": 0.627343,
+            "feesPaid": 309.066784,
+            "meanHoldHours": 23.66,
+            "exposurePct": 83.15
+          },
+          "stress": {
+            "netPnl": -783.899358,
+            "endingEquity": 216.100642,
+            "returnPct": -78.389936,
+            "maxDrawdownPct": 80.16505,
+            "trades": 348,
+            "wins": 103,
+            "profitFactor": 0.545155,
+            "feesPaid": 276.830173,
+            "meanHoldHours": 23.76,
+            "exposurePct": 83.148
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -797.8307,
+            "endingEquity": 202.1693,
+            "returnPct": -79.78307,
+            "maxDrawdownPct": 83.892349,
+            "trades": 624,
+            "wins": 179,
+            "profitFactor": 0.701263,
+            "feesPaid": 497.603138,
+            "meanHoldHours": 25.79,
+            "exposurePct": 88.536
+          },
+          "stress": {
+            "netPnl": -801.898844,
+            "endingEquity": 198.101156,
+            "returnPct": -80.189884,
+            "maxDrawdownPct": 84.138868,
+            "trades": 445,
+            "wins": 110,
+            "profitFactor": 0.615849,
+            "feesPaid": 354.394412,
+            "meanHoldHours": 25.21,
+            "exposurePct": 78.039
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -99.918911
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -756.101222,
+            "endingEquity": 243.898778,
+            "returnPct": -75.610122,
+            "maxDrawdownPct": 77.31865,
+            "trades": 268,
+            "wins": 75,
+            "profitFactor": 0.460832,
+            "feesPaid": 212.885625,
+            "meanHoldHours": 23.15,
+            "exposurePct": 82.595
+          },
+          "stress": {
+            "netPnl": -807.525166,
+            "endingEquity": 192.474834,
+            "returnPct": -80.752517,
+            "maxDrawdownPct": 81.772418,
+            "trades": 245,
+            "wins": 57,
+            "profitFactor": 0.411648,
+            "feesPaid": 194.382497,
+            "meanHoldHours": 23.17,
+            "exposurePct": 75.691
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -611.862742,
+            "endingEquity": 388.137258,
+            "returnPct": -61.186274,
+            "maxDrawdownPct": 65.56691,
+            "trades": 422,
+            "wins": 135,
+            "profitFactor": 0.659222,
+            "feesPaid": 336.375173,
+            "meanHoldHours": 23.26,
+            "exposurePct": 83.15
+          },
+          "stress": {
+            "netPnl": -742.554735,
+            "endingEquity": 257.445265,
+            "returnPct": -74.255474,
+            "maxDrawdownPct": 76.269977,
+            "trades": 362,
+            "wins": 110,
+            "profitFactor": 0.564466,
+            "feesPaid": 288.113073,
+            "meanHoldHours": 23.6,
+            "exposurePct": 83.148
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -793.154147,
+            "endingEquity": 206.845853,
+            "returnPct": -79.315415,
+            "maxDrawdownPct": 82.724119,
+            "trades": 614,
+            "wins": 180,
+            "profitFactor": 0.671728,
+            "feesPaid": 489.612478,
+            "meanHoldHours": 25.5,
+            "exposurePct": 88.536
+          },
+          "stress": {
+            "netPnl": -800.204051,
+            "endingEquity": 199.795949,
+            "returnPct": -80.020405,
+            "maxDrawdownPct": 83.302929,
+            "trades": 468,
+            "wins": 117,
+            "profitFactor": 0.603399,
+            "feesPaid": 372.797882,
+            "meanHoldHours": 24.92,
+            "exposurePct": 78.039
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -105.284242
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -228.016074,
+            "endingEquity": 771.983926,
+            "returnPct": -22.801607,
+            "maxDrawdownPct": 39.445912,
+            "trades": 304,
+            "wins": 105,
+            "profitFactor": 0.846036,
+            "feesPaid": 242.744027,
+            "meanHoldHours": 22.74,
+            "exposurePct": 42.816
+          },
+          "stress": {
+            "netPnl": -389.957289,
+            "endingEquity": 610.042711,
+            "returnPct": -38.995729,
+            "maxDrawdownPct": 49.662912,
+            "trades": 275,
+            "wins": 88,
+            "profitFactor": 0.73731,
+            "feesPaid": 219.219402,
+            "meanHoldHours": 22.95,
+            "exposurePct": 42.814
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -434.32195,
+            "endingEquity": 565.67805,
+            "returnPct": -43.432195,
+            "maxDrawdownPct": 51.893116,
+            "trades": 269,
+            "wins": 91,
+            "profitFactor": 0.620381,
+            "feesPaid": 214.330476,
+            "meanHoldHours": 22.75,
+            "exposurePct": 38.043
+          },
+          "stress": {
+            "netPnl": -534.094817,
+            "endingEquity": 465.905183,
+            "returnPct": -53.409482,
+            "maxDrawdownPct": 58.373727,
+            "trades": 256,
+            "wins": 78,
+            "profitFactor": 0.546892,
+            "feesPaid": 203.730489,
+            "meanHoldHours": 22.97,
+            "exposurePct": 38.043
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -567.080343,
+            "endingEquity": 432.919657,
+            "returnPct": -56.708034,
+            "maxDrawdownPct": 63.681153,
+            "trades": 457,
+            "wins": 139,
+            "profitFactor": 0.674069,
+            "feesPaid": 364.465029,
+            "meanHoldHours": 20.95,
+            "exposurePct": 36.326
+          },
+          "stress": {
+            "netPnl": -640.542389,
+            "endingEquity": 359.457611,
+            "returnPct": -64.054239,
+            "maxDrawdownPct": 69.256048,
+            "trades": 369,
+            "wins": 102,
+            "profitFactor": 0.587984,
+            "feesPaid": 293.917529,
+            "meanHoldHours": 21.17,
+            "exposurePct": 36.326
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -53.894603
+    },
+    {
+      "policy": {
+        "lookbackHours": 24,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -322.085482,
+            "endingEquity": 677.914518,
+            "returnPct": -32.208548,
+            "maxDrawdownPct": 38.692266,
+            "trades": 311,
+            "wins": 104,
+            "profitFactor": 0.755273,
+            "feesPaid": 248.155533,
+            "meanHoldHours": 20.84,
+            "exposurePct": 42.816
+          },
+          "stress": {
+            "netPnl": -432.154558,
+            "endingEquity": 567.845442,
+            "returnPct": -43.215456,
+            "maxDrawdownPct": 46.788476,
+            "trades": 288,
+            "wins": 90,
+            "profitFactor": 0.677369,
+            "feesPaid": 229.53488,
+            "meanHoldHours": 21.21,
+            "exposurePct": 42.814
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -422.671136,
+            "endingEquity": 577.328864,
+            "returnPct": -42.267114,
+            "maxDrawdownPct": 50.890549,
+            "trades": 293,
+            "wins": 91,
+            "profitFactor": 0.629089,
+            "feesPaid": 233.553901,
+            "meanHoldHours": 21.09,
+            "exposurePct": 38.043
+          },
+          "stress": {
+            "netPnl": -537.546648,
+            "endingEquity": 462.453352,
+            "returnPct": -53.754665,
+            "maxDrawdownPct": 57.982517,
+            "trades": 277,
+            "wins": 79,
+            "profitFactor": 0.547745,
+            "feesPaid": 220.523639,
+            "meanHoldHours": 21.14,
+            "exposurePct": 38.043
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -605.302807,
+            "endingEquity": 394.697193,
+            "returnPct": -60.530281,
+            "maxDrawdownPct": 64.859929,
+            "trades": 396,
+            "wins": 109,
+            "profitFactor": 0.568062,
+            "feesPaid": 315.588236,
+            "meanHoldHours": 20.09,
+            "exposurePct": 36.326
+          },
+          "stress": {
+            "netPnl": -713.532664,
+            "endingEquity": 286.467336,
+            "returnPct": -71.353266,
+            "maxDrawdownPct": 74.188341,
+            "trades": 352,
+            "wins": 87,
+            "profitFactor": 0.487024,
+            "feesPaid": 280.171201,
+            "meanHoldHours": 20.05,
+            "exposurePct": 36.326
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -57.251999
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -701.464017,
+            "endingEquity": 298.535983,
+            "returnPct": -70.146402,
+            "maxDrawdownPct": 74.496154,
+            "trades": 297,
+            "wins": 80,
+            "profitFactor": 0.467006,
+            "feesPaid": 236.195211,
+            "meanHoldHours": 22.65,
+            "exposurePct": 81.95
+          },
+          "stress": {
+            "netPnl": -776.755125,
+            "endingEquity": 223.244875,
+            "returnPct": -77.675513,
+            "maxDrawdownPct": 80.538047,
+            "trades": 259,
+            "wins": 61,
+            "profitFactor": 0.396178,
+            "feesPaid": 205.644205,
+            "meanHoldHours": 23.04,
+            "exposurePct": 81.948
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -729.369073,
+            "endingEquity": 270.630927,
+            "returnPct": -72.936907,
+            "maxDrawdownPct": 75.434213,
+            "trades": 423,
+            "wins": 112,
+            "profitFactor": 0.592423,
+            "feesPaid": 336.939692,
+            "meanHoldHours": 20.38,
+            "exposurePct": 80.886
+          },
+          "stress": {
+            "netPnl": -803.860078,
+            "endingEquity": 196.139922,
+            "returnPct": -80.386008,
+            "maxDrawdownPct": 80.994912,
+            "trades": 338,
+            "wins": 78,
+            "profitFactor": 0.489582,
+            "feesPaid": 268.79014,
+            "meanHoldHours": 20.24,
+            "exposurePct": 71.92
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -800.914288,
+            "endingEquity": 199.085712,
+            "returnPct": -80.091429,
+            "maxDrawdownPct": 84.583845,
+            "trades": 575,
+            "wins": 134,
+            "profitFactor": 0.659634,
+            "feesPaid": 458.396801,
+            "meanHoldHours": 24.0,
+            "exposurePct": 82.597
+          },
+          "stress": {
+            "netPnl": -811.145421,
+            "endingEquity": 188.854579,
+            "returnPct": -81.114542,
+            "maxDrawdownPct": 85.405373,
+            "trades": 361,
+            "wins": 72,
+            "profitFactor": 0.545008,
+            "feesPaid": 287.175613,
+            "meanHoldHours": 24.44,
+            "exposurePct": 71.225
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -101.836927
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -619.253164,
+            "endingEquity": 380.746836,
+            "returnPct": -61.925316,
+            "maxDrawdownPct": 68.27918,
+            "trades": 362,
+            "wins": 99,
+            "profitFactor": 0.560135,
+            "feesPaid": 288.36017,
+            "meanHoldHours": 22.25,
+            "exposurePct": 81.95
+          },
+          "stress": {
+            "netPnl": -723.127953,
+            "endingEquity": 276.872047,
+            "returnPct": -72.312795,
+            "maxDrawdownPct": 76.478303,
+            "trades": 287,
+            "wins": 71,
+            "profitFactor": 0.431353,
+            "feesPaid": 228.151764,
+            "meanHoldHours": 22.87,
+            "exposurePct": 81.948
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -697.862826,
+            "endingEquity": 302.137174,
+            "returnPct": -69.786283,
+            "maxDrawdownPct": 71.934659,
+            "trades": 449,
+            "wins": 114,
+            "profitFactor": 0.585892,
+            "feesPaid": 357.802914,
+            "meanHoldHours": 19.63,
+            "exposurePct": 80.886
+          },
+          "stress": {
+            "netPnl": -806.35548,
+            "endingEquity": 193.64452,
+            "returnPct": -80.635548,
+            "maxDrawdownPct": 80.936618,
+            "trades": 355,
+            "wins": 78,
+            "profitFactor": 0.459413,
+            "feesPaid": 282.385193,
+            "meanHoldHours": 20.11,
+            "exposurePct": 76.721
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -808.337984,
+            "endingEquity": 191.662016,
+            "returnPct": -80.833798,
+            "maxDrawdownPct": 84.236035,
+            "trades": 663,
+            "wins": 157,
+            "profitFactor": 0.681005,
+            "feesPaid": 528.782206,
+            "meanHoldHours": 23.54,
+            "exposurePct": 83.149
+          },
+          "stress": {
+            "netPnl": -805.091332,
+            "endingEquity": 194.908668,
+            "returnPct": -80.509133,
+            "maxDrawdownPct": 83.874422,
+            "trades": 463,
+            "wins": 102,
+            "profitFactor": 0.586831,
+            "feesPaid": 368.788072,
+            "meanHoldHours": 24.37,
+            "exposurePct": 72.698
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -95.256286
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -429.469564,
+            "endingEquity": 570.530436,
+            "returnPct": -42.946956,
+            "maxDrawdownPct": 55.000989,
+            "trades": 348,
+            "wins": 96,
+            "profitFactor": 0.689449,
+            "feesPaid": 277.540453,
+            "meanHoldHours": 15.56,
+            "exposurePct": 42.171
+          },
+          "stress": {
+            "netPnl": -538.09916,
+            "endingEquity": 461.90084,
+            "returnPct": -53.809916,
+            "maxDrawdownPct": 61.247934,
+            "trades": 304,
+            "wins": 76,
+            "profitFactor": 0.607964,
+            "feesPaid": 242.122618,
+            "meanHoldHours": 16.08,
+            "exposurePct": 42.169
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -604.429667,
+            "endingEquity": 395.570333,
+            "returnPct": -60.442967,
+            "maxDrawdownPct": 63.186616,
+            "trades": 374,
+            "wins": 107,
+            "profitFactor": 0.534972,
+            "feesPaid": 297.989915,
+            "meanHoldHours": 14.72,
+            "exposurePct": 36.685
+          },
+          "stress": {
+            "netPnl": -668.124515,
+            "endingEquity": 331.875485,
+            "returnPct": -66.812451,
+            "maxDrawdownPct": 67.985978,
+            "trades": 305,
+            "wins": 78,
+            "profitFactor": 0.445433,
+            "feesPaid": 242.662049,
+            "meanHoldHours": 15.11,
+            "exposurePct": 36.685
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -644.98297,
+            "endingEquity": 355.01703,
+            "returnPct": -64.498297,
+            "maxDrawdownPct": 72.764942,
+            "trades": 501,
+            "wins": 131,
+            "profitFactor": 0.645131,
+            "feesPaid": 399.509052,
+            "meanHoldHours": 15.33,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -800.294318,
+            "endingEquity": 199.705682,
+            "returnPct": -80.029432,
+            "maxDrawdownPct": 84.771769,
+            "trades": 381,
+            "wins": 84,
+            "profitFactor": 0.518376,
+            "feesPaid": 303.197423,
+            "meanHoldHours": 15.69,
+            "exposurePct": 34.116
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -72.184296
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -500.8051,
+            "endingEquity": 499.1949,
+            "returnPct": -50.08051,
+            "maxDrawdownPct": 58.333996,
+            "trades": 377,
+            "wins": 108,
+            "profitFactor": 0.632949,
+            "feesPaid": 300.597589,
+            "meanHoldHours": 14.73,
+            "exposurePct": 42.171
+          },
+          "stress": {
+            "netPnl": -610.807397,
+            "endingEquity": 389.192603,
+            "returnPct": -61.08074,
+            "maxDrawdownPct": 67.346247,
+            "trades": 321,
+            "wins": 83,
+            "profitFactor": 0.535813,
+            "feesPaid": 255.576964,
+            "meanHoldHours": 15.11,
+            "exposurePct": 42.169
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -521.933968,
+            "endingEquity": 478.066032,
+            "returnPct": -52.193397,
+            "maxDrawdownPct": 55.307567,
+            "trades": 414,
+            "wins": 116,
+            "profitFactor": 0.569156,
+            "feesPaid": 330.155365,
+            "meanHoldHours": 13.91,
+            "exposurePct": 36.685
+          },
+          "stress": {
+            "netPnl": -613.602377,
+            "endingEquity": 386.397623,
+            "returnPct": -61.360238,
+            "maxDrawdownPct": 62.806904,
+            "trades": 348,
+            "wins": 82,
+            "profitFactor": 0.477338,
+            "feesPaid": 277.17145,
+            "meanHoldHours": 14.36,
+            "exposurePct": 36.685
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -694.874738,
+            "endingEquity": 305.125262,
+            "returnPct": -69.487474,
+            "maxDrawdownPct": 75.006565,
+            "trades": 553,
+            "wins": 134,
+            "profitFactor": 0.591853,
+            "feesPaid": 441.009235,
+            "meanHoldHours": 14.42,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -787.575772,
+            "endingEquity": 212.424228,
+            "returnPct": -78.757577,
+            "maxDrawdownPct": 82.552628,
+            "trades": 478,
+            "wins": 109,
+            "profitFactor": 0.526828,
+            "feesPaid": 380.823221,
+            "meanHoldHours": 14.85,
+            "exposurePct": 36.694
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -81.284614
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -598.740993,
+            "endingEquity": 401.259007,
+            "returnPct": -59.874099,
+            "maxDrawdownPct": 68.457834,
+            "trades": 320,
+            "wins": 81,
+            "profitFactor": 0.579783,
+            "feesPaid": 254.801142,
+            "meanHoldHours": 24.82,
+            "exposurePct": 81.95
+          },
+          "stress": {
+            "netPnl": -687.078831,
+            "endingEquity": 312.921169,
+            "returnPct": -68.707883,
+            "maxDrawdownPct": 74.553102,
+            "trades": 252,
+            "wins": 61,
+            "profitFactor": 0.463097,
+            "feesPaid": 200.223895,
+            "meanHoldHours": 25.6,
+            "exposurePct": 81.948
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -730.795345,
+            "endingEquity": 269.204655,
+            "returnPct": -73.079534,
+            "maxDrawdownPct": 75.382723,
+            "trades": 385,
+            "wins": 93,
+            "profitFactor": 0.581365,
+            "feesPaid": 306.536712,
+            "meanHoldHours": 22.92,
+            "exposurePct": 80.886
+          },
+          "stress": {
+            "netPnl": -807.088667,
+            "endingEquity": 192.911333,
+            "returnPct": -80.708867,
+            "maxDrawdownPct": 81.240468,
+            "trades": 308,
+            "wins": 67,
+            "profitFactor": 0.485675,
+            "feesPaid": 244.783573,
+            "meanHoldHours": 23.0,
+            "exposurePct": 71.83
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -759.308589,
+            "endingEquity": 240.691411,
+            "returnPct": -75.930859,
+            "maxDrawdownPct": 81.141684,
+            "trades": 601,
+            "wins": 127,
+            "profitFactor": 0.700874,
+            "feesPaid": 479.280263,
+            "meanHoldHours": 26.2,
+            "exposurePct": 88.812
+          },
+          "stress": {
+            "netPnl": -804.054402,
+            "endingEquity": 195.945598,
+            "returnPct": -80.40544,
+            "maxDrawdownPct": 84.249404,
+            "trades": 356,
+            "wins": 68,
+            "profitFactor": 0.541468,
+            "feesPaid": 283.189808,
+            "meanHoldHours": 26.2,
+            "exposurePct": 72.698
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -91.073814
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -639.684184,
+            "endingEquity": 360.315816,
+            "returnPct": -63.968418,
+            "maxDrawdownPct": 69.131485,
+            "trades": 305,
+            "wins": 80,
+            "profitFactor": 0.509167,
+            "feesPaid": 242.719044,
+            "meanHoldHours": 26.02,
+            "exposurePct": 81.95
+          },
+          "stress": {
+            "netPnl": -709.205881,
+            "endingEquity": 290.794119,
+            "returnPct": -70.920588,
+            "maxDrawdownPct": 74.697325,
+            "trades": 256,
+            "wins": 59,
+            "profitFactor": 0.411625,
+            "feesPaid": 203.379565,
+            "meanHoldHours": 26.06,
+            "exposurePct": 81.948
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -637.600238,
+            "endingEquity": 362.399762,
+            "returnPct": -63.760024,
+            "maxDrawdownPct": 66.45862,
+            "trades": 393,
+            "wins": 90,
+            "profitFactor": 0.609238,
+            "feesPaid": 313.123502,
+            "meanHoldHours": 23.31,
+            "exposurePct": 80.886
+          },
+          "stress": {
+            "netPnl": -738.454849,
+            "endingEquity": 261.545151,
+            "returnPct": -73.845485,
+            "maxDrawdownPct": 74.616803,
+            "trades": 349,
+            "wins": 77,
+            "profitFactor": 0.537903,
+            "feesPaid": 277.721247,
+            "meanHoldHours": 24.53,
+            "exposurePct": 80.884
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -717.430324,
+            "endingEquity": 282.569676,
+            "returnPct": -71.743032,
+            "maxDrawdownPct": 79.004333,
+            "trades": 620,
+            "wins": 138,
+            "profitFactor": 0.708433,
+            "feesPaid": 494.564248,
+            "meanHoldHours": 27.68,
+            "exposurePct": 88.812
+          },
+          "stress": {
+            "netPnl": -801.114487,
+            "endingEquity": 198.885513,
+            "returnPct": -80.111449,
+            "maxDrawdownPct": 84.067622,
+            "trades": 445,
+            "wins": 90,
+            "profitFactor": 0.596884,
+            "feesPaid": 354.395984,
+            "meanHoldHours": 27.98,
+            "exposurePct": 75.506
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -93.329786
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -436.522272,
+            "endingEquity": 563.477728,
+            "returnPct": -43.652227,
+            "maxDrawdownPct": 55.196062,
+            "trades": 308,
+            "wins": 91,
+            "profitFactor": 0.664026,
+            "feesPaid": 245.526191,
+            "meanHoldHours": 17.57,
+            "exposurePct": 42.171
+          },
+          "stress": {
+            "netPnl": -550.552306,
+            "endingEquity": 449.447694,
+            "returnPct": -55.055231,
+            "maxDrawdownPct": 64.131704,
+            "trades": 281,
+            "wins": 78,
+            "profitFactor": 0.58446,
+            "feesPaid": 223.697588,
+            "meanHoldHours": 17.82,
+            "exposurePct": 42.169
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -545.019308,
+            "endingEquity": 454.980692,
+            "returnPct": -54.501931,
+            "maxDrawdownPct": 58.460358,
+            "trades": 338,
+            "wins": 93,
+            "profitFactor": 0.572667,
+            "feesPaid": 269.308859,
+            "meanHoldHours": 16.75,
+            "exposurePct": 36.685
+          },
+          "stress": {
+            "netPnl": -632.336372,
+            "endingEquity": 367.663628,
+            "returnPct": -63.233637,
+            "maxDrawdownPct": 65.574727,
+            "trades": 299,
+            "wins": 75,
+            "profitFactor": 0.504116,
+            "feesPaid": 237.93375,
+            "meanHoldHours": 17.19,
+            "exposurePct": 36.685
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -626.207177,
+            "endingEquity": 373.792823,
+            "returnPct": -62.620718,
+            "maxDrawdownPct": 71.364767,
+            "trades": 469,
+            "wins": 115,
+            "profitFactor": 0.644664,
+            "feesPaid": 373.946577,
+            "meanHoldHours": 16.65,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -711.979784,
+            "endingEquity": 288.020216,
+            "returnPct": -71.197978,
+            "maxDrawdownPct": 77.904406,
+            "trades": 410,
+            "wins": 91,
+            "profitFactor": 0.585629,
+            "feesPaid": 326.574499,
+            "meanHoldHours": 17.3,
+            "exposurePct": 36.694
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -74.294742
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -509.928454,
+            "endingEquity": 490.071546,
+            "returnPct": -50.992845,
+            "maxDrawdownPct": 59.167304,
+            "trades": 301,
+            "wins": 77,
+            "profitFactor": 0.576005,
+            "feesPaid": 239.779062,
+            "meanHoldHours": 17.21,
+            "exposurePct": 42.171
+          },
+          "stress": {
+            "netPnl": -583.420292,
+            "endingEquity": 416.579708,
+            "returnPct": -58.342029,
+            "maxDrawdownPct": 64.898426,
+            "trades": 284,
+            "wins": 67,
+            "profitFactor": 0.526558,
+            "feesPaid": 226.03173,
+            "meanHoldHours": 17.39,
+            "exposurePct": 42.169
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -488.31874,
+            "endingEquity": 511.68126,
+            "returnPct": -48.831874,
+            "maxDrawdownPct": 52.401352,
+            "trades": 355,
+            "wins": 99,
+            "profitFactor": 0.565317,
+            "feesPaid": 283.022541,
+            "meanHoldHours": 16.28,
+            "exposurePct": 36.685
+          },
+          "stress": {
+            "netPnl": -570.563483,
+            "endingEquity": 429.436517,
+            "returnPct": -57.056348,
+            "maxDrawdownPct": 59.217843,
+            "trades": 310,
+            "wins": 76,
+            "profitFactor": 0.483952,
+            "feesPaid": 246.857578,
+            "meanHoldHours": 16.31,
+            "exposurePct": 36.685
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -654.682557,
+            "endingEquity": 345.317443,
+            "returnPct": -65.468256,
+            "maxDrawdownPct": 72.455711,
+            "trades": 496,
+            "wins": 120,
+            "profitFactor": 0.599425,
+            "feesPaid": 395.489598,
+            "meanHoldHours": 16.6,
+            "exposurePct": 36.694
+          },
+          "stress": {
+            "netPnl": -746.089437,
+            "endingEquity": 253.910563,
+            "returnPct": -74.608944,
+            "maxDrawdownPct": 79.626249,
+            "trades": 441,
+            "wins": 95,
+            "profitFactor": 0.541964,
+            "feesPaid": 351.306242,
+            "meanHoldHours": 16.89,
+            "exposurePct": 36.694
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -77.811557
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -620.026394,
+            "endingEquity": 379.973606,
+            "returnPct": -62.002639,
+            "maxDrawdownPct": 66.962627,
+            "trades": 225,
+            "wins": 65,
+            "profitFactor": 0.537466,
+            "feesPaid": 178.758182,
+            "meanHoldHours": 33.97,
+            "exposurePct": 82.042
+          },
+          "stress": {
+            "netPnl": -722.316786,
+            "endingEquity": 277.683214,
+            "returnPct": -72.231679,
+            "maxDrawdownPct": 75.257037,
+            "trades": 195,
+            "wins": 51,
+            "profitFactor": 0.439506,
+            "feesPaid": 154.553095,
+            "meanHoldHours": 34.15,
+            "exposurePct": 82.04
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -707.223604,
+            "endingEquity": 292.776396,
+            "returnPct": -70.72236,
+            "maxDrawdownPct": 73.336824,
+            "trades": 292,
+            "wins": 90,
+            "profitFactor": 0.552392,
+            "feesPaid": 232.183653,
+            "meanHoldHours": 31.93,
+            "exposurePct": 82.063
+          },
+          "stress": {
+            "netPnl": -740.048128,
+            "endingEquity": 259.951872,
+            "returnPct": -74.004813,
+            "maxDrawdownPct": 75.371147,
+            "trades": 264,
+            "wins": 76,
+            "profitFactor": 0.509503,
+            "feesPaid": 209.717782,
+            "meanHoldHours": 32.32,
+            "exposurePct": 82.061
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -750.914368,
+            "endingEquity": 249.085632,
+            "returnPct": -75.091437,
+            "maxDrawdownPct": 80.22327,
+            "trades": 492,
+            "wins": 135,
+            "profitFactor": 0.687159,
+            "feesPaid": 392.096736,
+            "meanHoldHours": 37.41,
+            "exposurePct": 89.227
+          },
+          "stress": {
+            "netPnl": -803.396304,
+            "endingEquity": 196.603696,
+            "returnPct": -80.33963,
+            "maxDrawdownPct": 84.083223,
+            "trades": 380,
+            "wins": 93,
+            "profitFactor": 0.624285,
+            "feesPaid": 302.391203,
+            "meanHoldHours": 37.33,
+            "exposurePct": 80.939
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -94.80879
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -626.283558,
+            "endingEquity": 373.716442,
+            "returnPct": -62.628356,
+            "maxDrawdownPct": 67.607558,
+            "trades": 235,
+            "wins": 73,
+            "profitFactor": 0.518858,
+            "feesPaid": 186.745675,
+            "meanHoldHours": 34.16,
+            "exposurePct": 82.042
+          },
+          "stress": {
+            "netPnl": -757.9287,
+            "endingEquity": 242.0713,
+            "returnPct": -75.79287,
+            "maxDrawdownPct": 78.831218,
+            "trades": 200,
+            "wins": 51,
+            "profitFactor": 0.371903,
+            "feesPaid": 158.481745,
+            "meanHoldHours": 33.72,
+            "exposurePct": 82.04
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -575.818591,
+            "endingEquity": 424.181409,
+            "returnPct": -57.581859,
+            "maxDrawdownPct": 64.821664,
+            "trades": 308,
+            "wins": 104,
+            "profitFactor": 0.619161,
+            "feesPaid": 245.247041,
+            "meanHoldHours": 33.43,
+            "exposurePct": 82.063
+          },
+          "stress": {
+            "netPnl": -661.307188,
+            "endingEquity": 338.692812,
+            "returnPct": -66.130719,
+            "maxDrawdownPct": 70.12082,
+            "trades": 285,
+            "wins": 87,
+            "profitFactor": 0.555386,
+            "feesPaid": 226.675647,
+            "meanHoldHours": 33.94,
+            "exposurePct": 82.061
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -659.700595,
+            "endingEquity": 340.299405,
+            "returnPct": -65.970059,
+            "maxDrawdownPct": 71.942499,
+            "trades": 570,
+            "wins": 164,
+            "profitFactor": 0.732868,
+            "feesPaid": 454.679779,
+            "meanHoldHours": 36.86,
+            "exposurePct": 89.227
+          },
+          "stress": {
+            "netPnl": -804.733066,
+            "endingEquity": 195.266934,
+            "returnPct": -80.473307,
+            "maxDrawdownPct": 83.502947,
+            "trades": 445,
+            "wins": 116,
+            "profitFactor": 0.634198,
+            "feesPaid": 354.388732,
+            "meanHoldHours": 37.38,
+            "exposurePct": 82.873
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -99.442235
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -345.690037,
+            "endingEquity": 654.309963,
+            "returnPct": -34.569004,
+            "maxDrawdownPct": 46.508759,
+            "trades": 241,
+            "wins": 82,
+            "profitFactor": 0.73276,
+            "feesPaid": 192.108006,
+            "meanHoldHours": 26.14,
+            "exposurePct": 43.368
+          },
+          "stress": {
+            "netPnl": -447.524658,
+            "endingEquity": 552.475342,
+            "returnPct": -44.752466,
+            "maxDrawdownPct": 52.37475,
+            "trades": 221,
+            "wins": 68,
+            "profitFactor": 0.661162,
+            "feesPaid": 175.903864,
+            "meanHoldHours": 26.33,
+            "exposurePct": 43.366
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -507.766673,
+            "endingEquity": 492.233327,
+            "returnPct": -50.776667,
+            "maxDrawdownPct": 56.607366,
+            "trades": 230,
+            "wins": 73,
+            "profitFactor": 0.556875,
+            "feesPaid": 182.983168,
+            "meanHoldHours": 26.4,
+            "exposurePct": 37.772
+          },
+          "stress": {
+            "netPnl": -610.674727,
+            "endingEquity": 389.325273,
+            "returnPct": -61.067473,
+            "maxDrawdownPct": 65.051383,
+            "trades": 214,
+            "wins": 59,
+            "profitFactor": 0.466163,
+            "feesPaid": 169.976888,
+            "meanHoldHours": 26.36,
+            "exposurePct": 37.772
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -605.859081,
+            "endingEquity": 394.140919,
+            "returnPct": -60.585908,
+            "maxDrawdownPct": 68.314871,
+            "trades": 379,
+            "wins": 110,
+            "profitFactor": 0.620835,
+            "feesPaid": 301.987066,
+            "meanHoldHours": 25.14,
+            "exposurePct": 36.188
+          },
+          "stress": {
+            "netPnl": -707.936663,
+            "endingEquity": 292.063337,
+            "returnPct": -70.793666,
+            "maxDrawdownPct": 76.659589,
+            "trades": 292,
+            "wins": 78,
+            "profitFactor": 0.499457,
+            "feesPaid": 232.182224,
+            "meanHoldHours": 25.68,
+            "exposurePct": 36.188
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -60.464891
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -308.114529,
+            "endingEquity": 691.885471,
+            "returnPct": -30.811453,
+            "maxDrawdownPct": 41.084978,
+            "trades": 259,
+            "wins": 81,
+            "profitFactor": 0.72598,
+            "feesPaid": 206.583365,
+            "meanHoldHours": 24.97,
+            "exposurePct": 43.368
+          },
+          "stress": {
+            "netPnl": -429.418179,
+            "endingEquity": 570.581821,
+            "returnPct": -42.941818,
+            "maxDrawdownPct": 50.830102,
+            "trades": 239,
+            "wins": 69,
+            "profitFactor": 0.627886,
+            "feesPaid": 190.340207,
+            "meanHoldHours": 25.35,
+            "exposurePct": 43.366
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -317.050709,
+            "endingEquity": 682.949291,
+            "returnPct": -31.705071,
+            "maxDrawdownPct": 43.455439,
+            "trades": 249,
+            "wins": 91,
+            "profitFactor": 0.678328,
+            "feesPaid": 198.565425,
+            "meanHoldHours": 25.64,
+            "exposurePct": 37.772
+          },
+          "stress": {
+            "netPnl": -431.006865,
+            "endingEquity": 568.993135,
+            "returnPct": -43.100687,
+            "maxDrawdownPct": 49.538052,
+            "trades": 239,
+            "wins": 73,
+            "profitFactor": 0.588642,
+            "feesPaid": 190.337024,
+            "meanHoldHours": 25.81,
+            "exposurePct": 37.772
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -486.129143,
+            "endingEquity": 513.870857,
+            "returnPct": -48.612914,
+            "maxDrawdownPct": 57.452086,
+            "trades": 413,
+            "wins": 119,
+            "profitFactor": 0.660121,
+            "feesPaid": 329.427115,
+            "meanHoldHours": 24.23,
+            "exposurePct": 36.188
+          },
+          "stress": {
+            "netPnl": -628.571334,
+            "endingEquity": 371.428666,
+            "returnPct": -62.857133,
+            "maxDrawdownPct": 69.286131,
+            "trades": 360,
+            "wins": 97,
+            "profitFactor": 0.544422,
+            "feesPaid": 286.74149,
+            "meanHoldHours": 24.57,
+            "exposurePct": 36.188
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -58.190849
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -669.130281,
+            "endingEquity": 330.869719,
+            "returnPct": -66.913028,
+            "maxDrawdownPct": 71.22201,
+            "trades": 191,
+            "wins": 50,
+            "profitFactor": 0.450971,
+            "feesPaid": 151.459669,
+            "meanHoldHours": 36.38,
+            "exposurePct": 82.042
+          },
+          "stress": {
+            "netPnl": -714.495835,
+            "endingEquity": 285.504165,
+            "returnPct": -71.449583,
+            "maxDrawdownPct": 74.801115,
+            "trades": 180,
+            "wins": 43,
+            "profitFactor": 0.416508,
+            "feesPaid": 142.568721,
+            "meanHoldHours": 37.07,
+            "exposurePct": 82.04
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -683.905534,
+            "endingEquity": 316.094466,
+            "returnPct": -68.390553,
+            "maxDrawdownPct": 70.702573,
+            "trades": 251,
+            "wins": 77,
+            "profitFactor": 0.509904,
+            "feesPaid": 199.430251,
+            "meanHoldHours": 35.57,
+            "exposurePct": 82.063
+          },
+          "stress": {
+            "netPnl": -780.152144,
+            "endingEquity": 219.847856,
+            "returnPct": -78.015214,
+            "maxDrawdownPct": 79.058445,
+            "trades": 234,
+            "wins": 71,
+            "profitFactor": 0.424975,
+            "feesPaid": 185.637318,
+            "meanHoldHours": 35.9,
+            "exposurePct": 82.061
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -641.808668,
+            "endingEquity": 358.191332,
+            "returnPct": -64.180867,
+            "maxDrawdownPct": 71.336589,
+            "trades": 486,
+            "wins": 120,
+            "profitFactor": 0.739981,
+            "feesPaid": 387.515365,
+            "meanHoldHours": 41.11,
+            "exposurePct": 89.227
+          },
+          "stress": {
+            "netPnl": -791.229786,
+            "endingEquity": 208.770214,
+            "returnPct": -79.122979,
+            "maxDrawdownPct": 83.284809,
+            "trades": 393,
+            "wins": 89,
+            "profitFactor": 0.650186,
+            "feesPaid": 312.815627,
+            "meanHoldHours": 40.61,
+            "exposurePct": 89.227
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -93.889918
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -630.882158,
+            "endingEquity": 369.117842,
+            "returnPct": -63.088216,
+            "maxDrawdownPct": 67.001671,
+            "trades": 212,
+            "wins": 60,
+            "profitFactor": 0.461397,
+            "feesPaid": 168.336386,
+            "meanHoldHours": 36.28,
+            "exposurePct": 82.042
+          },
+          "stress": {
+            "netPnl": -726.466214,
+            "endingEquity": 273.533786,
+            "returnPct": -72.646621,
+            "maxDrawdownPct": 75.076239,
+            "trades": 183,
+            "wins": 44,
+            "profitFactor": 0.345544,
+            "feesPaid": 144.944741,
+            "meanHoldHours": 35.93,
+            "exposurePct": 82.04
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -580.218189,
+            "endingEquity": 419.781811,
+            "returnPct": -58.021819,
+            "maxDrawdownPct": 63.648385,
+            "trades": 278,
+            "wins": 84,
+            "profitFactor": 0.601289,
+            "feesPaid": 221.238128,
+            "meanHoldHours": 37.08,
+            "exposurePct": 82.063
+          },
+          "stress": {
+            "netPnl": -665.327683,
+            "endingEquity": 334.672317,
+            "returnPct": -66.532768,
+            "maxDrawdownPct": 69.55789,
+            "trades": 259,
+            "wins": 73,
+            "profitFactor": 0.538933,
+            "feesPaid": 205.867507,
+            "meanHoldHours": 37.44,
+            "exposurePct": 82.061
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -659.709601,
+            "endingEquity": 340.290399,
+            "returnPct": -65.97096,
+            "maxDrawdownPct": 71.549721,
+            "trades": 485,
+            "wins": 129,
+            "profitFactor": 0.717048,
+            "feesPaid": 386.679489,
+            "meanHoldHours": 42.31,
+            "exposurePct": 89.227
+          },
+          "stress": {
+            "netPnl": -802.099618,
+            "endingEquity": 197.900382,
+            "returnPct": -80.209962,
+            "maxDrawdownPct": 83.379387,
+            "trades": 397,
+            "wins": 96,
+            "profitFactor": 0.632937,
+            "feesPaid": 315.993856,
+            "meanHoldHours": 42.5,
+            "exposurePct": 83.564
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -95.169493
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -259.838289,
+            "endingEquity": 740.161711,
+            "returnPct": -25.983829,
+            "maxDrawdownPct": 42.583149,
+            "trades": 221,
+            "wins": 74,
+            "profitFactor": 0.789251,
+            "feesPaid": 176.279989,
+            "meanHoldHours": 29.37,
+            "exposurePct": 43.368
+          },
+          "stress": {
+            "netPnl": -383.77665,
+            "endingEquity": 616.22335,
+            "returnPct": -38.377665,
+            "maxDrawdownPct": 47.545296,
+            "trades": 214,
+            "wins": 67,
+            "profitFactor": 0.700598,
+            "feesPaid": 170.431593,
+            "meanHoldHours": 29.38,
+            "exposurePct": 43.366
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -500.021549,
+            "endingEquity": 499.978451,
+            "returnPct": -50.002155,
+            "maxDrawdownPct": 54.686405,
+            "trades": 207,
+            "wins": 62,
+            "profitFactor": 0.532816,
+            "feesPaid": 164.598615,
+            "meanHoldHours": 29.45,
+            "exposurePct": 37.772
+          },
+          "stress": {
+            "netPnl": -573.535668,
+            "endingEquity": 426.464332,
+            "returnPct": -57.353567,
+            "maxDrawdownPct": 60.749519,
+            "trades": 201,
+            "wins": 56,
+            "profitFactor": 0.472695,
+            "feesPaid": 159.651273,
+            "meanHoldHours": 29.73,
+            "exposurePct": 37.772
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -513.89368,
+            "endingEquity": 486.10632,
+            "returnPct": -51.389368,
+            "maxDrawdownPct": 60.792515,
+            "trades": 353,
+            "wins": 94,
+            "profitFactor": 0.672072,
+            "feesPaid": 281.371283,
+            "meanHoldHours": 27.74,
+            "exposurePct": 36.188
+          },
+          "stress": {
+            "netPnl": -647.83954,
+            "endingEquity": 352.16046,
+            "returnPct": -64.783954,
+            "maxDrawdownPct": 71.713912,
+            "trades": 299,
+            "wins": 76,
+            "profitFactor": 0.565074,
+            "feesPaid": 237.902681,
+            "meanHoldHours": 28.21,
+            "exposurePct": 36.188
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -52.641254
+    },
+    {
+      "policy": {
+        "lookbackHours": 72,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -286.453715,
+            "endingEquity": 713.546285,
+            "returnPct": -28.645372,
+            "maxDrawdownPct": 40.019735,
+            "trades": 232,
+            "wins": 74,
+            "profitFactor": 0.724603,
+            "feesPaid": 185.026687,
+            "meanHoldHours": 28.91,
+            "exposurePct": 43.368
+          },
+          "stress": {
+            "netPnl": -351.008493,
+            "endingEquity": 648.991507,
+            "returnPct": -35.100849,
+            "maxDrawdownPct": 44.848239,
+            "trades": 216,
+            "wins": 65,
+            "profitFactor": 0.668892,
+            "feesPaid": 172.097267,
+            "meanHoldHours": 29.16,
+            "exposurePct": 43.366
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -264.31805,
+            "endingEquity": 735.68195,
+            "returnPct": -26.431805,
+            "maxDrawdownPct": 39.868688,
+            "trades": 223,
+            "wins": 74,
+            "profitFactor": 0.71717,
+            "feesPaid": 177.871018,
+            "meanHoldHours": 28.84,
+            "exposurePct": 37.772
+          },
+          "stress": {
+            "netPnl": -382.892993,
+            "endingEquity": 617.107007,
+            "returnPct": -38.289299,
+            "maxDrawdownPct": 46.734606,
+            "trades": 220,
+            "wins": 63,
+            "profitFactor": 0.621209,
+            "feesPaid": 175.233383,
+            "meanHoldHours": 28.8,
+            "exposurePct": 37.772
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -491.121743,
+            "endingEquity": 508.878257,
+            "returnPct": -49.112174,
+            "maxDrawdownPct": 56.849343,
+            "trades": 347,
+            "wins": 97,
+            "profitFactor": 0.629084,
+            "feesPaid": 276.616898,
+            "meanHoldHours": 28.12,
+            "exposurePct": 36.188
+          },
+          "stress": {
+            "netPnl": -632.941715,
+            "endingEquity": 367.058285,
+            "returnPct": -63.294172,
+            "maxDrawdownPct": 69.056344,
+            "trades": 282,
+            "wins": 70,
+            "profitFactor": 0.496379,
+            "feesPaid": 224.332482,
+            "meanHoldHours": 29.02,
+            "exposurePct": 36.188
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -48.555321
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -647.56784,
+            "endingEquity": 352.43216,
+            "returnPct": -64.756784,
+            "maxDrawdownPct": 71.260309,
+            "trades": 303,
+            "wins": 82,
+            "profitFactor": 0.483884,
+            "feesPaid": 241.103238,
+            "meanHoldHours": 23.06,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -740.226236,
+            "endingEquity": 259.773764,
+            "returnPct": -74.022624,
+            "maxDrawdownPct": 78.81261,
+            "trades": 251,
+            "wins": 60,
+            "profitFactor": 0.373075,
+            "feesPaid": 199.317384,
+            "meanHoldHours": 23.58,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -692.574112,
+            "endingEquity": 307.425888,
+            "returnPct": -69.257411,
+            "maxDrawdownPct": 73.269588,
+            "trades": 437,
+            "wins": 108,
+            "profitFactor": 0.568325,
+            "feesPaid": 348.213474,
+            "meanHoldHours": 21.3,
+            "exposurePct": 79.437
+          },
+          "stress": {
+            "netPnl": -765.954943,
+            "endingEquity": 234.045057,
+            "returnPct": -76.595494,
+            "maxDrawdownPct": 78.683684,
+            "trades": 366,
+            "wins": 79,
+            "profitFactor": 0.50524,
+            "feesPaid": 291.266191,
+            "meanHoldHours": 22.21,
+            "exposurePct": 79.435
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -733.444736,
+            "endingEquity": 266.555264,
+            "returnPct": -73.344474,
+            "maxDrawdownPct": 79.256217,
+            "trades": 700,
+            "wins": 152,
+            "profitFactor": 0.721414,
+            "feesPaid": 558.532411,
+            "meanHoldHours": 24.91,
+            "exposurePct": 83.84
+          },
+          "stress": {
+            "netPnl": -801.475872,
+            "endingEquity": 198.524128,
+            "returnPct": -80.147587,
+            "maxDrawdownPct": 84.301257,
+            "trades": 541,
+            "wins": 107,
+            "profitFactor": 0.658009,
+            "feesPaid": 431.195567,
+            "meanHoldHours": 26.6,
+            "exposurePct": 78.499
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -97.666407
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -625.816886,
+            "endingEquity": 374.183114,
+            "returnPct": -62.581689,
+            "maxDrawdownPct": 67.338451,
+            "trades": 324,
+            "wins": 92,
+            "profitFactor": 0.507453,
+            "feesPaid": 257.946895,
+            "meanHoldHours": 22.99,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -717.895369,
+            "endingEquity": 282.104631,
+            "returnPct": -71.789537,
+            "maxDrawdownPct": 74.957094,
+            "trades": 260,
+            "wins": 58,
+            "profitFactor": 0.375523,
+            "feesPaid": 206.562164,
+            "meanHoldHours": 23.28,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -541.171536,
+            "endingEquity": 458.828464,
+            "returnPct": -54.117154,
+            "maxDrawdownPct": 62.646819,
+            "trades": 459,
+            "wins": 111,
+            "profitFactor": 0.656954,
+            "feesPaid": 366.116957,
+            "meanHoldHours": 22.65,
+            "exposurePct": 79.437
+          },
+          "stress": {
+            "netPnl": -627.311133,
+            "endingEquity": 372.688867,
+            "returnPct": -62.731113,
+            "maxDrawdownPct": 68.427699,
+            "trades": 388,
+            "wins": 85,
+            "profitFactor": 0.585493,
+            "feesPaid": 309.144105,
+            "meanHoldHours": 23.81,
+            "exposurePct": 79.435
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -766.010587,
+            "endingEquity": 233.989413,
+            "returnPct": -76.601059,
+            "maxDrawdownPct": 80.789741,
+            "trades": 689,
+            "wins": 146,
+            "profitFactor": 0.704507,
+            "feesPaid": 549.667113,
+            "meanHoldHours": 24.93,
+            "exposurePct": 83.84
+          },
+          "stress": {
+            "netPnl": -803.781127,
+            "endingEquity": 196.218873,
+            "returnPct": -80.378113,
+            "maxDrawdownPct": 83.818501,
+            "trades": 461,
+            "wins": 85,
+            "profitFactor": 0.595682,
+            "feesPaid": 367.190691,
+            "meanHoldHours": 26.46,
+            "exposurePct": 76.888
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -94.276665
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -573.057942,
+            "endingEquity": 426.942058,
+            "returnPct": -57.305794,
+            "maxDrawdownPct": 65.432219,
+            "trades": 292,
+            "wins": 74,
+            "profitFactor": 0.536736,
+            "feesPaid": 232.452522,
+            "meanHoldHours": 16.67,
+            "exposurePct": 41.066
+          },
+          "stress": {
+            "netPnl": -647.375293,
+            "endingEquity": 352.624707,
+            "returnPct": -64.737529,
+            "maxDrawdownPct": 71.405429,
+            "trades": 258,
+            "wins": 66,
+            "profitFactor": 0.468282,
+            "feesPaid": 205.10348,
+            "meanHoldHours": 17.02,
+            "exposurePct": 41.064
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -462.581953,
+            "endingEquity": 537.418047,
+            "returnPct": -46.258195,
+            "maxDrawdownPct": 50.796742,
+            "trades": 355,
+            "wins": 93,
+            "profitFactor": 0.60123,
+            "feesPaid": 283.074118,
+            "meanHoldHours": 15.84,
+            "exposurePct": 36.051
+          },
+          "stress": {
+            "netPnl": -563.110779,
+            "endingEquity": 436.889221,
+            "returnPct": -56.311078,
+            "maxDrawdownPct": 58.919448,
+            "trades": 312,
+            "wins": 76,
+            "profitFactor": 0.510314,
+            "feesPaid": 248.47252,
+            "meanHoldHours": 16.47,
+            "exposurePct": 36.051
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -675.493352,
+            "endingEquity": 324.506648,
+            "returnPct": -67.549335,
+            "maxDrawdownPct": 72.089738,
+            "trades": 462,
+            "wins": 104,
+            "profitFactor": 0.59035,
+            "feesPaid": 368.247784,
+            "meanHoldHours": 16.44,
+            "exposurePct": 35.681
+          },
+          "stress": {
+            "netPnl": -765.611121,
+            "endingEquity": 234.388879,
+            "returnPct": -76.561112,
+            "maxDrawdownPct": 79.652971,
+            "trades": 382,
+            "wins": 78,
+            "profitFactor": 0.514833,
+            "feesPaid": 304.066932,
+            "meanHoldHours": 17.07,
+            "exposurePct": 35.681
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -86.159158
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -439.383536,
+            "endingEquity": 560.616464,
+            "returnPct": -43.938354,
+            "maxDrawdownPct": 52.05326,
+            "trades": 328,
+            "wins": 92,
+            "profitFactor": 0.640437,
+            "feesPaid": 261.520521,
+            "meanHoldHours": 16.77,
+            "exposurePct": 41.066
+          },
+          "stress": {
+            "netPnl": -606.653545,
+            "endingEquity": 393.346455,
+            "returnPct": -60.665355,
+            "maxDrawdownPct": 65.606364,
+            "trades": 282,
+            "wins": 71,
+            "profitFactor": 0.502146,
+            "feesPaid": 224.385164,
+            "meanHoldHours": 16.38,
+            "exposurePct": 41.064
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -341.194461,
+            "endingEquity": 658.805539,
+            "returnPct": -34.119446,
+            "maxDrawdownPct": 42.735967,
+            "trades": 363,
+            "wins": 96,
+            "profitFactor": 0.675441,
+            "feesPaid": 289.717405,
+            "meanHoldHours": 16.22,
+            "exposurePct": 36.051
+          },
+          "stress": {
+            "netPnl": -492.952033,
+            "endingEquity": 507.047967,
+            "returnPct": -49.295203,
+            "maxDrawdownPct": 54.586143,
+            "trades": 342,
+            "wins": 83,
+            "profitFactor": 0.563811,
+            "feesPaid": 272.613215,
+            "meanHoldHours": 16.33,
+            "exposurePct": 36.051
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -690.801035,
+            "endingEquity": 309.198965,
+            "returnPct": -69.080103,
+            "maxDrawdownPct": 73.14956,
+            "trades": 478,
+            "wins": 98,
+            "profitFactor": 0.551431,
+            "feesPaid": 381.017159,
+            "meanHoldHours": 15.87,
+            "exposurePct": 35.681
+          },
+          "stress": {
+            "netPnl": -785.83033,
+            "endingEquity": 214.16967,
+            "returnPct": -78.583033,
+            "maxDrawdownPct": 81.216274,
+            "trades": 371,
+            "wins": 61,
+            "profitFactor": 0.414837,
+            "feesPaid": 295.226377,
+            "meanHoldHours": 16.8,
+            "exposurePct": 35.681
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -80.347264
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -654.354445,
+            "endingEquity": 345.645555,
+            "returnPct": -65.435445,
+            "maxDrawdownPct": 71.728062,
+            "trades": 285,
+            "wins": 71,
+            "profitFactor": 0.46352,
+            "feesPaid": 226.68958,
+            "meanHoldHours": 24.93,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -768.994534,
+            "endingEquity": 231.005466,
+            "returnPct": -76.899453,
+            "maxDrawdownPct": 81.230563,
+            "trades": 242,
+            "wins": 56,
+            "profitFactor": 0.354275,
+            "feesPaid": 192.059703,
+            "meanHoldHours": 24.69,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -674.694379,
+            "endingEquity": 325.305621,
+            "returnPct": -67.469438,
+            "maxDrawdownPct": 71.987954,
+            "trades": 390,
+            "wins": 81,
+            "profitFactor": 0.574433,
+            "feesPaid": 310.649155,
+            "meanHoldHours": 24.12,
+            "exposurePct": 79.437
+          },
+          "stress": {
+            "netPnl": -737.49107,
+            "endingEquity": 262.50893,
+            "returnPct": -73.749107,
+            "maxDrawdownPct": 76.61427,
+            "trades": 337,
+            "wins": 62,
+            "profitFactor": 0.518962,
+            "feesPaid": 268.12314,
+            "meanHoldHours": 25.03,
+            "exposurePct": 79.435
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -730.955692,
+            "endingEquity": 269.044308,
+            "returnPct": -73.095569,
+            "maxDrawdownPct": 78.446597,
+            "trades": 664,
+            "wins": 138,
+            "profitFactor": 0.714716,
+            "feesPaid": 529.737284,
+            "meanHoldHours": 27.89,
+            "exposurePct": 83.84
+          },
+          "stress": {
+            "netPnl": -806.52656,
+            "endingEquity": 193.47344,
+            "returnPct": -80.652656,
+            "maxDrawdownPct": 84.391055,
+            "trades": 508,
+            "wins": 95,
+            "profitFactor": 0.642156,
+            "feesPaid": 404.78534,
+            "meanHoldHours": 28.69,
+            "exposurePct": 79.374
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -101.268622
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -647.906672,
+            "endingEquity": 352.093328,
+            "returnPct": -64.790667,
+            "maxDrawdownPct": 69.994897,
+            "trades": 283,
+            "wins": 71,
+            "profitFactor": 0.444502,
+            "feesPaid": 225.102495,
+            "meanHoldHours": 25.77,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -729.063621,
+            "endingEquity": 270.936379,
+            "returnPct": -72.906362,
+            "maxDrawdownPct": 76.692745,
+            "trades": 240,
+            "wins": 55,
+            "profitFactor": 0.326011,
+            "feesPaid": 190.539719,
+            "meanHoldHours": 25.82,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -566.023445,
+            "endingEquity": 433.976555,
+            "returnPct": -56.602345,
+            "maxDrawdownPct": 63.940216,
+            "trades": 390,
+            "wins": 87,
+            "profitFactor": 0.61136,
+            "feesPaid": 310.866932,
+            "meanHoldHours": 25.61,
+            "exposurePct": 79.437
+          },
+          "stress": {
+            "netPnl": -681.674693,
+            "endingEquity": 318.325307,
+            "returnPct": -68.167469,
+            "maxDrawdownPct": 72.928294,
+            "trades": 338,
+            "wins": 69,
+            "profitFactor": 0.523106,
+            "feesPaid": 269.035,
+            "meanHoldHours": 26.59,
+            "exposurePct": 79.435
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -688.181153,
+            "endingEquity": 311.818847,
+            "returnPct": -68.818115,
+            "maxDrawdownPct": 74.128535,
+            "trades": 677,
+            "wins": 142,
+            "profitFactor": 0.726508,
+            "feesPaid": 540.223046,
+            "meanHoldHours": 27.49,
+            "exposurePct": 83.84
+          },
+          "stress": {
+            "netPnl": -812.526343,
+            "endingEquity": 187.473657,
+            "returnPct": -81.252634,
+            "maxDrawdownPct": 84.780897,
+            "trades": 473,
+            "wins": 89,
+            "profitFactor": 0.604835,
+            "feesPaid": 376.773204,
+            "meanHoldHours": 28.69,
+            "exposurePct": 78.269
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -95.914186
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -427.413032,
+            "endingEquity": 572.586968,
+            "returnPct": -42.741303,
+            "maxDrawdownPct": 52.676549,
+            "trades": 306,
+            "wins": 78,
+            "profitFactor": 0.670693,
+            "feesPaid": 243.94444,
+            "meanHoldHours": 18.21,
+            "exposurePct": 41.066
+          },
+          "stress": {
+            "netPnl": -648.783327,
+            "endingEquity": 351.216673,
+            "returnPct": -64.878333,
+            "maxDrawdownPct": 71.452214,
+            "trades": 245,
+            "wins": 59,
+            "profitFactor": 0.451736,
+            "feesPaid": 194.700617,
+            "meanHoldHours": 17.94,
+            "exposurePct": 41.064
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -477.795178,
+            "endingEquity": 522.204822,
+            "returnPct": -47.779518,
+            "maxDrawdownPct": 51.831308,
+            "trades": 314,
+            "wins": 78,
+            "profitFactor": 0.566461,
+            "feesPaid": 250.243499,
+            "meanHoldHours": 17.78,
+            "exposurePct": 36.051
+          },
+          "stress": {
+            "netPnl": -576.558734,
+            "endingEquity": 423.441266,
+            "returnPct": -57.655873,
+            "maxDrawdownPct": 60.206829,
+            "trades": 278,
+            "wins": 61,
+            "profitFactor": 0.474044,
+            "feesPaid": 221.245461,
+            "meanHoldHours": 17.68,
+            "exposurePct": 36.051
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -688.171964,
+            "endingEquity": 311.828036,
+            "returnPct": -68.817196,
+            "maxDrawdownPct": 73.149457,
+            "trades": 431,
+            "wins": 92,
+            "profitFactor": 0.564864,
+            "feesPaid": 343.422277,
+            "meanHoldHours": 17.71,
+            "exposurePct": 35.681
+          },
+          "stress": {
+            "netPnl": -761.073041,
+            "endingEquity": 238.926959,
+            "returnPct": -76.107304,
+            "maxDrawdownPct": 79.320574,
+            "trades": 381,
+            "wins": 75,
+            "profitFactor": 0.519076,
+            "feesPaid": 303.276023,
+            "meanHoldHours": 18.37,
+            "exposurePct": 35.681
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -86.313997
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 4,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -464.132248,
+            "endingEquity": 535.867752,
+            "returnPct": -46.413225,
+            "maxDrawdownPct": 56.070712,
+            "trades": 294,
+            "wins": 75,
+            "profitFactor": 0.597057,
+            "feesPaid": 234.270816,
+            "meanHoldHours": 18.48,
+            "exposurePct": 41.066
+          },
+          "stress": {
+            "netPnl": -630.529763,
+            "endingEquity": 369.470237,
+            "returnPct": -63.052976,
+            "maxDrawdownPct": 68.731558,
+            "trades": 251,
+            "wins": 60,
+            "profitFactor": 0.439248,
+            "feesPaid": 199.537217,
+            "meanHoldHours": 18.34,
+            "exposurePct": 41.064
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -410.371676,
+            "endingEquity": 589.628324,
+            "returnPct": -41.037168,
+            "maxDrawdownPct": 47.688628,
+            "trades": 323,
+            "wins": 86,
+            "profitFactor": 0.586266,
+            "feesPaid": 257.578645,
+            "meanHoldHours": 17.8,
+            "exposurePct": 36.051
+          },
+          "stress": {
+            "netPnl": -509.506118,
+            "endingEquity": 490.493882,
+            "returnPct": -50.950612,
+            "maxDrawdownPct": 55.34287,
+            "trades": 299,
+            "wins": 73,
+            "profitFactor": 0.503683,
+            "feesPaid": 238.179902,
+            "meanHoldHours": 18.11,
+            "exposurePct": 36.051
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -685.600791,
+            "endingEquity": 314.399209,
+            "returnPct": -68.560079,
+            "maxDrawdownPct": 71.39394,
+            "trades": 428,
+            "wins": 95,
+            "profitFactor": 0.523816,
+            "feesPaid": 341.02742,
+            "meanHoldHours": 17.18,
+            "exposurePct": 35.681
+          },
+          "stress": {
+            "netPnl": -778.757958,
+            "endingEquity": 221.242042,
+            "returnPct": -77.875796,
+            "maxDrawdownPct": 79.782093,
+            "trades": 344,
+            "wins": 60,
+            "profitFactor": 0.400969,
+            "feesPaid": 273.640464,
+            "meanHoldHours": 17.71,
+            "exposurePct": 35.681
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -83.672443
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -615.739128,
+            "endingEquity": 384.260872,
+            "returnPct": -61.573913,
+            "maxDrawdownPct": 67.262005,
+            "trades": 201,
+            "wins": 53,
+            "profitFactor": 0.442472,
+            "feesPaid": 159.566697,
+            "meanHoldHours": 36.42,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -708.603509,
+            "endingEquity": 291.396491,
+            "returnPct": -70.860351,
+            "maxDrawdownPct": 75.34933,
+            "trades": 165,
+            "wins": 40,
+            "profitFactor": 0.336275,
+            "feesPaid": 130.580481,
+            "meanHoldHours": 36.44,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -612.2885,
+            "endingEquity": 387.7115,
+            "returnPct": -61.22885,
+            "maxDrawdownPct": 67.768893,
+            "trades": 284,
+            "wins": 82,
+            "profitFactor": 0.575565,
+            "feesPaid": 225.973878,
+            "meanHoldHours": 35.28,
+            "exposurePct": 80.705
+          },
+          "stress": {
+            "netPnl": -693.148342,
+            "endingEquity": 306.851658,
+            "returnPct": -69.314834,
+            "maxDrawdownPct": 73.926826,
+            "trades": 261,
+            "wins": 70,
+            "profitFactor": 0.510056,
+            "feesPaid": 207.41176,
+            "meanHoldHours": 35.17,
+            "exposurePct": 80.703
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -561.222674,
+            "endingEquity": 438.777326,
+            "returnPct": -56.122267,
+            "maxDrawdownPct": 66.198687,
+            "trades": 515,
+            "wins": 133,
+            "profitFactor": 0.770688,
+            "feesPaid": 410.876953,
+            "meanHoldHours": 40.57,
+            "exposurePct": 84.669
+          },
+          "stress": {
+            "netPnl": -673.934094,
+            "endingEquity": 326.065906,
+            "returnPct": -67.393409,
+            "maxDrawdownPct": 74.711721,
+            "trades": 440,
+            "wins": 100,
+            "profitFactor": 0.715423,
+            "feesPaid": 350.650839,
+            "meanHoldHours": 42.33,
+            "exposurePct": 84.669
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -93.46515
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -622.885157,
+            "endingEquity": 377.114843,
+            "returnPct": -62.288516,
+            "maxDrawdownPct": 66.334825,
+            "trades": 205,
+            "wins": 54,
+            "profitFactor": 0.431347,
+            "feesPaid": 162.752389,
+            "meanHoldHours": 36.06,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -703.415812,
+            "endingEquity": 296.584188,
+            "returnPct": -70.341581,
+            "maxDrawdownPct": 73.162332,
+            "trades": 180,
+            "wins": 42,
+            "profitFactor": 0.346468,
+            "feesPaid": 142.590925,
+            "meanHoldHours": 36.6,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -473.106697,
+            "endingEquity": 526.893303,
+            "returnPct": -47.31067,
+            "maxDrawdownPct": 59.143525,
+            "trades": 282,
+            "wins": 80,
+            "profitFactor": 0.659142,
+            "feesPaid": 224.652793,
+            "meanHoldHours": 37.66,
+            "exposurePct": 80.705
+          },
+          "stress": {
+            "netPnl": -597.576285,
+            "endingEquity": 402.423715,
+            "returnPct": -59.757628,
+            "maxDrawdownPct": 68.232309,
+            "trades": 272,
+            "wins": 71,
+            "profitFactor": 0.584035,
+            "feesPaid": 216.403323,
+            "meanHoldHours": 37.54,
+            "exposurePct": 80.703
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -459.475879,
+            "endingEquity": 540.524121,
+            "returnPct": -45.947588,
+            "maxDrawdownPct": 60.801315,
+            "trades": 524,
+            "wins": 145,
+            "profitFactor": 0.804675,
+            "feesPaid": 418.280883,
+            "meanHoldHours": 39.69,
+            "exposurePct": 84.669
+          },
+          "stress": {
+            "netPnl": -633.546824,
+            "endingEquity": 366.453176,
+            "returnPct": -63.354682,
+            "maxDrawdownPct": 69.301863,
+            "trades": 445,
+            "wins": 110,
+            "profitFactor": 0.725435,
+            "feesPaid": 354.731791,
+            "meanHoldHours": 41.37,
+            "exposurePct": 84.669
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -92.290281
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -460.532697,
+            "endingEquity": 539.467303,
+            "returnPct": -46.05327,
+            "maxDrawdownPct": 54.382981,
+            "trades": 198,
+            "wins": 58,
+            "profitFactor": 0.583467,
+            "feesPaid": 157.477722,
+            "meanHoldHours": 28.42,
+            "exposurePct": 41.711
+          },
+          "stress": {
+            "netPnl": -590.395584,
+            "endingEquity": 409.604416,
+            "returnPct": -59.039558,
+            "maxDrawdownPct": 66.149951,
+            "trades": 165,
+            "wins": 46,
+            "profitFactor": 0.433626,
+            "feesPaid": 130.817371,
+            "meanHoldHours": 28.87,
+            "exposurePct": 41.709
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -349.912031,
+            "endingEquity": 650.087969,
+            "returnPct": -34.991203,
+            "maxDrawdownPct": 43.924071,
+            "trades": 216,
+            "wins": 66,
+            "profitFactor": 0.621749,
+            "feesPaid": 172.099465,
+            "meanHoldHours": 27.83,
+            "exposurePct": 37.228
+          },
+          "stress": {
+            "netPnl": -460.527678,
+            "endingEquity": 539.472322,
+            "returnPct": -46.052768,
+            "maxDrawdownPct": 52.612836,
+            "trades": 209,
+            "wins": 53,
+            "profitFactor": 0.533055,
+            "feesPaid": 166.277768,
+            "meanHoldHours": 27.85,
+            "exposurePct": 37.228
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -608.148792,
+            "endingEquity": 391.851208,
+            "returnPct": -60.814879,
+            "maxDrawdownPct": 67.048922,
+            "trades": 333,
+            "wins": 82,
+            "profitFactor": 0.58188,
+            "feesPaid": 265.182331,
+            "meanHoldHours": 27.68,
+            "exposurePct": 35.359
+          },
+          "stress": {
+            "netPnl": -704.031259,
+            "endingEquity": 295.968741,
+            "returnPct": -70.403126,
+            "maxDrawdownPct": 74.867863,
+            "trades": 286,
+            "wins": 60,
+            "profitFactor": 0.48948,
+            "feesPaid": 227.390031,
+            "meanHoldHours": 27.61,
+            "exposurePct": 35.359
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -78.884543
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 6,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -418.976327,
+            "endingEquity": 581.023673,
+            "returnPct": -41.897633,
+            "maxDrawdownPct": 50.930626,
+            "trades": 201,
+            "wins": 64,
+            "profitFactor": 0.606563,
+            "feesPaid": 159.961011,
+            "meanHoldHours": 28.36,
+            "exposurePct": 41.711
+          },
+          "stress": {
+            "netPnl": -571.457134,
+            "endingEquity": 428.542866,
+            "returnPct": -57.145713,
+            "maxDrawdownPct": 63.589749,
+            "trades": 177,
+            "wins": 50,
+            "profitFactor": 0.467883,
+            "feesPaid": 140.455362,
+            "meanHoldHours": 27.86,
+            "exposurePct": 41.709
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -234.769518,
+            "endingEquity": 765.230482,
+            "returnPct": -23.476952,
+            "maxDrawdownPct": 35.964134,
+            "trades": 220,
+            "wins": 63,
+            "profitFactor": 0.730294,
+            "feesPaid": 175.530224,
+            "meanHoldHours": 28.04,
+            "exposurePct": 37.228
+          },
+          "stress": {
+            "netPnl": -325.259753,
+            "endingEquity": 674.740247,
+            "returnPct": -32.525975,
+            "maxDrawdownPct": 41.272614,
+            "trades": 215,
+            "wins": 53,
+            "profitFactor": 0.649025,
+            "feesPaid": 171.348865,
+            "meanHoldHours": 28.3,
+            "exposurePct": 37.228
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -534.643079,
+            "endingEquity": 465.356921,
+            "returnPct": -53.464308,
+            "maxDrawdownPct": 58.759346,
+            "trades": 356,
+            "wins": 93,
+            "profitFactor": 0.614337,
+            "feesPaid": 283.72971,
+            "meanHoldHours": 26.46,
+            "exposurePct": 35.359
+          },
+          "stress": {
+            "netPnl": -664.58777,
+            "endingEquity": 335.41223,
+            "returnPct": -66.458777,
+            "maxDrawdownPct": 69.932538,
+            "trades": 288,
+            "wins": 59,
+            "profitFactor": 0.476141,
+            "feesPaid": 229.069082,
+            "meanHoldHours": 26.92,
+            "exposurePct": 35.359
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -76.222638
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -688.873455,
+            "endingEquity": 311.126545,
+            "returnPct": -68.887345,
+            "maxDrawdownPct": 73.321544,
+            "trades": 172,
+            "wins": 39,
+            "profitFactor": 0.332485,
+            "feesPaid": 136.220042,
+            "meanHoldHours": 38.37,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -752.913159,
+            "endingEquity": 247.086841,
+            "returnPct": -75.291316,
+            "maxDrawdownPct": 78.936197,
+            "trades": 154,
+            "wins": 31,
+            "profitFactor": 0.287702,
+            "feesPaid": 121.691649,
+            "meanHoldHours": 38.65,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -578.599938,
+            "endingEquity": 421.400062,
+            "returnPct": -57.859994,
+            "maxDrawdownPct": 67.056541,
+            "trades": 261,
+            "wins": 67,
+            "profitFactor": 0.605597,
+            "feesPaid": 207.641316,
+            "meanHoldHours": 39.4,
+            "exposurePct": 80.705
+          },
+          "stress": {
+            "netPnl": -640.655577,
+            "endingEquity": 359.344423,
+            "returnPct": -64.065558,
+            "maxDrawdownPct": 71.251338,
+            "trades": 244,
+            "wins": 62,
+            "profitFactor": 0.56595,
+            "feesPaid": 193.916902,
+            "meanHoldHours": 40.38,
+            "exposurePct": 80.703
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -572.972556,
+            "endingEquity": 427.027444,
+            "returnPct": -57.297256,
+            "maxDrawdownPct": 65.605877,
+            "trades": 456,
+            "wins": 114,
+            "profitFactor": 0.742339,
+            "feesPaid": 363.653218,
+            "meanHoldHours": 44.55,
+            "exposurePct": 84.669
+          },
+          "stress": {
+            "netPnl": -722.407298,
+            "endingEquity": 277.592702,
+            "returnPct": -72.24073,
+            "maxDrawdownPct": 76.766993,
+            "trades": 379,
+            "wins": 82,
+            "profitFactor": 0.658979,
+            "feesPaid": 301.753503,
+            "meanHoldHours": 45.37,
+            "exposurePct": 84.669
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -98.972175
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "none",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -646.471251,
+            "endingEquity": 353.528749,
+            "returnPct": -64.647125,
+            "maxDrawdownPct": 68.14718,
+            "trades": 184,
+            "wins": 45,
+            "profitFactor": 0.376262,
+            "feesPaid": 145.905055,
+            "meanHoldHours": 39.0,
+            "exposurePct": 77.346
+          },
+          "stress": {
+            "netPnl": -722.431183,
+            "endingEquity": 277.568817,
+            "returnPct": -72.243118,
+            "maxDrawdownPct": 74.737929,
+            "trades": 166,
+            "wins": 35,
+            "profitFactor": 0.293865,
+            "feesPaid": 131.352773,
+            "meanHoldHours": 38.75,
+            "exposurePct": 77.344
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -425.539367,
+            "endingEquity": 574.460633,
+            "returnPct": -42.553937,
+            "maxDrawdownPct": 56.459936,
+            "trades": 262,
+            "wins": 72,
+            "profitFactor": 0.672839,
+            "feesPaid": 208.748054,
+            "meanHoldHours": 40.9,
+            "exposurePct": 80.705
+          },
+          "stress": {
+            "netPnl": -566.789659,
+            "endingEquity": 433.210341,
+            "returnPct": -56.678966,
+            "maxDrawdownPct": 66.73228,
+            "trades": 251,
+            "wins": 64,
+            "profitFactor": 0.589254,
+            "feesPaid": 199.664952,
+            "meanHoldHours": 40.97,
+            "exposurePct": 80.703
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -458.739801,
+            "endingEquity": 541.260199,
+            "returnPct": -45.87398,
+            "maxDrawdownPct": 60.526186,
+            "trades": 467,
+            "wins": 117,
+            "profitFactor": 0.786824,
+            "feesPaid": 372.682176,
+            "meanHoldHours": 45.12,
+            "exposurePct": 84.669
+          },
+          "stress": {
+            "netPnl": -641.065875,
+            "endingEquity": 358.934125,
+            "returnPct": -64.106588,
+            "maxDrawdownPct": 68.993459,
+            "trades": 403,
+            "wins": 87,
+            "profitFactor": 0.697595,
+            "feesPaid": 321.116588,
+            "meanHoldHours": 46.12,
+            "exposurePct": 84.669
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -94.664497
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": false
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -571.600473,
+            "endingEquity": 428.399527,
+            "returnPct": -57.160047,
+            "maxDrawdownPct": 63.294766,
+            "trades": 161,
+            "wins": 43,
+            "profitFactor": 0.430018,
+            "feesPaid": 127.655023,
+            "meanHoldHours": 30.41,
+            "exposurePct": 41.711
+          },
+          "stress": {
+            "netPnl": -618.513978,
+            "endingEquity": 381.486022,
+            "returnPct": -61.851398,
+            "maxDrawdownPct": 67.999093,
+            "trades": 152,
+            "wins": 40,
+            "profitFactor": 0.396123,
+            "feesPaid": 120.360979,
+            "meanHoldHours": 31.18,
+            "exposurePct": 41.709
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -320.472828,
+            "endingEquity": 679.527172,
+            "returnPct": -32.047283,
+            "maxDrawdownPct": 42.264356,
+            "trades": 192,
+            "wins": 54,
+            "profitFactor": 0.636913,
+            "feesPaid": 152.958384,
+            "meanHoldHours": 31.75,
+            "exposurePct": 37.228
+          },
+          "stress": {
+            "netPnl": -406.193665,
+            "endingEquity": 593.806335,
+            "returnPct": -40.619366,
+            "maxDrawdownPct": 48.957019,
+            "trades": 188,
+            "wins": 48,
+            "profitFactor": 0.567598,
+            "feesPaid": 149.586586,
+            "meanHoldHours": 31.66,
+            "exposurePct": 37.228
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -661.195455,
+            "endingEquity": 338.804545,
+            "returnPct": -66.119545,
+            "maxDrawdownPct": 71.117546,
+            "trades": 292,
+            "wins": 69,
+            "profitFactor": 0.495837,
+            "feesPaid": 232.275893,
+            "meanHoldHours": 29.51,
+            "exposurePct": 35.359
+          },
+          "stress": {
+            "netPnl": -716.089098,
+            "endingEquity": 283.910902,
+            "returnPct": -71.60891,
+            "maxDrawdownPct": 75.740088,
+            "trades": 264,
+            "wins": 53,
+            "profitFactor": 0.448299,
+            "feesPaid": 209.765797,
+            "meanHoldHours": 29.73,
+            "exposurePct": 35.359
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -82.251126
+    },
+    {
+      "policy": {
+        "lookbackHours": 168,
+        "rebalanceHours": 12,
+        "rankRetention": 10,
+        "marketGate": "bullish",
+        "volatilityAdjusted": true
+      },
+      "metrics": {
+        "calibration": {
+          "normal": {
+            "netPnl": -487.042231,
+            "endingEquity": 512.957769,
+            "returnPct": -48.704223,
+            "maxDrawdownPct": 56.410094,
+            "trades": 182,
+            "wins": 56,
+            "profitFactor": 0.51961,
+            "feesPaid": 144.624546,
+            "meanHoldHours": 30.79,
+            "exposurePct": 41.711
+          },
+          "stress": {
+            "netPnl": -602.521888,
+            "endingEquity": 397.478112,
+            "returnPct": -60.252189,
+            "maxDrawdownPct": 65.128889,
+            "trades": 159,
+            "wins": 42,
+            "profitFactor": 0.406633,
+            "feesPaid": 125.99305,
+            "meanHoldHours": 30.11,
+            "exposurePct": 41.709
+          }
+        },
+        "validation": {
+          "normal": {
+            "netPnl": -230.236005,
+            "endingEquity": 769.763995,
+            "returnPct": -23.0236,
+            "maxDrawdownPct": 36.746134,
+            "trades": 195,
+            "wins": 55,
+            "profitFactor": 0.717472,
+            "feesPaid": 155.539229,
+            "meanHoldHours": 31.63,
+            "exposurePct": 37.228
+          },
+          "stress": {
+            "netPnl": -302.145629,
+            "endingEquity": 697.854371,
+            "returnPct": -30.214563,
+            "maxDrawdownPct": 41.209466,
+            "trades": 191,
+            "wins": 47,
+            "profitFactor": 0.647761,
+            "feesPaid": 152.195109,
+            "meanHoldHours": 31.92,
+            "exposurePct": 37.228
+          }
+        },
+        "retrospective": {
+          "normal": {
+            "netPnl": -557.634715,
+            "endingEquity": 442.365285,
+            "returnPct": -55.763472,
+            "maxDrawdownPct": 61.299702,
+            "trades": 318,
+            "wins": 77,
+            "profitFactor": 0.574133,
+            "feesPaid": 253.283513,
+            "meanHoldHours": 29.7,
+            "exposurePct": 35.359
+          },
+          "stress": {
+            "netPnl": -651.351403,
+            "endingEquity": 348.648597,
+            "returnPct": -65.13514,
+            "maxDrawdownPct": 69.3049,
+            "trades": 290,
+            "wins": 61,
+            "profitFactor": 0.496444,
+            "feesPaid": 230.695615,
+            "meanHoldHours": 30.04,
+            "exposurePct": 35.359
+          }
+        }
+      },
+      "calibrationQualified": false,
+      "score": -79.790856
+    }
+  ]
+}
