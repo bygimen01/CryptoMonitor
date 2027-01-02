@@ -1,0 +1,49 @@
+name: Walk-forward Asset Return Model Research
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - overnightResearch/2027-01-02/returnModelResearch.py
+      - overnightResearch/2027-01-02/returnModelAdaptive.py
+      - overnightResearch/2027-01-02/returnModelFutures.py
+      - .github/workflows/returnModelResearch.yml
+permissions:
+  contents: read
+concurrency:
+  group: asset-return-model-research
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0
+      - uses: actions/cache@v4
+        with:
+          path: carryData
+          key: binance-hourly-8assets-202501-202611-v1
+          restore-keys: binance-hourly-carry-202501-202611-v1
+      - run: python fundingResearch/fundingCarryDownload.py
+      - run: python fundingResearch/multiRegimeDownload.py
+      - run: python overnightResearch/2027-01-02/returnModelResearch.py carryData returnModelReplay.json
+      - run: python overnightResearch/2027-01-02/returnModelAdaptive.py carryData returnModelAdaptiveReplay.json
+      - run: python overnightResearch/2027-01-02/returnModelAdaptive.py carryData returnModelAdaptive6Replay.json 6
+      - run: python overnightResearch/2027-01-02/returnModelFutures.py carryData returnModelFuturesReplay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: asset-return-model-research
+          path: |
+            returnModelReplay.json
+            returnModelAdaptiveReplay.json
+            returnModelAdaptive6Replay.json
+            returnModelFuturesReplay.json
+          retention-days: 30
