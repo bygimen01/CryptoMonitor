@@ -1,0 +1,47 @@
+name: Event Pattern Classifier Research
+on:
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths:
+      - overnightResearch/2027-01-02/patternClassifierResearch.py
+      - overnightResearch/2027-01-02/patternClassifierFutures.py
+      - overnightResearch/2027-01-02/patternExpectedValue.py
+      - .github/workflows/patternClassifierResearch.yml
+permissions:
+  contents: read
+concurrency:
+  group: event-pattern-classifier-research
+  cancel-in-progress: false
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      MKL_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install numpy==2.3.5 pandas==2.2.3 scikit-learn==1.8.0
+      - uses: actions/cache@v4
+        with:
+          path: carryData
+          key: binance-hourly-8assets-202501-202611-v1
+          restore-keys: binance-hourly-carry-202501-202611-v1
+      - run: python fundingResearch/fundingCarryDownload.py
+      - run: python fundingResearch/multiRegimeDownload.py
+      - run: python overnightResearch/2027-01-02/patternClassifierResearch.py carryData patternClassifierReplay.json
+      - run: python overnightResearch/2027-01-02/patternClassifierFutures.py carryData patternClassifierFuturesReplay.json
+      - run: python overnightResearch/2027-01-02/patternExpectedValue.py carryData patternExpectedValueReplay.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: event-pattern-classifier-research
+          path: |
+            patternClassifierReplay.json
+            patternClassifierFuturesReplay.json
+            patternExpectedValueReplay.json
+          retention-days: 30

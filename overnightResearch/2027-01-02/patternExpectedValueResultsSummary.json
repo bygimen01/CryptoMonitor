@@ -1,0 +1,781 @@
+{
+  "configurations": 108,
+  "periods": {
+    "calibration": [
+      "2025-03-01",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective": [
+      "2026-01-01",
+      "2026-12-01"
+    ]
+  },
+  "selected": {
+    "spot-ridgeNet": {
+      "result": {
+        "policy": {
+          "market": "spot",
+          "family": "ridgeNet",
+          "exit": "balanced",
+          "threshold": 0.006,
+          "risk": "fixed"
+        },
+        "scores": {
+          "normal": {
+            "calibration": {
+              "returnPct": -1.3099,
+              "maxDrawdownPct": 9.8133,
+              "trades": 24,
+              "wins": 12,
+              "profitFactor": 0.9108,
+              "fees": 28.7739,
+              "withoutBest": -29.8788,
+              "patternTrades": {
+                "rebound": 11,
+                "breakout": 4,
+                "pullback": 6,
+                "volumeShock": 3
+              }
+            },
+            "validation": {
+              "returnPct": 5.1028,
+              "maxDrawdownPct": 4.2561,
+              "trades": 14,
+              "wins": 9,
+              "profitFactor": 2.0158,
+              "fees": 16.9023,
+              "withoutBest": 33.7485,
+              "patternTrades": {
+                "rebound": 5,
+                "breakout": 4,
+                "pullback": 0,
+                "volumeShock": 5
+              }
+            },
+            "retrospective": {
+              "returnPct": -7.838,
+              "maxDrawdownPct": 9.1245,
+              "trades": 17,
+              "wins": 4,
+              "profitFactor": 0.413,
+              "fees": 20.243,
+              "withoutBest": -94.4786,
+              "patternTrades": {
+                "rebound": 10,
+                "breakout": 1,
+                "pullback": 1,
+                "volumeShock": 5
+              }
+            }
+          },
+          "stress": {
+            "calibration": {
+              "returnPct": -5.395,
+              "maxDrawdownPct": 11.3407,
+              "trades": 23,
+              "wins": 10,
+              "profitFactor": 0.6705,
+              "fees": 27.492,
+              "withoutBest": -69.4658,
+              "patternTrades": {
+                "rebound": 9,
+                "breakout": 4,
+                "pullback": 6,
+                "volumeShock": 4
+              }
+            },
+            "validation": {
+              "returnPct": 1.7575,
+              "maxDrawdownPct": 4.603,
+              "trades": 14,
+              "wins": 7,
+              "profitFactor": 1.2933,
+              "fees": 16.8353,
+              "withoutBest": 1.5627,
+              "patternTrades": {
+                "rebound": 5,
+                "breakout": 4,
+                "pullback": 0,
+                "volumeShock": 5
+              }
+            },
+            "retrospective": {
+              "returnPct": -9.749,
+              "maxDrawdownPct": 10.7958,
+              "trades": 17,
+              "wins": 4,
+              "profitFactor": 0.3438,
+              "fees": 20.2047,
+              "withoutBest": -112.3269,
+              "patternTrades": {
+                "rebound": 10,
+                "breakout": 1,
+                "pullback": 1,
+                "volumeShock": 5
+              }
+            }
+          }
+        }
+      },
+      "trainingPassed": 0,
+      "passed": false
+    },
+    "spot-boostNet": {
+      "result": {
+        "policy": {
+          "market": "spot",
+          "family": "boostNet",
+          "exit": "fast",
+          "threshold": 0.006,
+          "risk": "adaptive"
+        },
+        "scores": {
+          "normal": {
+            "calibration": {
+              "returnPct": -0.4021,
+              "maxDrawdownPct": 0.9599,
+              "trades": 5,
+              "wins": 2,
+              "profitFactor": 0.7484,
+              "fees": 5.5515,
+              "withoutBest": -12.0265,
+              "patternTrades": {
+                "rebound": 2,
+                "breakout": 0,
+                "pullback": 2,
+                "volumeShock": 1
+              }
+            },
+            "validation": {
+              "returnPct": 0.7252,
+              "maxDrawdownPct": 0.2797,
+              "trades": 2,
+              "wins": 2,
+              "profitFactor": null,
+              "fees": 1.8884,
+              "withoutBest": 3.2506,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 2,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            },
+            "retrospective": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            }
+          },
+          "stress": {
+            "calibration": {
+              "returnPct": -2.7703,
+              "maxDrawdownPct": 2.9754,
+              "trades": 5,
+              "wins": 1,
+              "profitFactor": 0.1996,
+              "fees": 5.5041,
+              "withoutBest": -34.6101,
+              "patternTrades": {
+                "rebound": 2,
+                "breakout": 0,
+                "pullback": 2,
+                "volumeShock": 1
+              }
+            },
+            "validation": {
+              "returnPct": 0.3869,
+              "maxDrawdownPct": 0.5735,
+              "trades": 2,
+              "wins": 2,
+              "profitFactor": null,
+              "fees": 1.8816,
+              "withoutBest": 0.8386,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 2,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            },
+            "retrospective": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            }
+          }
+        }
+      },
+      "trainingPassed": 0,
+      "passed": false
+    },
+    "spot-conservativeNet": {
+      "result": {
+        "policy": {
+          "market": "spot",
+          "family": "conservativeNet",
+          "exit": "fast",
+          "threshold": 0.006,
+          "risk": "fixed"
+        },
+        "scores": {
+          "normal": {
+            "calibration": {
+              "returnPct": -0.2373,
+              "maxDrawdownPct": 0.6331,
+              "trades": 2,
+              "wins": 1,
+              "profitFactor": 0.6252,
+              "fees": 2.3953,
+              "withoutBest": -6.3311,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 1,
+                "volumeShock": 1
+              }
+            },
+            "validation": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            },
+            "retrospective": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            }
+          },
+          "stress": {
+            "calibration": {
+              "returnPct": -2.2908,
+              "maxDrawdownPct": 2.2908,
+              "trades": 2,
+              "wins": 0,
+              "profitFactor": 0.0,
+              "fees": 2.3541,
+              "withoutBest": -15.405,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 1,
+                "volumeShock": 1
+              }
+            },
+            "validation": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            },
+            "retrospective": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "rebound": 0,
+                "breakout": 0,
+                "pullback": 0,
+                "volumeShock": 0
+              }
+            }
+          }
+        }
+      },
+      "trainingPassed": 0,
+      "passed": false
+    },
+    "futures-ridgeNet": {
+      "result": {
+        "policy": {
+          "market": "futures",
+          "family": "ridgeNet",
+          "exit": "wide",
+          "threshold": 0.0,
+          "risk": "fixed"
+        },
+        "scores": {
+          "normal": {
+            "calibration": {
+              "returnPct": 18.1376,
+              "maxDrawdownPct": 12.7391,
+              "trades": 85,
+              "wins": 39,
+              "profitFactor": 1.3799,
+              "fees": 25.5008,
+              "funding": 0.1403,
+              "withoutBest": 136.8739,
+              "patternTrades": {
+                "reboundLong": 7,
+                "breakoutLong": 3,
+                "pullbackLong": 1,
+                "shockLong": 14,
+                "reboundShort": 22,
+                "breakoutShort": 35,
+                "pullbackShort": 0,
+                "shockShort": 3
+              },
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -29.7036,
+              "maxDrawdownPct": 32.9876,
+              "trades": 97,
+              "wins": 34,
+              "profitFactor": 0.4855,
+              "fees": 25.3313,
+              "funding": -2.5176,
+              "withoutBest": -315.8404,
+              "patternTrades": {
+                "reboundLong": 37,
+                "breakoutLong": 25,
+                "pullbackLong": 0,
+                "shockLong": 14,
+                "reboundShort": 3,
+                "breakoutShort": 17,
+                "pullbackShort": 0,
+                "shockShort": 1
+              },
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -14.9976,
+              "maxDrawdownPct": 32.4906,
+              "trades": 201,
+              "wins": 86,
+              "profitFactor": 0.8636,
+              "fees": 58.1621,
+              "funding": 0.6662,
+              "withoutBest": -174.7532,
+              "patternTrades": {
+                "reboundLong": 19,
+                "breakoutLong": 15,
+                "pullbackLong": 3,
+                "shockLong": 11,
+                "reboundShort": 71,
+                "breakoutShort": 56,
+                "pullbackShort": 17,
+                "shockShort": 9
+              },
+              "marginStress": 0
+            }
+          },
+          "stress": {
+            "calibration": {
+              "returnPct": 6.0613,
+              "maxDrawdownPct": 15.6231,
+              "trades": 90,
+              "wins": 39,
+              "profitFactor": 1.1083,
+              "fees": 27.0244,
+              "funding": -0.0239,
+              "withoutBest": 17.4866,
+              "patternTrades": {
+                "reboundLong": 7,
+                "breakoutLong": 3,
+                "pullbackLong": 0,
+                "shockLong": 16,
+                "reboundShort": 23,
+                "breakoutShort": 38,
+                "pullbackShort": 0,
+                "shockShort": 3
+              },
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -34.9175,
+              "maxDrawdownPct": 37.7358,
+              "trades": 99,
+              "wins": 31,
+              "profitFactor": 0.4354,
+              "fees": 25.0631,
+              "funding": -2.5002,
+              "withoutBest": -369.3394,
+              "patternTrades": {
+                "reboundLong": 37,
+                "breakoutLong": 27,
+                "pullbackLong": 0,
+                "shockLong": 14,
+                "reboundShort": 3,
+                "breakoutShort": 17,
+                "pullbackShort": 0,
+                "shockShort": 1
+              },
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -34.9234,
+              "maxDrawdownPct": 46.4693,
+              "trades": 208,
+              "wins": 78,
+              "profitFactor": 0.6991,
+              "fees": 54.3908,
+              "funding": 0.4164,
+              "withoutBest": -372.9088,
+              "patternTrades": {
+                "reboundLong": 19,
+                "breakoutLong": 15,
+                "pullbackLong": 3,
+                "shockLong": 11,
+                "reboundShort": 73,
+                "breakoutShort": 55,
+                "pullbackShort": 21,
+                "shockShort": 11
+              },
+              "marginStress": 0
+            }
+          }
+        }
+      },
+      "trainingPassed": 0,
+      "passed": false
+    },
+    "futures-boostNet": {
+      "result": {
+        "policy": {
+          "market": "futures",
+          "family": "boostNet",
+          "exit": "fast",
+          "threshold": 0.006,
+          "risk": "fixed"
+        },
+        "scores": {
+          "normal": {
+            "calibration": {
+              "returnPct": 2.147,
+              "maxDrawdownPct": 1.6535,
+              "trades": 9,
+              "wins": 5,
+              "profitFactor": 1.8294,
+              "fees": 2.6961,
+              "funding": 0.0111,
+              "withoutBest": 5.4882,
+              "patternTrades": {
+                "reboundLong": 3,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 2,
+                "reboundShort": 3,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 1
+              },
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "funding": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 0,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "funding": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 0,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            }
+          },
+          "stress": {
+            "calibration": {
+              "returnPct": -0.0026,
+              "maxDrawdownPct": 1.8547,
+              "trades": 8,
+              "wins": 3,
+              "profitFactor": 0.9992,
+              "fees": 2.4013,
+              "funding": 0.0026,
+              "withoutBest": -14.8703,
+              "patternTrades": {
+                "reboundLong": 2,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 2,
+                "reboundShort": 3,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 1
+              },
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "funding": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 0,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": 0.0,
+              "maxDrawdownPct": 0.0,
+              "trades": 0,
+              "wins": 0,
+              "profitFactor": null,
+              "fees": 0.0,
+              "funding": 0.0,
+              "withoutBest": 0,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 0,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            }
+          }
+        }
+      },
+      "trainingPassed": 0,
+      "passed": false
+    },
+    "futures-conservativeNet": {
+      "result": {
+        "policy": {
+          "market": "futures",
+          "family": "conservativeNet",
+          "exit": "balanced",
+          "threshold": 0.003,
+          "risk": "fixed"
+        },
+        "scores": {
+          "normal": {
+            "calibration": {
+              "returnPct": 7.3207,
+              "maxDrawdownPct": 1.2772,
+              "trades": 10,
+              "wins": 8,
+              "profitFactor": 5.7511,
+              "fees": 2.9654,
+              "funding": -0.0128,
+              "withoutBest": 58.0245,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 1,
+                "pullbackLong": 0,
+                "shockLong": 1,
+                "reboundShort": 5,
+                "breakoutShort": 3,
+                "pullbackShort": 0,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -1.6365,
+              "maxDrawdownPct": 1.6365,
+              "trades": 2,
+              "wins": 0,
+              "profitFactor": 0.0,
+              "fees": 0.597,
+              "funding": -0.0053,
+              "withoutBest": -8.9138,
+              "patternTrades": {
+                "reboundLong": 1,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 0,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 1
+              },
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": 0.1582,
+              "maxDrawdownPct": 1.6017,
+              "trades": 3,
+              "wins": 1,
+              "profitFactor": 1.1836,
+              "fees": 0.8988,
+              "funding": 0.0131,
+              "withoutBest": -8.6175,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 2,
+                "breakoutShort": 0,
+                "pullbackShort": 1,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            }
+          },
+          "stress": {
+            "calibration": {
+              "returnPct": 5.186,
+              "maxDrawdownPct": 2.0047,
+              "trades": 10,
+              "wins": 7,
+              "profitFactor": 3.0379,
+              "fees": 2.9472,
+              "funding": -0.0219,
+              "withoutBest": 37.4316,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 1,
+                "pullbackLong": 0,
+                "shockLong": 1,
+                "reboundShort": 5,
+                "breakoutShort": 3,
+                "pullbackShort": 0,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            },
+            "validation": {
+              "returnPct": -1.772,
+              "maxDrawdownPct": 1.772,
+              "trades": 2,
+              "wins": 0,
+              "profitFactor": 0.0,
+              "fees": 0.5965,
+              "funding": -0.0053,
+              "withoutBest": -10.0654,
+              "patternTrades": {
+                "reboundLong": 1,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 0,
+                "breakoutShort": 0,
+                "pullbackShort": 0,
+                "shockShort": 1
+              },
+              "marginStress": 0
+            },
+            "retrospective": {
+              "returnPct": -0.1608,
+              "maxDrawdownPct": 1.7294,
+              "trades": 3,
+              "wins": 1,
+              "profitFactor": 0.8546,
+              "fees": 0.9004,
+              "funding": 0.0131,
+              "withoutBest": -11.0559,
+              "patternTrades": {
+                "reboundLong": 0,
+                "breakoutLong": 0,
+                "pullbackLong": 0,
+                "shockLong": 0,
+                "reboundShort": 2,
+                "breakoutShort": 0,
+                "pullbackShort": 1,
+                "shockShort": 0
+              },
+              "marginStress": 0
+            }
+          }
+        }
+      },
+      "trainingPassed": 0,
+      "passed": false
+    }
+  }
+}
