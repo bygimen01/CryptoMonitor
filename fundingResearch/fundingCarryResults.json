@@ -1,0 +1,1348 @@
+{
+  "qualified": false,
+  "selection": "Single policy chosen on stressed calibration only; minimum 0.5% each half-year, 1% in 2026 Jan-Nov; 2 closed pairs minimum per period, <=10% max close drawdown, no potential liquidation",
+  "assets": [
+    "BTC",
+    "ETH",
+    "SOL"
+  ],
+  "periods": {
+    "calibration": [
+      "2025-01-15",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective": [
+      "2026-01-01",
+      "2026-12-01"
+    ]
+  },
+  "scenarios": {
+    "normal": 0.001,
+    "stress": 0.003
+  },
+  "spotFee": 0.002,
+  "perpFee": 0.0005,
+  "spotBudget": 250.0,
+  "marginBudget": 500.0,
+  "policyCount": 36,
+  "candidate": {
+    "policy": {
+      "lookbackDays": 7,
+      "entryAnnual": 0.06,
+      "exitAnnual": -0.03,
+      "minimumBasis": -0.002
+    },
+    "calibration": {
+      "normal": {
+        "netPnl": 1.88029390609222,
+        "returnPct": 0.1880293906092234,
+        "maxDrawdownPct": 0.23431453923383289,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.1069883743742839,
+        "funding": 3.905226211456178,
+        "basisPnl": -0.9179439309893993,
+        "heldHours": 4006,
+        "liquidations": 0,
+        "tradeDetails": [
+          {
+            "asset": "ETH",
+            "entry": "2025-01-15 01:00:00+00:00",
+            "exit": "2025-06-30 23:00:00+00:00",
+            "net": 1.8802939060924952,
+            "funding": 3.905226211456178,
+            "reason": "end"
+          }
+        ]
+      },
+      "stress": {
+        "netPnl": 0.10913392200518501,
+        "returnPct": 0.01091339220051779,
+        "maxDrawdownPct": 0.43972025261098224,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.1049507938121392,
+        "funding": 3.897439120306718,
+        "basisPnl": -2.68335440448921,
+        "heldHours": 4006,
+        "liquidations": 0,
+        "tradeDetails": [
+          {
+            "asset": "ETH",
+            "entry": "2025-01-15 01:00:00+00:00",
+            "exit": "2025-06-30 23:00:00+00:00",
+            "net": 0.10913392200536842,
+            "funding": 3.897439120306718,
+            "reason": "end"
+          }
+        ]
+      }
+    },
+    "validation": {
+      "normal": {
+        "netPnl": 6.045793500603963,
+        "returnPct": 0.6045793500603969,
+        "maxDrawdownPct": 0.24075097794898284,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.2985714859386261,
+        "funding": 8.363208947570293,
+        "basisPnl": -1.0188439610274986,
+        "heldHours": 4198,
+        "liquidations": 0,
+        "tradeDetails": [
+          {
+            "asset": "ETH",
+            "entry": "2025-07-10 01:00:00+00:00",
+            "exit": "2025-12-31 23:00:00+00:00",
+            "net": 6.045793500604168,
+            "funding": 8.363208947570293,
+            "reason": "end"
+          }
+        ]
+      },
+      "stress": {
+        "netPnl": 3.9603891609172024,
+        "returnPct": 0.39603891609172326,
+        "maxDrawdownPct": 0.47033805824033836,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.2959222849831447,
+        "funding": 8.346532558841345,
+        "basisPnl": -3.090221112941103,
+        "heldHours": 4198,
+        "liquidations": 0,
+        "tradeDetails": [
+          {
+            "asset": "ETH",
+            "entry": "2025-07-10 01:00:00+00:00",
+            "exit": "2025-12-31 23:00:00+00:00",
+            "net": 3.9603891609170967,
+            "funding": 8.346532558841345,
+            "reason": "end"
+          }
+        ]
+      }
+    },
+    "retrospective": {
+      "normal": {
+        "netPnl": 3.747724552358477,
+        "returnPct": 0.37477245523585,
+        "maxDrawdownPct": 0.3207560576111632,
+        "trades": 2,
+        "wins": 1,
+        "fees": 2.2467789112675174,
+        "funding": 7.78573390778579,
+        "basisPnl": -1.7912304441597606,
+        "heldHours": 5422,
+        "liquidations": 0,
+        "tradeDetails": [
+          {
+            "asset": "BTC",
+            "entry": "2026-01-01 01:00:00+00:00",
+            "exit": "2026-02-09 01:00:00+00:00",
+            "net": -0.9632665984031696,
+            "funding": 1.026480469299425,
+            "reason": "signal"
+          },
+          {
+            "asset": "BTC",
+            "entry": "2026-05-28 01:00:00+00:00",
+            "exit": "2026-11-30 23:00:00+00:00",
+            "net": 4.71099115076168,
+            "funding": 6.759253438486364,
+            "reason": "end"
+          }
+        ]
+      },
+      "stress": {
+        "netPnl": 0.15299695341923325,
+        "returnPct": 0.01529969534193043,
+        "maxDrawdownPct": 0.6981623858729108,
+        "trades": 2,
+        "wins": 1,
+        "fees": 2.2425989946954656,
+        "funding": 7.770209014649621,
+        "basisPnl": -5.37461306653466,
+        "heldHours": 5422,
+        "liquidations": 0,
+        "tradeDetails": [
+          {
+            "asset": "BTC",
+            "entry": "2026-01-01 01:00:00+00:00",
+            "exit": "2026-02-09 01:00:00+00:00",
+            "net": -2.758525203000328,
+            "funding": 1.0244336488222572,
+            "reason": "signal"
+          },
+          {
+            "asset": "BTC",
+            "entry": "2026-05-28 01:00:00+00:00",
+            "exit": "2026-11-30 23:00:00+00:00",
+            "net": 2.9115221564198257,
+            "funding": 6.745775365827366,
+            "reason": "end"
+          }
+        ]
+      }
+    }
+  },
+  "calibrationResults": [
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.06,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 1.88029390609222,
+        "returnPct": 0.1880293906092234,
+        "maxDrawdownPct": 0.23431453923383289,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.1069883743742839,
+        "funding": 3.905226211456178,
+        "basisPnl": -0.9179439309893993,
+        "heldHours": 4006,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.10913392200518501,
+        "returnPct": 0.01091339220051779,
+        "maxDrawdownPct": 0.43972025261098224,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.1049507938121392,
+        "funding": 3.897439120306718,
+        "basisPnl": -2.68335440448921,
+        "heldHours": 4006,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.12,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.12,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.12,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.12,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.24,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.24,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.24,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.24,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.12,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.12,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.12,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.12,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.24,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.24,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.24,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.24,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.12,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.12,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.12,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.12,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.24,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.24,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.24,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.24,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "funding": 0.0,
+        "basisPnl": 0.0,
+        "heldHours": 0,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.06,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 1.9726811141384815,
+        "returnPct": 0.1972681114138508,
+        "maxDrawdownPct": 0.22628060715344417,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.2852136497995805,
+        "funding": 4.132940247371952,
+        "basisPnl": -0.8750454834342793,
+        "heldHours": 3862,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -0.08330388974911784,
+        "returnPct": -0.008330388974908676,
+        "maxDrawdownPct": 0.42656838905371613,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.2826069733608456,
+        "funding": 4.124699090348277,
+        "basisPnl": -2.925396006736524,
+        "heldHours": 3862,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.06,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.3628665201933927,
+        "returnPct": 0.03628665201933501,
+        "maxDrawdownPct": 0.22628060715344417,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.2007921084649742,
+        "funding": 2.409307367827093,
+        "basisPnl": -0.8456487391683829,
+        "heldHours": 2328,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -1.5551693028714908,
+        "returnPct": -0.1555169302871473,
+        "maxDrawdownPct": 0.42656838905371613,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.198454995605252,
+        "funding": 2.4045031656978244,
+        "basisPnl": -2.7612174729642978,
+        "heldHours": 2328,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.06,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": 0.21072303611811094,
+        "returnPct": 0.021072303611813226,
+        "maxDrawdownPct": 0.22628060715344417,
+        "trades": 1,
+        "wins": 1,
+        "fees": 1.2210260569150853,
+        "funding": 2.300608560364426,
+        "basisPnl": -0.8688594673310347,
+        "heldHours": 2448,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -1.7393227203325523,
+        "returnPct": -0.17393227203325035,
+        "maxDrawdownPct": 0.42656838905371613,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.2186243615287933,
+        "funding": 2.2960211056079642,
+        "basisPnl": -2.8167194644118503,
+        "heldHours": 2448,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.06,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": -0.39545851960724576,
+        "returnPct": -0.03954585196072058,
+        "maxDrawdownPct": 0.22628060715344417,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1551929217462844,
+        "funding": 1.5557432683688928,
+        "basisPnl": -0.7960088662297851,
+        "heldHours": 960,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -2.239164209999103,
+        "returnPct": -0.2239164209999145,
+        "maxDrawdownPct": 0.42656838905371613,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1530013562022758,
+        "funding": 1.5526410883721449,
+        "basisPnl": -2.6388039421688654,
+        "heldHours": 960,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.06,
+        "exitAnnual": -0.03,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": -0.5196884748417006,
+        "returnPct": -0.05196884748417396,
+        "maxDrawdownPct": 0.22628060715344417,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.200147143092139,
+        "funding": 1.53080212048978,
+        "basisPnl": -0.8503434522393291,
+        "heldHours": 984,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -2.434940973755147,
+        "returnPct": -0.24349409737551841,
+        "maxDrawdownPct": 0.42656838905371613,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1978120975048079,
+        "funding": 1.5277496735895006,
+        "basisPnl": -2.764878549839782,
+        "heldHours": 984,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.06,
+        "exitAnnual": 0.0,
+        "minimumBasis": 0.0
+      },
+      "normal": {
+        "netPnl": -0.5196884748417006,
+        "returnPct": -0.05196884748417396,
+        "maxDrawdownPct": 0.22628060715344417,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.200147143092139,
+        "funding": 1.53080212048978,
+        "basisPnl": -0.8503434522393291,
+        "heldHours": 984,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -2.434940973755147,
+        "returnPct": -0.24349409737551841,
+        "maxDrawdownPct": 0.42656838905371613,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1978120975048079,
+        "funding": 1.5277496735895006,
+        "basisPnl": -2.764878549839782,
+        "heldHours": 984,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.06,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": -0.020294174760579153,
+        "returnPct": -0.002029417476057116,
+        "maxDrawdownPct": 0.3292994927318432,
+        "trades": 2,
+        "wins": 1,
+        "fees": 2.349966734196028,
+        "funding": 4.183387088560086,
+        "basisPnl": -1.85371452912451,
+        "heldHours": 3766,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -3.7722060286304213,
+        "returnPct": -0.3772206028630376,
+        "maxDrawdownPct": 0.712391671195985,
+        "trades": 2,
+        "wins": 0,
+        "fees": 2.345457362100253,
+        "funding": 4.175045339629758,
+        "basisPnl": -5.60179400615961,
+        "heldHours": 3766,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 7,
+        "entryAnnual": 0.06,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": -1.2899287483525086,
+        "returnPct": -0.12899287483525423,
+        "maxDrawdownPct": 0.3308141174107391,
+        "trades": 2,
+        "wins": 0,
+        "fees": 2.3836215510816743,
+        "funding": 3.0057763603975687,
+        "basisPnl": -1.9120835576682378,
+        "heldHours": 1750,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -5.092925653926272,
+        "returnPct": -0.5092925653926272,
+        "maxDrawdownPct": 0.7156969202494452,
+        "trades": 2,
+        "wins": 0,
+        "fees": 2.37900471486901,
+        "funding": 2.999782788392787,
+        "basisPnl": -5.7137037274498015,
+        "heldHours": 1750,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.06,
+        "exitAnnual": -0.03,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": -1.4591987956576986,
+        "returnPct": -0.14591987956577013,
+        "maxDrawdownPct": 0.3971303748708124,
+        "trades": 3,
+        "wins": 1,
+        "fees": 3.682642356216822,
+        "funding": 5.107527632850711,
+        "basisPnl": -2.884084072291402,
+        "heldHours": 3598,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -7.336025042457095,
+        "returnPct": -0.7336025042457117,
+        "maxDrawdownPct": 0.9833097471380257,
+        "trades": 3,
+        "wins": 0,
+        "fees": 3.675374887799606,
+        "funding": 5.097343131090289,
+        "basisPnl": -8.757993285747377,
+        "heldHours": 3598,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 3,
+        "entryAnnual": 0.06,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": -6.485504906034976,
+        "returnPct": -0.6485504906034945,
+        "maxDrawdownPct": 0.8815154913694642,
+        "trades": 5,
+        "wins": 0,
+        "fees": 5.994387184693004,
+        "funding": 4.2698804245201325,
+        "basisPnl": -4.760998145861609,
+        "heldHours": 3310,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -16.04319030372949,
+        "returnPct": -1.604319030372947,
+        "maxDrawdownPct": 1.8405515597435511,
+        "trades": 5,
+        "wins": 0,
+        "fees": 5.982732392042256,
+        "funding": 4.261366206325674,
+        "basisPnl": -14.321824118012897,
+        "heldHours": 3310,
+        "liquidations": 0
+      }
+    },
+    {
+      "policy": {
+        "lookbackDays": 1,
+        "entryAnnual": 0.06,
+        "exitAnnual": 0.0,
+        "minimumBasis": -0.002
+      },
+      "normal": {
+        "netPnl": -17.190689648102307,
+        "returnPct": -1.719068964810233,
+        "maxDrawdownPct": 1.970279460115273,
+        "trades": 10,
+        "wins": 1,
+        "fees": 12.413654237833649,
+        "funding": 4.850578758014814,
+        "basisPnl": -9.627614168283628,
+        "heldHours": 3118,
+        "liquidations": 0
+      },
+      "stress": {
+        "netPnl": -36.97592761981241,
+        "returnPct": -3.6975927619812388,
+        "maxDrawdownPct": 3.9473000048735574,
+        "trades": 10,
+        "wins": 0,
+        "fees": 12.38898802110084,
+        "funding": 4.840906616922066,
+        "basisPnl": -29.42784621563326,
+        "heldHours": 3118,
+        "liquidations": 0
+      }
+    }
+  ]
+}

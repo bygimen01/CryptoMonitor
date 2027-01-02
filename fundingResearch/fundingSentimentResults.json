@@ -1,0 +1,1556 @@
+{
+  "qualified": false,
+  "selection": "Single policy selected on stressed calibration, min return 0.5% in both 2025 halves, 1% in 2026; min trades 10 per half, 20 in 2026, max close drawdown 15%",
+  "assets": [
+    "BTC",
+    "ETH",
+    "SOL"
+  ],
+  "periods": {
+    "calibration": [
+      "2025-01-15",
+      "2025-07-01"
+    ],
+    "validation": [
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "retrospective": [
+      "2026-01-01",
+      "2026-12-01"
+    ]
+  },
+  "scenarios": {
+    "normal": 0.001,
+    "stress": 0.003
+  },
+  "spotFee": 0.002,
+  "positionBudget": 300.0,
+  "maxPositions": 2,
+  "policyCount": 36,
+  "calibrationEligible": 2,
+  "candidate": {
+    "policy": {
+      "family": "contrarian",
+      "lookbackDays": 1,
+      "threshold": 0.12,
+      "holdHours": 24,
+      "target": 0.035,
+      "stop": 0.025
+    },
+    "calibration": {
+      "normal": {
+        "netPnl": 26.313561011004822,
+        "returnPct": 2.6313561011004793,
+        "maxDrawdownPct": 4.123284719677009,
+        "trades": 11,
+        "wins": 6,
+        "fees": 13.252785387407606,
+        "tradeDetails": [
+          {
+            "asset": "SOL",
+            "entry": "2025-01-20 02:00:00+00:00",
+            "exit": "2025-01-20 03:00:00+00:00",
+            "net": -14.03342016615153
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-01-20 15:00:00+00:00",
+            "exit": "2025-01-20 18:00:00+00:00",
+            "net": -17.47012013701135
+          },
+          {
+            "asset": "ETH",
+            "entry": "2025-02-03 19:00:00+00:00",
+            "exit": "2025-02-03 23:00:00+00:00",
+            "net": 13.18822480159929
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-04 23:00:00+00:00",
+            "exit": "2025-02-05 17:00:00+00:00",
+            "net": -10.066405401580596
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-10 03:00:00+00:00",
+            "exit": "2025-02-10 14:00:00+00:00",
+            "net": 12.719808938875246
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-11 15:00:00+00:00",
+            "exit": "2025-02-12 04:00:00+00:00",
+            "net": -9.871568345458684
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-17 06:00:00+00:00",
+            "exit": "2025-02-17 17:00:00+00:00",
+            "net": -11.298199218346724
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-04 03:00:00+00:00",
+            "exit": "2025-04-04 17:00:00+00:00",
+            "net": 14.309252572285232
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-08 18:00:00+00:00",
+            "exit": "2025-04-09 18:00:00+00:00",
+            "net": 38.52947081617168
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-20 13:00:00+00:00",
+            "exit": "2025-04-21 13:00:00+00:00",
+            "net": 1.2327427331338185
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-22 02:00:00+00:00",
+            "exit": "2025-04-22 15:00:00+00:00",
+            "net": 9.073774417488607
+          }
+        ]
+      },
+      "stress": {
+        "netPnl": 15.447497007010725,
+        "returnPct": 1.5447497007010647,
+        "maxDrawdownPct": 5.064911152811305,
+        "trades": 11,
+        "wins": 6,
+        "fees": 13.231009708040887,
+        "tradeDetails": [
+          {
+            "asset": "SOL",
+            "entry": "2025-01-20 02:00:00+00:00",
+            "exit": "2025-01-20 03:00:00+00:00",
+            "net": -15.175006737104695
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-01-20 15:00:00+00:00",
+            "exit": "2025-01-20 18:00:00+00:00",
+            "net": -18.597987305727315
+          },
+          {
+            "asset": "ETH",
+            "entry": "2025-02-03 19:00:00+00:00",
+            "exit": "2025-02-03 23:00:00+00:00",
+            "net": 11.93796866389988
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-04 23:00:00+00:00",
+            "exit": "2025-02-05 17:00:00+00:00",
+            "net": -11.223828406233906
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-10 03:00:00+00:00",
+            "exit": "2025-02-10 14:00:00+00:00",
+            "net": 11.471422730378151
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-11 15:00:00+00:00",
+            "exit": "2025-02-12 04:00:00+00:00",
+            "net": -11.029769145079968
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-02-17 06:00:00+00:00",
+            "exit": "2025-02-17 17:00:00+00:00",
+            "net": -12.450704867691627
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-04 03:00:00+00:00",
+            "exit": "2025-04-04 17:00:00+00:00",
+            "net": 13.054521260425815
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-08 18:00:00+00:00",
+            "exit": "2025-04-09 18:00:00+00:00",
+            "net": 37.1780517168483
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-20 13:00:00+00:00",
+            "exit": "2025-04-21 13:00:00+00:00",
+            "net": 0.030213213651677506
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-04-22 02:00:00+00:00",
+            "exit": "2025-04-22 16:00:00+00:00",
+            "net": 10.25261588364424
+          }
+        ]
+      }
+    },
+    "validation": {
+      "normal": {
+        "netPnl": -43.99134766462089,
+        "returnPct": -4.399134766462087,
+        "maxDrawdownPct": 4.400911490648377,
+        "trades": 4,
+        "wins": 0,
+        "fees": 4.7118601867208465,
+        "tradeDetails": [
+          {
+            "asset": "SOL",
+            "entry": "2025-10-11 03:00:00+00:00",
+            "exit": "2025-10-11 06:00:00+00:00",
+            "net": -11.455967454961524
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-10-11 18:00:00+00:00",
+            "exit": "2025-10-11 20:00:00+00:00",
+            "net": -10.722039631780888
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-10-31 02:00:00+00:00",
+            "exit": "2025-11-01 02:00:00+00:00",
+            "net": -2.0027447558404674
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-11-04 02:00:00+00:00",
+            "exit": "2025-11-04 06:00:00+00:00",
+            "net": -19.810595822038124
+          }
+        ]
+      },
+      "stress": {
+        "netPnl": -48.60616648078667,
+        "returnPct": -4.860616648078664,
+        "maxDrawdownPct": 4.862386279532393,
+        "trades": 4,
+        "wins": 0,
+        "fees": 4.702612052820714,
+        "tradeDetails": [
+          {
+            "asset": "SOL",
+            "entry": "2025-10-11 03:00:00+00:00",
+            "exit": "2025-10-11 06:00:00+00:00",
+            "net": -12.60784328910097
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-10-11 18:00:00+00:00",
+            "exit": "2025-10-11 20:00:00+00:00",
+            "net": -11.876845326281853
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-10-31 02:00:00+00:00",
+            "exit": "2025-11-01 02:00:00+00:00",
+            "net": -3.192358118930997
+          },
+          {
+            "asset": "SOL",
+            "entry": "2025-11-04 02:00:00+00:00",
+            "exit": "2025-11-04 06:00:00+00:00",
+            "net": -20.92911974647285
+          }
+        ]
+      }
+    },
+    "retrospective": {
+      "normal": {
+        "netPnl": -51.880749220707344,
+        "returnPct": -5.188074922070729,
+        "maxDrawdownPct": 8.318848433954821,
+        "trades": 27,
+        "wins": 12,
+        "fees": 32.29616016320237,
+        "tradeDetails": [
+          {
+            "asset": "SOL",
+            "entry": "2026-01-30 11:00:00+00:00",
+            "exit": "2026-01-31 11:00:00+00:00",
+            "net": 0.4693917487088015
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-01-31 23:00:00+00:00",
+            "exit": "2026-02-01 21:00:00+00:00",
+            "net": -9.01272395828181
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-03 20:00:00+00:00",
+            "exit": "2026-02-04 12:00:00+00:00",
+            "net": -10.49892092235234
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-05 00:00:00+00:00",
+            "exit": "2026-02-05 13:00:00+00:00",
+            "net": -10.179716833567909
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-02-06 02:00:00+00:00",
+            "exit": "2026-02-06 09:00:00+00:00",
+            "net": -10.701402818432086
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-06 10:00:00+00:00",
+            "exit": "2026-02-06 16:00:00+00:00",
+            "net": 9.717127241557193
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-08 23:00:00+00:00",
+            "exit": "2026-02-09 09:00:00+00:00",
+            "net": -10.488846779488597
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-10 18:00:00+00:00",
+            "exit": "2026-02-10 21:00:00+00:00",
+            "net": -9.802011976346591
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-02-11 12:00:00+00:00",
+            "exit": "2026-02-12 12:00:00+00:00",
+            "net": 3.6042687789218917
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-12 02:00:00+00:00",
+            "exit": "2026-02-12 17:00:00+00:00",
+            "net": -9.655784188886571
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-18 21:00:00+00:00",
+            "exit": "2026-02-19 21:00:00+00:00",
+            "net": 1.029024272969366
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-23 10:00:00+00:00",
+            "exit": "2026-02-23 18:00:00+00:00",
+            "net": -9.76207352705012
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-02-23 10:00:00+00:00",
+            "exit": "2026-02-23 18:00:00+00:00",
+            "net": -10.201311929243559
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-24 08:00:00+00:00",
+            "exit": "2026-02-25 02:00:00+00:00",
+            "net": 18.150419194992367
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-28 10:00:00+00:00",
+            "exit": "2026-02-28 18:00:00+00:00",
+            "net": 9.500757923794595
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-08 15:00:00+00:00",
+            "exit": "2026-03-09 15:00:00+00:00",
+            "net": 9.038021473919912
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-22 13:00:00+00:00",
+            "exit": "2026-03-23 13:00:00+00:00",
+            "net": 8.354006662168672
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-26 21:00:00+00:00",
+            "exit": "2026-03-27 11:00:00+00:00",
+            "net": -13.294600298958699
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-28 00:00:00+00:00",
+            "exit": "2026-03-29 00:00:00+00:00",
+            "net": -5.454454892577758
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-29 19:00:00+00:00",
+            "exit": "2026-03-30 19:00:00+00:00",
+            "net": 1.3766218366918679
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-04-07 10:00:00+00:00",
+            "exit": "2026-04-07 23:00:00+00:00",
+            "net": 16.23572063041479
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-04-19 11:00:00+00:00",
+            "exit": "2026-04-20 11:00:00+00:00",
+            "net": -3.676712303884699
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-04 12:00:00+00:00",
+            "exit": "2026-06-05 06:00:00+00:00",
+            "net": -12.430850732846181
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-05 20:00:00+00:00",
+            "exit": "2026-06-06 05:00:00+00:00",
+            "net": -13.781115377890217
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-06 21:00:00+00:00",
+            "exit": "2026-06-07 05:00:00+00:00",
+            "net": 9.00538852373262
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-23 21:00:00+00:00",
+            "exit": "2026-06-24 16:00:00+00:00",
+            "net": -9.139572854507492
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-11-21 10:00:00+00:00",
+            "exit": "2026-11-21 14:00:00+00:00",
+            "net": 9.718601885735552
+          }
+        ]
+      },
+      "stress": {
+        "netPnl": -92.60235242143517,
+        "returnPct": -9.260235242143523,
+        "maxDrawdownPct": 10.768965737093534,
+        "trades": 28,
+        "wins": 10,
+        "fees": 33.41455854398163,
+        "tradeDetails": [
+          {
+            "asset": "SOL",
+            "entry": "2026-01-30 11:00:00+00:00",
+            "exit": "2026-01-31 11:00:00+00:00",
+            "net": -0.7300904523306144
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-01-31 23:00:00+00:00",
+            "exit": "2026-02-01 16:00:00+00:00",
+            "net": -9.860534791400141
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-02 05:00:00+00:00",
+            "exit": "2026-02-02 16:00:00+00:00",
+            "net": 10.01489933218835
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-03 20:00:00+00:00",
+            "exit": "2026-02-04 12:00:00+00:00",
+            "net": -11.654617312970913
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-05 00:00:00+00:00",
+            "exit": "2026-02-05 12:00:00+00:00",
+            "net": -9.853386292158007
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-02-06 02:00:00+00:00",
+            "exit": "2026-02-06 09:00:00+00:00",
+            "net": -11.856290895668167
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-06 10:00:00+00:00",
+            "exit": "2026-02-06 16:00:00+00:00",
+            "net": 8.480727822231358
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-08 23:00:00+00:00",
+            "exit": "2026-02-09 09:00:00+00:00",
+            "net": -11.644583386366776
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-10 18:00:00+00:00",
+            "exit": "2026-02-10 19:00:00+00:00",
+            "net": -9.911091283605913
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-02-11 12:00:00+00:00",
+            "exit": "2026-02-12 12:00:00+00:00",
+            "net": 2.39227206125139
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-12 02:00:00+00:00",
+            "exit": "2026-02-12 17:00:00+00:00",
+            "net": -10.814846404885714
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-18 21:00:00+00:00",
+            "exit": "2026-02-19 21:00:00+00:00",
+            "net": -0.17269199673188496
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-23 10:00:00+00:00",
+            "exit": "2026-02-23 18:00:00+00:00",
+            "net": -10.920711433043607
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-02-23 10:00:00+00:00",
+            "exit": "2026-02-23 18:00:00+00:00",
+            "net": -11.358196383271945
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-24 08:00:00+00:00",
+            "exit": "2026-02-25 02:00:00+00:00",
+            "net": 16.880353838728865
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-02-28 10:00:00+00:00",
+            "exit": "2026-02-28 19:00:00+00:00",
+            "net": 11.939555822679438
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-08 15:00:00+00:00",
+            "exit": "2026-03-09 15:00:00+00:00",
+            "net": 7.804333063779268
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-22 13:00:00+00:00",
+            "exit": "2026-03-23 13:00:00+00:00",
+            "net": 7.123048858254322
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-26 21:00:00+00:00",
+            "exit": "2026-03-27 11:00:00+00:00",
+            "net": -14.439136259449754
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-28 00:00:00+00:00",
+            "exit": "2026-03-29 00:00:00+00:00",
+            "net": -6.630288932429835
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-03-29 19:00:00+00:00",
+            "exit": "2026-03-30 19:00:00+00:00",
+            "net": 0.17351794781120589
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-04-07 10:00:00+00:00",
+            "exit": "2026-04-07 15:00:00+00:00",
+            "net": -9.599348275124783
+          },
+          {
+            "asset": "ETH",
+            "entry": "2026-04-19 11:00:00+00:00",
+            "exit": "2026-04-20 00:00:00+00:00",
+            "net": -9.999059269138456
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-04 12:00:00+00:00",
+            "exit": "2026-06-05 04:00:00+00:00",
+            "net": -9.860202528138643
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-05 20:00:00+00:00",
+            "exit": "2026-06-06 05:00:00+00:00",
+            "net": -14.923709156602627
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-06 21:00:00+00:00",
+            "exit": "2026-06-07 06:00:00+00:00",
+            "net": 8.636223105935244
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-06-23 21:00:00+00:00",
+            "exit": "2026-06-24 16:00:00+00:00",
+            "net": -10.300695800566245
+          },
+          {
+            "asset": "SOL",
+            "entry": "2026-11-21 10:00:00+00:00",
+            "exit": "2026-11-21 14:00:00+00:00",
+            "net": 8.482196579589072
+          }
+        ]
+      }
+    }
+  },
+  "calibrationResults": [
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.12,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": 26.313561011004822,
+        "returnPct": 2.6313561011004793,
+        "maxDrawdownPct": 4.123284719677009,
+        "trades": 11,
+        "wins": 6,
+        "fees": 13.252785387407606
+      },
+      "stress": {
+        "netPnl": 15.447497007010725,
+        "returnPct": 1.5447497007010647,
+        "maxDrawdownPct": 5.064911152811305,
+        "trades": 11,
+        "wins": 6,
+        "fees": 13.231009708040887
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.12,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 18.734102492376223,
+        "returnPct": 1.873410249237617,
+        "maxDrawdownPct": 5.85863491938842,
+        "trades": 8,
+        "wins": 3,
+        "fees": 9.63758169172149
+      },
+      "stress": {
+        "netPnl": 14.436518170077079,
+        "returnPct": 1.4436518170077184,
+        "maxDrawdownPct": 6.5317640490435,
+        "trades": 8,
+        "wins": 3,
+        "fees": 9.628969298290027
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.06,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 13.949813599260096,
+        "returnPct": 1.3949813599260175,
+        "maxDrawdownPct": 7.728261193335285,
+        "trades": 12,
+        "wins": 6,
+        "fees": 14.428013138505476
+      },
+      "stress": {
+        "netPnl": 6.230942790346489,
+        "returnPct": 0.6230942790346417,
+        "maxDrawdownPct": 8.410567234099057,
+        "trades": 12,
+        "wins": 6,
+        "fees": 14.412544459529697
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.06,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": -4.129167825243144,
+        "returnPct": -0.4129167825243196,
+        "maxDrawdownPct": 10.65670937208437,
+        "trades": 23,
+        "wins": 9,
+        "fees": 27.591835515020282
+      },
+      "stress": {
+        "netPnl": 2.9456555305837355,
+        "returnPct": 0.29456555305837906,
+        "maxDrawdownPct": 8.83821778990443,
+        "trades": 22,
+        "wins": 9,
+        "fees": 26.406008717718173
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.24,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.24,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.24,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.12,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.12,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.12,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.24,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.24,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.24,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.12,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.12,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.12,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.24,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.24,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.24,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      },
+      "stress": {
+        "netPnl": 0.0,
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.12,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": -2.592555642539537,
+        "returnPct": -0.25925556425395735,
+        "maxDrawdownPct": 3.2131890363269506,
+        "trades": 4,
+        "wins": 2,
+        "fees": 4.794823697787141
+      },
+      "stress": {
+        "netPnl": -4.959966989276381,
+        "returnPct": -0.49599669892763654,
+        "maxDrawdownPct": 3.442938980431604,
+        "trades": 4,
+        "wins": 2,
+        "fees": 4.790079386471035
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.12,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -0.5810969326812483,
+        "returnPct": -0.05810969326812687,
+        "maxDrawdownPct": 2.1596097911518326,
+        "trades": 5,
+        "wins": 3,
+        "fees": 5.998859477184816
+      },
+      "stress": {
+        "netPnl": -5.28273013528019,
+        "returnPct": -0.5282730135280245,
+        "maxDrawdownPct": 3.0282732795364113,
+        "trades": 5,
+        "wins": 2,
+        "fees": 5.989437366558364
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.24,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": -10.090810036007838,
+        "returnPct": -1.009081003600787,
+        "maxDrawdownPct": 1.0090810036007838,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1797827358187836
+      },
+      "stress": {
+        "netPnl": -11.248135616679292,
+        "returnPct": -1.1248135616679256,
+        "maxDrawdownPct": 1.1248135616679291,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1774634460779587
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.24,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": -20.950246439237617,
+        "returnPct": -2.0950246439237596,
+        "maxDrawdownPct": 2.0961689470221017,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.1580203382171206
+      },
+      "stress": {
+        "netPnl": -22.064220846589365,
+        "returnPct": -2.206422084658932,
+        "maxDrawdownPct": 2.2075618196673528,
+        "trades": 1,
+        "wins": 0,
+        "fees": 1.155787924575133
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.24,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -20.367294462303107,
+        "returnPct": -2.036729446230312,
+        "maxDrawdownPct": 2.0367294462303107,
+        "trades": 2,
+        "wins": 0,
+        "fees": 2.3591933786710593
+      },
+      "stress": {
+        "netPnl": -22.68120440629582,
+        "returnPct": -2.268120440629584,
+        "maxDrawdownPct": 2.268120440629582,
+        "trades": 2,
+        "wins": 0,
+        "fees": 2.3545562845949215
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.12,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": -27.381626973933635,
+        "returnPct": -2.738162697393365,
+        "maxDrawdownPct": 5.101744794637002,
+        "trades": 4,
+        "wins": 1,
+        "fees": 4.745146200129037
+      },
+      "stress": {
+        "netPnl": -28.74458039964952,
+        "returnPct": -2.8744580399649555,
+        "maxDrawdownPct": 5.39790127341289,
+        "trades": 4,
+        "wins": 1,
+        "fees": 4.742414830538424
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.06,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": -24.374764287299286,
+        "returnPct": -2.4374764287299233,
+        "maxDrawdownPct": 5.777641204451243,
+        "trades": 18,
+        "wins": 8,
+        "fees": 21.551239177324966
+      },
+      "stress": {
+        "netPnl": -41.92367195904285,
+        "returnPct": -4.192367195904289,
+        "maxDrawdownPct": 7.041900175243472,
+        "trades": 18,
+        "wins": 8,
+        "fees": 21.516071025678187
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.12,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -45.1264739042706,
+        "returnPct": -4.512647390427061,
+        "maxDrawdownPct": 6.355514788373967,
+        "trades": 14,
+        "wins": 5,
+        "fees": 16.709633384829385
+      },
+      "stress": {
+        "netPnl": -59.81071557538303,
+        "returnPct": -5.981071557538298,
+        "maxDrawdownPct": 7.696821339772009,
+        "trades": 14,
+        "wins": 5,
+        "fees": 16.680206046811122
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 3,
+        "threshold": 0.06,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -34.471020368172276,
+        "returnPct": -3.447102036817229,
+        "maxDrawdownPct": 6.6472524180819335,
+        "trades": 28,
+        "wins": 13,
+        "fees": 33.53105419939899
+      },
+      "stress": {
+        "netPnl": -63.156823648165414,
+        "returnPct": -6.315682364816544,
+        "maxDrawdownPct": 9.032749301381319,
+        "trades": 28,
+        "wins": 12,
+        "fees": 33.473567619679564
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.06,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": -11.914389292285023,
+        "returnPct": -1.1914389292285055,
+        "maxDrawdownPct": 9.191688824726727,
+        "trades": 38,
+        "wins": 19,
+        "fees": 45.57630586908175
+      },
+      "stress": {
+        "netPnl": -82.6965986859691,
+        "returnPct": -8.269659868596912,
+        "maxDrawdownPct": 14.869575173273313,
+        "trades": 38,
+        "wins": 15,
+        "fees": 45.43445775406435
+      }
+    },
+    {
+      "policy": {
+        "family": "contrarian",
+        "lookbackDays": 1,
+        "threshold": 0.06,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -119.23424119616095,
+        "returnPct": -11.923424119616099,
+        "maxDrawdownPct": 14.879161632415752,
+        "trades": 46,
+        "wins": 17,
+        "fees": 54.96127442574062
+      },
+      "stress": {
+        "netPnl": -187.91235211333674,
+        "returnPct": -18.791235211333678,
+        "maxDrawdownPct": 20.23726620780417,
+        "trades": 46,
+        "wins": 15,
+        "fees": 54.823642940936665
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.06,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": -144.184173076879,
+        "returnPct": -14.418417307687903,
+        "maxDrawdownPct": 26.134855375864724,
+        "trades": 61,
+        "wins": 22,
+        "fees": 72.91134656254019
+      },
+      "stress": {
+        "netPnl": -221.97856979438745,
+        "returnPct": -22.197856979438747,
+        "maxDrawdownPct": 30.12472949138356,
+        "trades": 61,
+        "wins": 20,
+        "fees": 72.75544596791588
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.06,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": -147.8652438431768,
+        "returnPct": -14.786524384317678,
+        "maxDrawdownPct": 20.48182729380957,
+        "trades": 66,
+        "wins": 23,
+        "fees": 78.9039936673129
+      },
+      "stress": {
+        "netPnl": -238.9214458330631,
+        "returnPct": -23.892144583306308,
+        "maxDrawdownPct": 26.691329386207798,
+        "trades": 67,
+        "wins": 21,
+        "fees": 79.92152110863492
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.06,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -147.55180879044747,
+        "returnPct": -14.75518087904475,
+        "maxDrawdownPct": 20.283713262573286,
+        "trades": 97,
+        "wins": 36,
+        "fees": 116.10477059426609
+      },
+      "stress": {
+        "netPnl": -255.88977092206494,
+        "returnPct": -25.588977092206488,
+        "maxDrawdownPct": 28.102031982778243,
+        "trades": 97,
+        "wins": 31,
+        "fees": 115.88766044971376
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 3,
+        "threshold": 0.06,
+        "holdHours": 72,
+        "target": 0.06,
+        "stop": 0.04
+      },
+      "normal": {
+        "netPnl": -259.77652362643494,
+        "returnPct": -25.97765236264349,
+        "maxDrawdownPct": 30.18853940013685,
+        "trades": 41,
+        "wins": 9,
+        "fees": 48.67960256506292
+      },
+      "stress": {
+        "netPnl": -293.6487153871808,
+        "returnPct": -29.364871538718084,
+        "maxDrawdownPct": 33.08133991986581,
+        "trades": 41,
+        "wins": 9,
+        "fees": 48.611722421253795
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.06,
+        "holdHours": 24,
+        "target": 0.035,
+        "stop": 0.025
+      },
+      "normal": {
+        "netPnl": -303.3853103713544,
+        "returnPct": -30.33853103713544,
+        "maxDrawdownPct": 34.883015668328085,
+        "trades": 104,
+        "wins": 34,
+        "fees": 124.19251260806597
+      },
+      "stress": {
+        "netPnl": -371.55126189363364,
+        "returnPct": -37.155126189363365,
+        "maxDrawdownPct": 40.755305679640635,
+        "trades": 102,
+        "wins": 29,
+        "fees": 121.65589789475654
+      }
+    },
+    {
+      "policy": {
+        "family": "continuation",
+        "lookbackDays": 1,
+        "threshold": 0.06,
+        "holdHours": 12,
+        "target": 0.02,
+        "stop": 0.02
+      },
+      "normal": {
+        "netPnl": -258.97548979988824,
+        "returnPct": -25.897548979988827,
+        "maxDrawdownPct": 29.852670191371267,
+        "trades": 140,
+        "wins": 52,
+        "fees": 167.4816830451731
+      },
+      "stress": {
+        "netPnl": -410.7887445928686,
+        "returnPct": -41.078874459286865,
+        "maxDrawdownPct": 42.25331022298004,
+        "trades": 143,
+        "wins": 43,
+        "fees": 170.77746246568572
+      }
+    }
+  ]
+}
