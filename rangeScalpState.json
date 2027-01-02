@@ -2,23 +2,9 @@
   "version": 1,
   "mode": "paperSpotPublicQuotesResearchOnly",
   "initialCapital": 1000.0,
-  "cash": 89.0743558950291,
-  "equity": 869.7083841847493,
+  "cash": 349.0778992499491,
+  "equity": 869.0636893134392,
   "positions": {
-    "UNI": {
-      "quantity": 58.13,
-      "entryPrice": 4.518257999999999,
-      "entryTotal": 263.17163021508,
-      "feeRate": 0.002,
-      "openedAt": 1798874160.1846697,
-      "signalCandle": 1798873200,
-      "targetPrice": 4.572477095999999,
-      "stopPrice": 4.482111935999999,
-      "maxSeconds": 7200,
-      "lastQuote": 260.58339068622,
-      "lastExitPrice": 4.491753,
-      "lastQuoteAt": "2027-01-02T07:39:56.302560+00:00"
-    },
     "SUI": {
       "quantity": 502.9,
       "entryPrice": 0.5213587395903758,
@@ -29,9 +15,9 @@
       "targetPrice": 0.5276150444654604,
       "stopPrice": 0.5171878696736528,
       "maxSeconds": 7200,
-      "lastQuote": 260.20235527923006,
-      "lastExitPrice": 0.5184406500000002,
-      "lastQuoteAt": "2027-01-02T07:39:56.970995+00:00"
+      "lastQuote": 260.25251960452005,
+      "lastExitPrice": 0.5185406,
+      "lastQuoteAt": "2027-01-02T07:43:02.317954+00:00"
     },
     "LINK": {
       "quantity": 36.86,
@@ -43,22 +29,22 @@
       "targetPrice": 7.187406516094411,
       "stopPrice": 7.045362909056972,
       "maxSeconds": 7200,
-      "lastQuote": 259.84828232427003,
-      "lastExitPrice": 7.063728170510039,
-      "lastQuoteAt": "2027-01-02T07:39:57.631471+00:00"
+      "lastQuote": 259.73327045897,
+      "lastExitPrice": 7.060601682447098,
+      "lastQuoteAt": "2027-01-02T07:43:02.960882+00:00"
     }
   },
-  "closedTrades": 62,
+  "closedTrades": 63,
   "wins": 13,
-  "realizedPnl": -122.72838062407106,
-  "totalFees": 70.75305920408367,
+  "realizedPnl": -125.89646748423104,
+  "totalFees": 71.27410838916367,
   "peakEquity": 1000.0,
-  "maxDrawdown": 0.13109135226699098,
+  "maxDrawdown": 0.13141281691426088,
   "scans": 4259,
   "signals": 315,
   "skipped": 189,
   "observationGaps": 11,
-  "lastObservation": "2027-01-02T07:39:57.631544+00:00",
+  "lastObservation": "2027-01-02T07:43:02.960925+00:00",
   "lastSignalCandles": {
     "ETH": 1798841700,
     "PEPE": 1798806600,
@@ -141,9 +127,9 @@
       "pnl": -1.2237855331099468
     },
     "UNI": {
-      "trades": 5,
+      "trades": 6,
       "wins": 2,
-      "pnl": -5.03973070021982
+      "pnl": -8.207817560379794
     },
     "ETH": {
       "trades": 1,
@@ -543,11 +529,11 @@
   },
   "lastSuccessfulScan": "2027-01-02T07:30:36.415538+00:00",
   "currentRun": {
-    "seconds": 1867.2,
-    "quotes": 72,
+    "seconds": 2052.5,
+    "quotes": 79,
     "scans": 51,
     "entries": 3,
-    "exits": 0
+    "exits": 1
   },
   "lastExitCandles": {
     "NEAR": 1798839900,
@@ -562,7 +548,7 @@
     "SUI": 1798841700,
     "AVAX": 1798451100,
     "DOGE": 1798755300,
-    "UNI": 1798835400,
+    "UNI": 1798874100,
     "ETH": 1798841700
   }
 }
