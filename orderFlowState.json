@@ -5,7 +5,7 @@
   "marginFraction": 0.05,
   "delayMs": 250,
   "extraSlippageBps": 1.0,
-  "lastObservation": "2027-01-02T00:01:16.784399+00:00",
+  "lastObservation": "2027-01-02T00:05:17.789998+00:00",
   "portfolios": {
     "10": {
       "leverage": 10,
@@ -106,7 +106,7 @@
   },
   "diagnostics": {
     "BTC": {
-      "validFrames": 1000004,
+      "validFrames": 1000885,
       "rawSignals": 12,
       "flowConfirmed": 8,
       "costEligible": 0,
@@ -192,7 +192,7 @@
       }
     },
     "ETH": {
-      "validFrames": 975666,
+      "validFrames": 976504,
       "rawSignals": 11,
       "flowConfirmed": 8,
       "costEligible": 0,
@@ -279,43 +279,43 @@
     }
   },
   "runs": 15,
-  "runSeconds": 13338.2,
+  "runSeconds": 13579.2,
   "currentRunFeedMessages": {
     "BTCStaleGateDepth": 82,
     "ETHStaleGateDepth": 147,
-    "binanceBook": 256645,
-    "binanceTrades": 1000240,
-    "bybitBook": 1020003,
-    "bybitTrades": 1344088,
-    "gateBbo": 1221782,
-    "gateDepth": 266383,
-    "gateTrades": 574493,
-    "BTCSynchronizedDepth": 47394,
-    "ETHSynchronizedDepth": 45778,
-    "gateMarks": 24835,
-    "ETHGateBboMismatch": 7196,
-    "BTCGateBboMismatch": 5645,
+    "binanceBook": 261318,
+    "binanceTrades": 1013369,
+    "bybitBook": 1038229,
+    "bybitTrades": 1358543,
+    "gateBbo": 1243200,
+    "gateDepth": 271203,
+    "gateTrades": 580115,
+    "BTCSynchronizedDepth": 48275,
+    "ETHSynchronizedDepth": 46628,
+    "gateMarks": 25314,
+    "ETHGateBboMismatch": 7306,
+    "BTCGateBboMismatch": 5724,
     "ETHStaleReference": 5,
     "BTCStaleReference": 3
   },
   "currentRunValidFrames": {
-    "BTC": 46700,
-    "ETH": 44846
+    "BTC": 47581,
+    "ETH": 45684
   },
-  "lastValidAgeSeconds": 0.25,
+  "lastValidAgeSeconds": 0.0,
   "currentRunErrors": {},
   "contractMetadata": {
     "BTC": {
       "takerFee": 0.00075,
       "contractSize": 0.0001,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798848000
+      "fundingNext": 1798876800
     },
     "ETH": {
       "takerFee": 0.00075,
       "contractSize": 0.01,
       "maximumLeverage": 200.0,
-      "fundingNext": 1798848000
+      "fundingNext": 1798876800
     }
   }
 }
