@@ -2,10 +2,10 @@
   "mode": "paper",
   "baseline": {
     "account": "Intraday Pulse 5m",
-    "timestamp": "2027-01-02T12:40:19.801000+00:00",
+    "timestamp": "2027-01-02T12:47:43.470000+00:00",
     "startedAt": "2026-12-29T14:40:45.231000+00:00",
-    "equity": 835.5230788079473,
-    "indicativeEquity": 835.5230788079473,
+    "equity": 835.0307342353055,
+    "indicativeEquity": 835.0307342353055,
     "realizedPnl": -162.49208570998903,
     "fees": 78.07307815254987,
     "trades": 97,
@@ -18,7 +18,7 @@
   },
   "candidate": {
     "account": "Intraday Selective Sweep 5m",
-    "timestamp": "2027-01-02T12:44:24.824000+00:00",
+    "timestamp": "2027-01-02T12:49:24.815000+00:00",
     "startedAt": "2026-12-30T08:26:05.893000+00:00",
     "equity": 1000.0,
     "indicativeEquity": 1000.0,
@@ -74,8 +74,8 @@
       "wins": 15,
       "equityChange": null,
       "equityReturnPct": null,
-      "indicativeEquityChange": -141.91948549077654,
-      "indicativeEquityReturnPct": -14.519470572943394
+      "indicativeEquityChange": -142.41183006341828,
+      "indicativeEquityReturnPct": -14.569841263828442
     },
     "candidate": {
       "realizedPnl": 0.0,
@@ -89,5 +89,5 @@
     }
   },
   "note": "Indicative equity uses best bid without depth; not executable valuation. Actual equity remains null when full liquidation is not confirmed.",
-  "snapshotGapSeconds": 245.023
+  "snapshotGapSeconds": 101.345
 }
