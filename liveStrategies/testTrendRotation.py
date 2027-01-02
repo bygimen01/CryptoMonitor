@@ -1,3 +1,4 @@
+import json
 import unittest
 
 import numpy as np
@@ -22,6 +23,7 @@ class TrendRotationTests(unittest.TestCase):
         result=research.replay(history,self.policy,self.start,self.end,'normal')
         expected=research.positionBudget*(1-.0005)*(1-research.slippage)*(1-research.fee)/((1+.0005)*(1+research.slippage)*(1+research.fee))-research.positionBudget
         self.assertEqual(result['trades'],1)
+        json.dumps(result,allow_nan=False)
         self.assertAlmostEqual(result['netPnl'],expected,places=5)
         self.assertGreater(result['maxDrawdownPct'],0)
         stress=research.replay(history,self.policy,self.start,self.end,'stress')

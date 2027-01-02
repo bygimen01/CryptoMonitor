@@ -136,7 +136,7 @@ def replay(history,policy,start,end,scenario):
     grossProfit=sum(profit for profit in profits if profit>0)
     grossLoss=-sum(profit for profit in profits if profit<0)
     trades=len(profits)
-    return dict(netPnl=round(cash-capital,6),endingEquity=round(cash,6),returnPct=round((cash/capital-1)*100,6),maxDrawdownPct=round(drawdown*100,6),trades=trades,wins=sum(profit>0 for profit in profits),profitFactor=round(grossProfit/grossLoss,6) if grossLoss else None,feesPaid=round(fees,6),meanHoldHours=round(totalHolding*5/60/trades,2) if trades else None,exposurePct=round(100*exposureBars/(last-first),3))
+    return dict(netPnl=round(cash-capital,6),endingEquity=round(cash,6),returnPct=round((cash/capital-1)*100,6),maxDrawdownPct=round(drawdown*100,6),trades=trades,wins=int(sum(profit>0 for profit in profits)),profitFactor=round(grossProfit/grossLoss,6) if grossLoss else None,feesPaid=round(fees,6),meanHoldHours=round(totalHolding*5/60/trades,2) if trades else None,exposurePct=round(100*exposureBars/(last-first),3))
 
 
 def meets(metrics,months):
