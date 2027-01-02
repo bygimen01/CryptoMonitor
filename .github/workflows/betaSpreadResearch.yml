@@ -5,6 +5,8 @@ on:
     branches: [master]
     paths:
       - overnightResearch/2027-01-02/betaSpreadResearch.py
+      - overnightResearch/2027-01-02/betaSpreadVariants.py
+      - overnightResearch/2027-01-02/betaSpreadShadowGate.py
       - .github/workflows/betaSpreadResearch.yml
 permissions:
   contents: read
@@ -27,8 +29,13 @@ jobs:
           key: binance-hourly-carry-202501-202611-v1
       - run: python fundingResearch/fundingCarryDownload.py
       - run: python overnightResearch/2027-01-02/betaSpreadResearch.py carryData betaSpreadReplay.json
+      - run: python overnightResearch/2027-01-02/betaSpreadVariants.py carryData betaSpreadVariantsReplay.json
+      - run: python overnightResearch/2027-01-02/betaSpreadShadowGate.py carryData betaSpreadShadowGateReplay.json
       - uses: actions/upload-artifact@v4
         with:
           name: beta-spread-results
-          path: betaSpreadReplay.json
+          path: |
+            betaSpreadReplay.json
+            betaSpreadVariantsReplay.json
+            betaSpreadShadowGateReplay.json
           retention-days: 30
