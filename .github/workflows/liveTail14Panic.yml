@@ -1,0 +1,58 @@
+name: Live Tail Bounce 14 Market Panic 100-200
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '11,26,41,56 * * * *'
+  push:
+    branches:
+      - master
+    paths:
+      - .github/workflows/liveTail14Panic.yml
+      - liveStrategies/tail14PanicMonitor.py
+      - liveStrategies/testTail14Panic.py
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: live-tail14-panic-data
+  cancel-in-progress: false
+jobs:
+  paperTrading:
+    runs-on: ubuntu-latest
+    timeout-minutes: 255
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: live-tail14-panic-data
+          path: tail14PanicData
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python liveStrategies/testTail14Panic.py
+      - name: Observe live prices in an independent paper account
+        run: |
+          git -C tail14PanicData config user.name "github-actions[bot]"
+          git -C tail14PanicData config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          python -u liveStrategies/tail14PanicMonitor.py --directory tail14PanicData --minutes 245 --interval 60 --persistGit
+      - name: Queue next paper trading run
+        if: success() && github.ref == 'refs/heads/master'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for attempt in 1 2 3; do
+            if timeout 30s gh workflow run liveTail14Panic.yml --repo "$GITHUB_REPOSITORY" --ref master; then
+              exit 0
+            fi
+            sleep 10
+          done
+          exit 1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tail-bounce-14-market-panic-paper
+          path: |
+            tail14PanicData/tail14PanicState.json
+            tail14PanicData/tail14PanicPolicy.json
+            tail14PanicData/tail14PanicBalances
+          retention-days: 7
