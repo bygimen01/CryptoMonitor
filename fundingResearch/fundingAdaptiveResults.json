@@ -1,0 +1,429 @@
+{
+  "method": "Two prior non-overlapping quarters must both be profitable after stressed costs; maximize weaker-quarter net PnL, no candidate means cash. Freeze parameters for next quarter. Fixed trade sizes; continuous balance; close at each quarter boundary. Reused historical data, exploratory only.",
+  "carry": {
+    "profileCount": 144,
+    "qualified": false,
+    "choices": [
+      {
+        "start": "2025-07-01",
+        "end": "2025-10-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2025-10-01",
+        "end": "2026-01-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-04-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-04-01",
+        "end": "2026-07-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-07-01",
+        "end": "2026-10-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-10-01",
+        "end": "2026-12-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      }
+    ],
+    "accounts": {
+      "normal": {
+        "cash": 1000.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "liquidations": 0,
+        "quarters": [
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          }
+        ],
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "net2025H2": 0,
+        "net2026": 0,
+        "trades2026": 0
+      },
+      "stress": {
+        "cash": 1000.0,
+        "trades": 0,
+        "wins": 0,
+        "fees": 0.0,
+        "liquidations": 0,
+        "quarters": [
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          }
+        ],
+        "returnPct": 0.0,
+        "maxDrawdownPct": 0.0,
+        "net2025H2": 0,
+        "net2026": 0,
+        "trades2026": 0
+      }
+    }
+  },
+  "sentiment": {
+    "profileCount": 72,
+    "qualified": false,
+    "choices": [
+      {
+        "start": "2025-07-01",
+        "end": "2025-10-01",
+        "eligible": 1,
+        "policy": {
+          "lookbackDays": 3,
+          "fundingZ": -1.0,
+          "gate": "market",
+          "recovery": 0.003,
+          "holdHours": 24,
+          "target": 0.04,
+          "stop": 0.03
+        },
+        "training": [
+          {
+            "netPnl": 3.9000374971643623,
+            "returnPct": 0.3900037497164277,
+            "maxDrawdownPct": 3.6054347924598487,
+            "trades": 8,
+            "wins": 2,
+            "fees": 9.607854106560744,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.2751359851530424,
+            "returnPct": 0.027513598515294113,
+            "maxDrawdownPct": 3.062133795227596,
+            "trades": 12,
+            "wins": 6,
+            "fees": 14.40060897495015,
+            "liquidations": 0
+          }
+        ]
+      },
+      {
+        "start": "2025-10-01",
+        "end": "2026-01-01",
+        "eligible": 1,
+        "policy": {
+          "lookbackDays": 1,
+          "fundingZ": -1.0,
+          "gate": "coin",
+          "recovery": 0.001,
+          "holdHours": 72,
+          "target": 0.065,
+          "stop": 0.045
+        },
+        "training": [
+          {
+            "netPnl": 30.82420232636423,
+            "returnPct": 3.082420232636429,
+            "maxDrawdownPct": 1.856076187014619,
+            "trades": 6,
+            "wins": 4,
+            "fees": 7.26180074866503,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 5.004488914232638,
+            "returnPct": 0.5004488914232663,
+            "maxDrawdownPct": 4.288284300981742,
+            "trades": 6,
+            "wins": 2,
+            "fees": 7.210057836015465,
+            "liquidations": 0
+          }
+        ]
+      },
+      {
+        "start": "2026-01-01",
+        "end": "2026-04-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-04-01",
+        "end": "2026-07-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-07-01",
+        "end": "2026-10-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      },
+      {
+        "start": "2026-10-01",
+        "end": "2026-12-01",
+        "eligible": 0,
+        "policy": null,
+        "training": []
+      }
+    ],
+    "accounts": {
+      "normal": {
+        "cash": 891.3248547827332,
+        "trades": 14,
+        "wins": 1,
+        "fees": 16.58228133810995,
+        "liquidations": 0,
+        "quarters": [
+          {
+            "netPnl": -21.414608804332374,
+            "returnPct": -2.1414608804332325,
+            "maxDrawdownPct": 2.56355121745853,
+            "trades": 5,
+            "wins": 0,
+            "fees": 5.957108952391927,
+            "liquidations": 0
+          },
+          {
+            "netPnl": -87.26053641293447,
+            "returnPct": -8.917007876677651,
+            "maxDrawdownPct": 11.138852484658761,
+            "trades": 9,
+            "wins": 1,
+            "fees": 10.625172385718022,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          }
+        ],
+        "returnPct": -10.867514521726685,
+        "maxDrawdownPct": 11.24909744456288,
+        "net2025H2": -108.67514521726685,
+        "net2026": 0,
+        "trades2026": 0
+      },
+      "stress": {
+        "cash": 878.5481102828314,
+        "trades": 14,
+        "wins": 1,
+        "fees": 16.556676639713352,
+        "liquidations": 0,
+        "quarters": [
+          {
+            "netPnl": -27.317162968449338,
+            "returnPct": -2.7317162968449327,
+            "maxDrawdownPct": 3.1521216374599472,
+            "trades": 5,
+            "wins": 0,
+            "fees": 5.945280186531974,
+            "liquidations": 0
+          },
+          {
+            "netPnl": -94.13472674871923,
+            "returnPct": -9.677843914261008,
+            "maxDrawdownPct": 11.78930900235573,
+            "trades": 9,
+            "wins": 1,
+            "fees": 10.61139645318138,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          },
+          {
+            "netPnl": 0.0,
+            "trades": 0,
+            "wins": 0,
+            "fees": 0.0,
+            "maxDrawdownPct": 0.0,
+            "returnPct": 0.0,
+            "liquidations": 0
+          }
+        ],
+        "returnPct": -12.145188971716859,
+        "maxDrawdownPct": 12.525248604871194,
+        "net2025H2": -121.45188971716857,
+        "net2026": 0,
+        "trades2026": 0
+      }
+    }
+  }
+}
